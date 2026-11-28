@@ -84,7 +84,7 @@ Scraping: Newbury Comics (shopify_store)
 ==================================================
   ✓ https://www.newburycomics.com/products.json?limit=250 -> 250 products
 Newbury Comics: 250 products via Shopify JSON
-Newbury Comics: kept 203
+Newbury Comics: kept 200
 
 ==================================================
 Scraping: Newbury Preorders (shopify_store)
@@ -94,7 +94,7 @@ Scraping: Newbury Preorders (shopify_store)
   ✗ https://www.newburycomics.com/collections/pre-orders/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://www.newburycomics.com/products.json?limit=250 -> 250 products
 Newbury Preorders: 250 products via Shopify JSON
-Newbury Preorders: kept 203
+Newbury Preorders: kept 200
 
 ==================================================
 Scraping: Craft Recordings (shopify_store)
@@ -413,13 +413,13 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2568 normalized vinyl listings
+[Stage2] 2565 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
 [Discogs] Loaded cache with 9756 entries
-[Discogs] Enriching 2568 vinyl records with Mint pricing...
+[Discogs] Enriching 2565 vinyl records with Mint pricing...
 [Discogs] Cache saved (9756 entries)
 [Discogs] Enrichment complete!
 
@@ -440,11 +440,11 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 308296 bytes
+[UpcomingVinyl] Got 308500 bytes
 [UpcomingVinyl] Found 350 raw record URLs
 [UpcomingVinyl] Total Korndog matches: 0
 [UpcomingVinyl] 0 whitelist matches saved to upcoming_releases.json
-[BuySignals] 190 qualified signals saved
+[BuySignals] 191 qualified signals saved
 
 ==================================================
 SOURCE STATUS SUMMARY
@@ -459,8 +459,8 @@ SOURCE STATUS SUMMARY
   Rise All: 90 deals
   Brooklyn Vegan: 91 deals
   Revolver: 91 deals
-  Newbury Comics: 203 deals
-  Newbury Preorders: 203 deals
+  Newbury Comics: 200 deals
+  Newbury Preorders: 200 deals
   Craft Recordings: 97 deals
   MNRK Heavy: 127 deals
   Equal Vision: 100 deals
@@ -500,7 +500,7 @@ Hopeless Records: 69
 Hot Topic: 13
 Interscope Records: 141
 MNRK Heavy: 127
-Newbury Comics: 203
+Newbury Comics: 200
 Pirates Press Records: 103
 Pure Noise Records: 88
 Revolver: 91
