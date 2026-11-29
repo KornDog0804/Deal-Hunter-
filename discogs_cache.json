@@ -106834,5 +106834,19 @@
     "discogs_num_for_sale": 94,
     "discogs_have": 259,
     "discogs_want": 29
+  },
+  "nu delhi|red": {
+    "discogs_found": true,
+    "discogs_match_confidence": 0.776,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "King Crimson",
+    "discogs_title": "Red",
+    "discogs_release_id": 4703409,
+    "discogs_url": "https://www.discogs.com/release/4703409-King-Crimson-Red",
+    "discogs_mint_price": 24.08,
+    "discogs_lowest": 24.08,
+    "discogs_num_for_sale": 47,
+    "discogs_have": 5571,
+    "discogs_want": 1042
   }
 }
