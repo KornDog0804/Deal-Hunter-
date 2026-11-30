@@ -343,8 +343,8 @@ Hot Topic: kept 14
 ==================================================
 Scraping: Deep Discount (html_store)
 ==================================================
-  -> retry 1/2 for https://www.deepdiscount.com/vinyl-records | HTTP Error 403: Forbidden
-  -> retry 2/2 for https://www.deepdiscount.com/vinyl-records | HTTP Error 403: Forbidden
+  -> retry 1/2 for https://www.deepdiscount.com/vinyl-records | HTTP Error 404: Not Found
+  -> retry 2/2 for https://www.deepdiscount.com/vinyl-records | HTTP Error 404: Not Found
 Deep Discount: HTML source failed | HTTP Error 403: Forbidden
 
 ==================================================
@@ -418,9 +418,9 @@ Amazon: exposing 1 affiliate vinyl catalog portal
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 9809 entries
+[Discogs] Loaded cache with 9810 entries
 [Discogs] Enriching 2566 vinyl records with Mint pricing...
-[Discogs] Cache saved (9809 entries)
+[Discogs] Cache saved (9810 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,10 +440,16 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 308296 bytes
-[UpcomingVinyl] Found 350 raw record URLs
-[UpcomingVinyl] Total Korndog matches: 0
-[UpcomingVinyl] 0 whitelist matches saved to upcoming_releases.json
+[UpcomingVinyl] Got 417310 bytes
+[UpcomingVinyl] Found 477 raw record URLs
+[UpcomingVinyl] MATCH: Bill Withers | Naked Warm Translucent Blue
+[UpcomingVinyl] MATCH: Black Label Society | Ozzy S Song
+[UpcomingVinyl] MATCH: Boston | Symphony Orchestra Seiji Ozawa Respighi Ancient Airs And Dances The Original Source Series
+[UpcomingVinyl] MATCH: Dayseeker | Sleeptalk Comet
+[UpcomingVinyl] MATCH: Ghost | Funk Orchestra Yours In The Ranks Of Death
+[UpcomingVinyl] MATCH: Memphis May Fire | The Hollow 15th Anniversary Brown Sugar Galaxy
+[UpcomingVinyl] Total Korndog matches: 6
+[UpcomingVinyl] 6 whitelist matches saved to upcoming_releases.json
 [BuySignals] 187 qualified signals saved
 
 ==================================================
