@@ -29,7 +29,7 @@ Scraping: uDiscover Music (shopify_store)
 ==================================================
   ✓ https://shop.udiscovermusic.com/products.json?limit=250 -> 250 products
 uDiscover Music: 250 products via Shopify JSON
-uDiscover Music: kept 120
+uDiscover Music: kept 92
 
 ==================================================
 Scraping: Fearless Records (shopify_store)
@@ -70,14 +70,14 @@ Scraping: Brooklyn Vegan (shopify_store)
 ==================================================
   ✓ https://shop.brooklynvegan.com/products.json?limit=250 -> 250 products
 Brooklyn Vegan: 250 products via Shopify JSON
-Brooklyn Vegan: kept 95
+Brooklyn Vegan: kept 100
 
 ==================================================
 Scraping: Revolver (shopify_store)
 ==================================================
   ✓ https://shop.revolvermag.com/products.json?limit=250 -> 250 products
 Revolver: 250 products via Shopify JSON
-Revolver: kept 93
+Revolver: kept 100
 
 ==================================================
 Scraping: Newbury Comics (shopify_store)
@@ -108,7 +108,7 @@ Scraping: MNRK Heavy (shopify_store)
 ==================================================
   ✓ https://mnrkheavy.com/products.json?limit=250 -> 250 products
 MNRK Heavy: 250 products via Shopify JSON
-MNRK Heavy: kept 127
+MNRK Heavy: kept 125
 
 ==================================================
 Scraping: Equal Vision (shopify_store)
@@ -122,14 +122,14 @@ Scraping: Rhino (shopify_store)
 ==================================================
   ✓ https://store.rhino.com/products.json?limit=250 -> 242 products
 Rhino: 242 products via Shopify JSON
-Rhino: kept 146
+Rhino: kept 157
 
 ==================================================
 Scraping: Interscope Records (shopify_store)
 ==================================================
   ✓ https://interscope.com/products.json?limit=250 -> 250 products
 Interscope Records: 250 products via Shopify JSON
-Interscope Records: kept 142
+Interscope Records: kept 143
 
 ==================================================
 Scraping: SharpTone Records (shopify_store)
@@ -413,14 +413,14 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2561 normalized vinyl listings
+[Stage2] 2555 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 9810 entries
-[Discogs] Enriching 2561 vinyl records with Mint pricing...
-[Discogs] Cache saved (9810 entries)
+[Discogs] Loaded cache with 9844 entries
+[Discogs] Enriching 2555 vinyl records with Mint pricing...
+[Discogs] Cache saved (9844 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,11 +440,17 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-  -> retry 1/2 for https://upcomingvinyl.com/this-week | The read operation timed out
-  -> retry 2/2 for https://upcomingvinyl.com/this-week | The read operation timed out
-[UpcomingVinyl] Fetch failed: The read operation timed out
-[UpcomingVinyl] 0 whitelist matches saved to upcoming_releases.json
-[BuySignals] 201 qualified signals saved
+[UpcomingVinyl] Got 423060 bytes
+[UpcomingVinyl] Found 484 raw record URLs
+[UpcomingVinyl] MATCH: Bill Withers | Naked Warm Translucent Blue
+[UpcomingVinyl] MATCH: Black Label Society | Ozzy S Song
+[UpcomingVinyl] MATCH: Boston | Symphony Orchestra Seiji Ozawa Respighi Ancient Airs And Dances The Original Source Series
+[UpcomingVinyl] MATCH: Dayseeker | Sleeptalk Comet
+[UpcomingVinyl] MATCH: Ghost | Funk Orchestra Yours In The Ranks Of Death
+[UpcomingVinyl] MATCH: Memphis May Fire | The Hollow 15th Anniversary Brown Sugar Galaxy
+[UpcomingVinyl] Total Korndog matches: 6
+[UpcomingVinyl] 6 whitelist matches saved to upcoming_releases.json
+[BuySignals] 202 qualified signals saved
 
 ==================================================
 SOURCE STATUS SUMMARY
@@ -452,20 +458,20 @@ SOURCE STATUS SUMMARY
   Rollin Records: 230 deals
   Rollin Preorders: 230 deals
   Sound of Vinyl: 230 deals
-  uDiscover Music: 120 deals
+  uDiscover Music: 92 deals
   Fearless Records: 85 deals
   Fearless Vinyl: 85 deals
   Rise Records: 89 deals
   Rise All: 89 deals
-  Brooklyn Vegan: 95 deals
-  Revolver: 93 deals
+  Brooklyn Vegan: 100 deals
+  Revolver: 100 deals
   Newbury Comics: 200 deals
   Newbury Preorders: 200 deals
   Craft Recordings: 97 deals
-  MNRK Heavy: 127 deals
+  MNRK Heavy: 125 deals
   Equal Vision: 99 deals
-  Rhino: 146 deals
-  Interscope Records: 142 deals
+  Rhino: 157 deals
+  Interscope Records: 143 deals
   SharpTone Records: 113 deals
   Rock Metal Fan Nation: 179 deals
   RMFN All: 179 deals
@@ -492,19 +498,19 @@ SOURCE STATUS SUMMARY
   Amazon: 1 catalog portal
 ----- SOURCE SUMMARY -----
 Amazon: 1
-Brooklyn Vegan: 95
+Brooklyn Vegan: 100
 Craft Recordings: 97
 Equal Vision: 99
 Fearless Records: 85
 Hopeless Records: 69
 Hot Topic: 14
-Interscope Records: 142
-MNRK Heavy: 127
+Interscope Records: 143
+MNRK Heavy: 125
 Newbury Comics: 200
 Pirates Press Records: 102
 Pure Noise Records: 88
-Revolver: 93
-Rhino: 146
+Revolver: 100
+Rhino: 157
 Rise Records: 89
 Rock Metal Fan Nation: 179
 Rollin Records: 230
@@ -514,5 +520,5 @@ Sound of Vinyl: 230
 Spinefarm Records: 89
 Sumerian Records: 83
 Target: 1
-uDiscover Music: 120
+uDiscover Music: 92
 Walmart: 1
