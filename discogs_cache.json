@@ -108330,5 +108330,160 @@
     "discogs_mint_price": 0,
     "discogs_lowest": 0,
     "discogs_num_for_sale": 0
+  },
+  "emma ogier|fly 1111 1": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.6656,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "r e v e l a t 1 0 n s|temple 0f m1lt0n 2": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "starset r e v e l a t 1 0 n s 2lp exclusive|limited to 300 fus 10n iridescent blue": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "starset|r e v e l a t 1 0 n s": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.6967,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "warner|marilyn manson pale emperor 2": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.4889,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "warner|marilyn manson born villain 2": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.7216,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "universal|the distillers prey": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "the distillers prey lp exclusive|limited to 200 neon yellow in apple in black ice": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.1249,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "state radio|us against the crown 2 ultra": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "david bowie|the width of a circle": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "David Bowie",
+    "discogs_title": "The Width Of A Circle",
+    "discogs_release_id": 18887821,
+    "discogs_url": "https://www.discogs.com/release/18887821-David-Bowie-The-Width-Of-A-Circle",
+    "discogs_mint_price": 16.77,
+    "discogs_lowest": 16.77,
+    "discogs_num_for_sale": 34,
+    "discogs_have": 1096,
+    "discogs_want": 162
+  },
+  "david bowie|diamond dogs": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "David Bowie",
+    "discogs_title": "Diamond Dogs",
+    "discogs_release_id": 8095939,
+    "discogs_url": "https://www.discogs.com/release/8095939-David-Bowie-Diamond-Dogs",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0,
+    "discogs_have": 53,
+    "discogs_want": 344
+  },
+  "vertical horizon|everything you want 25th anniversary": {
+    "discogs_found": true,
+    "discogs_match_confidence": 0.9456,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Vertical Horizon",
+    "discogs_title": "Everything You Want",
+    "discogs_release_id": 31383749,
+    "discogs_url": "https://www.discogs.com/release/31383749-Vertical-Horizon-Everything-You-Want",
+    "discogs_mint_price": 27.17,
+    "discogs_lowest": 27.17,
+    "discogs_num_for_sale": 16,
+    "discogs_have": 1018,
+    "discogs_want": 139
+  },
+  "nine inch nails|nine inch noize": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Nine Inch Nails",
+    "discogs_title": "Nine Inch Noize",
+    "discogs_release_id": 39204990,
+    "discogs_url": "https://www.discogs.com/release/39204990-Nine-Inch-Nails-Nine-Inch-Noize",
+    "discogs_mint_price": 48.91,
+    "discogs_lowest": 48.91,
+    "discogs_num_for_sale": 20,
+    "discogs_have": 85,
+    "discogs_want": 25
+  },
+  "point north|point north monument black ice w neon green": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "lars frederiksen and the bastards|viking purple": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.521,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
   }
 }
