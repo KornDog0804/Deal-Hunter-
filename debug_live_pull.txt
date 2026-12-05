@@ -5,7 +5,7 @@ Scraping: Rollin Records (shopify_store)
 ==================================================
   ✓ https://rollinrecs.com/products.json?limit=250 -> 250 products
 Rollin Records: 250 products via Shopify JSON
-Rollin Records: kept 230
+Rollin Records: kept 229
 
 ==================================================
 Scraping: Rollin Preorders (shopify_store)
@@ -15,7 +15,7 @@ Scraping: Rollin Preorders (shopify_store)
   ✗ https://rollinrecs.com/collections/pre-orders/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://rollinrecs.com/products.json?limit=250 -> 250 products
 Rollin Preorders: 250 products via Shopify JSON
-Rollin Preorders: kept 230
+Rollin Preorders: kept 229
 
 ==================================================
 Scraping: Sound of Vinyl (shopify_store)
@@ -70,14 +70,14 @@ Scraping: Brooklyn Vegan (shopify_store)
 ==================================================
   ✓ https://shop.brooklynvegan.com/products.json?limit=250 -> 250 products
 Brooklyn Vegan: 250 products via Shopify JSON
-Brooklyn Vegan: kept 115
+Brooklyn Vegan: kept 119
 
 ==================================================
 Scraping: Revolver (shopify_store)
 ==================================================
   ✓ https://shop.revolvermag.com/products.json?limit=250 -> 250 products
 Revolver: 250 products via Shopify JSON
-Revolver: kept 115
+Revolver: kept 119
 
 ==================================================
 Scraping: Newbury Comics (shopify_store)
@@ -101,7 +101,7 @@ Scraping: Craft Recordings (shopify_store)
 ==================================================
   ✓ https://craftrecordings.com/products.json?limit=250 -> 250 products
 Craft Recordings: 250 products via Shopify JSON
-Craft Recordings: kept 97
+Craft Recordings: kept 96
 
 ==================================================
 Scraping: MNRK Heavy (shopify_store)
@@ -120,16 +120,16 @@ Equal Vision: kept 100
 ==================================================
 Scraping: Rhino (shopify_store)
 ==================================================
-  ✓ https://store.rhino.com/products.json?limit=250 -> 249 products
-Rhino: 249 products via Shopify JSON
-Rhino: kept 176
+  ✓ https://store.rhino.com/products.json?limit=250 -> 246 products
+Rhino: 246 products via Shopify JSON
+Rhino: kept 169
 
 ==================================================
 Scraping: Interscope Records (shopify_store)
 ==================================================
   ✓ https://interscope.com/products.json?limit=250 -> 250 products
 Interscope Records: 250 products via Shopify JSON
-Interscope Records: kept 148
+Interscope Records: kept 149
 
 ==================================================
 Scraping: SharpTone Records (shopify_store)
@@ -143,7 +143,7 @@ Scraping: Rock Metal Fan Nation (shopify_store)
 ==================================================
   ✓ https://rmfnvinyl.com/products.json?limit=250 -> 250 products
 Rock Metal Fan Nation: 250 products via Shopify JSON
-Rock Metal Fan Nation: kept 181
+Rock Metal Fan Nation: kept 182
 
 ==================================================
 Scraping: RMFN All (shopify_store)
@@ -153,7 +153,7 @@ Scraping: RMFN All (shopify_store)
   ✗ https://rmfnvinyl.com/collections/all/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://rmfnvinyl.com/products.json?limit=250 -> 250 products
 RMFN All: 250 products via Shopify JSON
-RMFN All: kept 181
+RMFN All: kept 182
 
 ==================================================
 Scraping: Sumerian Records (shopify_store)
@@ -338,13 +338,13 @@ Merchbar: HTML source failed | HTTP Error 429: Too Many Requests
 Scraping: Hot Topic (html_store)
 ==================================================
 Hot Topic: found 42 HTML links
-Hot Topic: kept 13
+Hot Topic: kept 16
 
 ==================================================
 Scraping: Deep Discount (html_store)
 ==================================================
   -> retry 1/2 for https://www.deepdiscount.com/vinyl-records | HTTP Error 404: Not Found
-  -> retry 2/2 for https://www.deepdiscount.com/vinyl-records | HTTP Error 404: Not Found
+  -> retry 2/2 for https://www.deepdiscount.com/vinyl-records | HTTP Error 403: Forbidden
 Deep Discount: HTML source failed | HTTP Error 404: Not Found
 
 ==================================================
@@ -413,14 +413,14 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2616 normalized vinyl listings
+[Stage2] 2620 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 9928 entries
-[Discogs] Enriching 2616 vinyl records with Mint pricing...
-[Discogs] Cache saved (9928 entries)
+[Discogs] Loaded cache with 9943 entries
+[Discogs] Enriching 2620 vinyl records with Mint pricing...
+[Discogs] Cache saved (9943 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 429415 bytes
+[UpcomingVinyl] Got 429079 bytes
 [UpcomingVinyl] Found 491 raw record URLs
 [UpcomingVinyl] MATCH: Bill Withers | Naked Warm Translucent Blue
 [UpcomingVinyl] MATCH: Black Label Society | Ozzy S Song
@@ -450,31 +450,31 @@ SCRAPING UPCOMING VINYL RELEASES
 [UpcomingVinyl] MATCH: Memphis May Fire | The Hollow 15th Anniversary Brown Sugar Galaxy
 [UpcomingVinyl] Total Korndog matches: 6
 [UpcomingVinyl] 6 whitelist matches saved to upcoming_releases.json
-[BuySignals] 214 qualified signals saved
+[BuySignals] 212 qualified signals saved
 
 ==================================================
 SOURCE STATUS SUMMARY
 ==================================================
-  Rollin Records: 230 deals
-  Rollin Preorders: 230 deals
+  Rollin Records: 229 deals
+  Rollin Preorders: 229 deals
   Sound of Vinyl: 230 deals
   uDiscover Music: 93 deals
   Fearless Records: 85 deals
   Fearless Vinyl: 85 deals
   Rise Records: 92 deals
   Rise All: 92 deals
-  Brooklyn Vegan: 115 deals
-  Revolver: 115 deals
+  Brooklyn Vegan: 119 deals
+  Revolver: 119 deals
   Newbury Comics: 200 deals
   Newbury Preorders: 200 deals
-  Craft Recordings: 97 deals
+  Craft Recordings: 96 deals
   MNRK Heavy: 126 deals
   Equal Vision: 100 deals
-  Rhino: 176 deals
-  Interscope Records: 148 deals
+  Rhino: 169 deals
+  Interscope Records: 149 deals
   SharpTone Records: 114 deals
-  Rock Metal Fan Nation: 181 deals
-  RMFN All: 181 deals
+  Rock Metal Fan Nation: 182 deals
+  RMFN All: 182 deals
   Sumerian Records: 84 deals
   Solid State Records: 68 deals
   Solid State Vinyl: 68 deals
@@ -488,7 +488,7 @@ SOURCE STATUS SUMMARY
   Thriller Records: FAILED: <urlopen error [Errno -2] Name or service not known>
   UNFD: FAILED: <urlopen error [Errno -2] Name or service not known>
   Merchbar: FAILED: HTTP Error 429: Too Many Requests
-  Hot Topic: 13 deals
+  Hot Topic: 16 deals
   Deep Discount: FAILED: HTTP Error 404: Not Found
   Millions of Records: FAILED: <urlopen error [Errno -2] Name or service not known>
   IndieMerchstore: 0 deals
@@ -498,22 +498,22 @@ SOURCE STATUS SUMMARY
   Amazon: 1 catalog portal
 ----- SOURCE SUMMARY -----
 Amazon: 1
-Brooklyn Vegan: 115
-Craft Recordings: 97
+Brooklyn Vegan: 119
+Craft Recordings: 96
 Equal Vision: 100
 Fearless Records: 85
 Hopeless Records: 67
-Hot Topic: 13
-Interscope Records: 148
+Hot Topic: 16
+Interscope Records: 149
 MNRK Heavy: 126
 Newbury Comics: 200
 Pirates Press Records: 103
 Pure Noise Records: 88
-Revolver: 115
-Rhino: 176
+Revolver: 119
+Rhino: 169
 Rise Records: 92
-Rock Metal Fan Nation: 181
-Rollin Records: 230
+Rock Metal Fan Nation: 182
+Rollin Records: 229
 SharpTone Records: 114
 Solid State Records: 68
 Sound of Vinyl: 230
