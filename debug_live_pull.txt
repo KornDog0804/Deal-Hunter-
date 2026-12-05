@@ -418,9 +418,9 @@ Amazon: exposing 1 affiliate vinyl catalog portal
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 9943 entries
+[Discogs] Loaded cache with 9957 entries
 [Discogs] Enriching 2620 vinyl records with Mint pricing...
-[Discogs] Cache saved (9943 entries)
+[Discogs] Cache saved (9957 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 429079 bytes
+[UpcomingVinyl] Got 429415 bytes
 [UpcomingVinyl] Found 491 raw record URLs
 [UpcomingVinyl] MATCH: Bill Withers | Naked Warm Translucent Blue
 [UpcomingVinyl] MATCH: Black Label Society | Ozzy S Song
@@ -450,7 +450,7 @@ SCRAPING UPCOMING VINYL RELEASES
 [UpcomingVinyl] MATCH: Memphis May Fire | The Hollow 15th Anniversary Brown Sugar Galaxy
 [UpcomingVinyl] Total Korndog matches: 6
 [UpcomingVinyl] 6 whitelist matches saved to upcoming_releases.json
-[BuySignals] 212 qualified signals saved
+[BuySignals] 211 qualified signals saved
 
 ==================================================
 SOURCE STATUS SUMMARY
