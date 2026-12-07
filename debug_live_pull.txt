@@ -29,14 +29,14 @@ Scraping: uDiscover Music (shopify_store)
 ==================================================
   ✓ https://shop.udiscovermusic.com/products.json?limit=250 -> 250 products
 uDiscover Music: 250 products via Shopify JSON
-uDiscover Music: kept 93
+uDiscover Music: kept 94
 
 ==================================================
 Scraping: Fearless Records (shopify_store)
 ==================================================
   ✓ https://store.fearlessrecords.com/products.json?limit=250 -> 250 products
 Fearless Records: 250 products via Shopify JSON
-Fearless Records: kept 85
+Fearless Records: kept 87
 
 ==================================================
 Scraping: Fearless Vinyl (shopify_store)
@@ -46,14 +46,14 @@ Scraping: Fearless Vinyl (shopify_store)
   ✗ https://store.fearlessrecords.com/collections/vinyl/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://store.fearlessrecords.com/products.json?limit=250 -> 250 products
 Fearless Vinyl: 250 products via Shopify JSON
-Fearless Vinyl: kept 85
+Fearless Vinyl: kept 87
 
 ==================================================
 Scraping: Rise Records (shopify_store)
 ==================================================
   ✓ https://riserecords.com/products.json?limit=250 -> 250 products
 Rise Records: 250 products via Shopify JSON
-Rise Records: kept 92
+Rise Records: kept 95
 
 ==================================================
 Scraping: Rise All (shopify_store)
@@ -63,7 +63,7 @@ Scraping: Rise All (shopify_store)
   ✗ https://riserecords.com/collections/all/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://riserecords.com/products.json?limit=250 -> 250 products
 Rise All: 250 products via Shopify JSON
-Rise All: kept 92
+Rise All: kept 95
 
 ==================================================
 Scraping: Brooklyn Vegan (shopify_store)
@@ -122,14 +122,14 @@ Scraping: Rhino (shopify_store)
 ==================================================
   ✓ https://store.rhino.com/products.json?limit=250 -> 246 products
 Rhino: 246 products via Shopify JSON
-Rhino: kept 165
+Rhino: kept 164
 
 ==================================================
 Scraping: Interscope Records (shopify_store)
 ==================================================
   ✓ https://interscope.com/products.json?limit=250 -> 250 products
 Interscope Records: 250 products via Shopify JSON
-Interscope Records: kept 149
+Interscope Records: kept 150
 
 ==================================================
 Scraping: SharpTone Records (shopify_store)
@@ -160,13 +160,13 @@ Scraping: Sumerian Records (shopify_store)
 ==================================================
   ✓ https://sumerianrecords.com/products.json?limit=250 -> 250 products
 Sumerian Records: 250 products via Shopify JSON
-Sumerian Records: kept 84
+Sumerian Records: kept 83
 
 ==================================================
 Scraping: Solid State Records (shopify_store)
 ==================================================
-  ✓ https://solidstaterecords.store/products.json?limit=250 -> 183 products
-Solid State Records: 183 products via Shopify JSON
+  ✓ https://solidstaterecords.store/products.json?limit=250 -> 184 products
+Solid State Records: 184 products via Shopify JSON
 Solid State Records: kept 68
 
 ==================================================
@@ -175,8 +175,8 @@ Scraping: Solid State Vinyl (shopify_store)
   -> retry 1/2 for https://solidstaterecords.store/collections/vinyl/products.json/products.json?limit=250 | HTTP Error 404: Not Found
   -> retry 2/2 for https://solidstaterecords.store/collections/vinyl/products.json/products.json?limit=250 | HTTP Error 404: Not Found
   ✗ https://solidstaterecords.store/collections/vinyl/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
-  ✓ https://solidstaterecords.store/products.json?limit=250 -> 183 products
-Solid State Vinyl: 183 products via Shopify JSON
+  ✓ https://solidstaterecords.store/products.json?limit=250 -> 184 products
+Solid State Vinyl: 184 products via Shopify JSON
 Solid State Vinyl: kept 68
 
 ==================================================
@@ -253,7 +253,7 @@ Scraping: Spinefarm Records (merchnow_store)
 ==================================================
   ✓ https://spinefarm.merchnow.com/products.json?limit=250 -> 250 products
 Spinefarm Records: 250 products via Shopify JSON
-Spinefarm Records: kept 89
+Spinefarm Records: kept 88
 
 ==================================================
 Scraping: InVogue Records (merchnow_store)
@@ -338,7 +338,7 @@ Merchbar: HTML source failed | HTTP Error 429: Too Many Requests
 Scraping: Hot Topic (html_store)
 ==================================================
 Hot Topic: found 42 HTML links
-Hot Topic: kept 15
+Hot Topic: kept 14
 
 ==================================================
 Scraping: Deep Discount (html_store)
@@ -413,13 +413,13 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2616 normalized vinyl listings
+[Stage2] 2619 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
 [Discogs] Loaded cache with 9957 entries
-[Discogs] Enriching 2616 vinyl records with Mint pricing...
+[Discogs] Enriching 2619 vinyl records with Mint pricing...
 [Discogs] Cache saved (9957 entries)
 [Discogs] Enrichment complete!
 
@@ -440,8 +440,8 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 383105 bytes
-[UpcomingVinyl] Found 431 raw record URLs
+[UpcomingVinyl] Got 415098 bytes
+[UpcomingVinyl] Found 471 raw record URLs
 [UpcomingVinyl] MATCH: Bleed From Within | Era
 [UpcomingVinyl] MATCH: Bleed From Within | Fracture
 [UpcomingVinyl] MATCH: Bleed From Within | Uprising
@@ -450,7 +450,7 @@ SCRAPING UPCOMING VINYL RELEASES
 [UpcomingVinyl] MATCH: Yellowcard | Better Days
 [UpcomingVinyl] Total Korndog matches: 6
 [UpcomingVinyl] 6 whitelist matches saved to upcoming_releases.json
-[BuySignals] 213 qualified signals saved
+[BuySignals] 210 qualified signals saved
 
 ==================================================
 SOURCE STATUS SUMMARY
@@ -458,11 +458,11 @@ SOURCE STATUS SUMMARY
   Rollin Records: 229 deals
   Rollin Preorders: 229 deals
   Sound of Vinyl: 230 deals
-  uDiscover Music: 93 deals
-  Fearless Records: 85 deals
-  Fearless Vinyl: 85 deals
-  Rise Records: 92 deals
-  Rise All: 92 deals
+  uDiscover Music: 94 deals
+  Fearless Records: 87 deals
+  Fearless Vinyl: 87 deals
+  Rise Records: 95 deals
+  Rise All: 95 deals
   Brooklyn Vegan: 119 deals
   Revolver: 119 deals
   Newbury Comics: 200 deals
@@ -470,12 +470,12 @@ SOURCE STATUS SUMMARY
   Craft Recordings: 96 deals
   MNRK Heavy: 126 deals
   Equal Vision: 100 deals
-  Rhino: 165 deals
-  Interscope Records: 149 deals
+  Rhino: 164 deals
+  Interscope Records: 150 deals
   SharpTone Records: 114 deals
   Rock Metal Fan Nation: 183 deals
   RMFN All: 183 deals
-  Sumerian Records: 84 deals
+  Sumerian Records: 83 deals
   Solid State Records: 68 deals
   Solid State Vinyl: 68 deals
   Pure Noise Records: 88 deals
@@ -483,12 +483,12 @@ SOURCE STATUS SUMMARY
   Hopeless Shopify: FAILED: <urlopen error [Errno -2] Name or service not known>
   Pirates Press Records: 103 deals
   Smartpunk Records: FAILED: HTTP Error 404: Not Found
-  Spinefarm Records: 89 deals
+  Spinefarm Records: 88 deals
   InVogue Records: FAILED: <urlopen error [Errno -2] Name or service not known>
   Thriller Records: FAILED: <urlopen error [Errno -2] Name or service not known>
   UNFD: FAILED: <urlopen error [Errno -2] Name or service not known>
   Merchbar: FAILED: HTTP Error 429: Too Many Requests
-  Hot Topic: 15 deals
+  Hot Topic: 14 deals
   Deep Discount: FAILED: HTTP Error 404: Not Found
   Millions of Records: FAILED: <urlopen error [Errno -2] Name or service not known>
   IndieMerchstore: 0 deals
@@ -501,24 +501,24 @@ Amazon: 1
 Brooklyn Vegan: 119
 Craft Recordings: 96
 Equal Vision: 100
-Fearless Records: 85
+Fearless Records: 87
 Hopeless Records: 67
-Hot Topic: 15
-Interscope Records: 149
+Hot Topic: 14
+Interscope Records: 150
 MNRK Heavy: 126
 Newbury Comics: 200
 Pirates Press Records: 103
 Pure Noise Records: 88
 Revolver: 119
-Rhino: 165
-Rise Records: 92
+Rhino: 164
+Rise Records: 95
 Rock Metal Fan Nation: 183
 Rollin Records: 229
 SharpTone Records: 114
 Solid State Records: 68
 Sound of Vinyl: 230
-Spinefarm Records: 89
-Sumerian Records: 83
+Spinefarm Records: 88
+Sumerian Records: 82
 Target: 1
-uDiscover Music: 93
+uDiscover Music: 94
 Walmart: 1
