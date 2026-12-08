@@ -108646,5 +108646,69 @@
     "discogs_num_for_sale": 19,
     "discogs_have": 274,
     "discogs_want": 281
+  },
+  "carmell jones|business meetin": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Carmell Jones",
+    "discogs_title": "Business Meetin'",
+    "discogs_release_id": 13220029,
+    "discogs_url": "https://www.discogs.com/release/13220029-Carmell-Jones-Business-Meetin",
+    "discogs_mint_price": 108.7,
+    "discogs_lowest": 108.7,
+    "discogs_num_for_sale": 1,
+    "discogs_have": 20,
+    "discogs_want": 47
+  },
+  "lee morgan|charisma": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Lee Morgan",
+    "discogs_title": "Charisma",
+    "discogs_release_id": 1308350,
+    "discogs_url": "https://www.discogs.com/release/1308350-Lee-Morgan-Charisma",
+    "discogs_mint_price": 36.81,
+    "discogs_lowest": 36.81,
+    "discogs_num_for_sale": 10,
+    "discogs_have": 157,
+    "discogs_want": 251
+  },
+  "dear god|signed white label": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.5875,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "dear god|blue": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.7385,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|chemtrails over the country club chemtrail grey": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.6994,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|chemtrails over the country club transparent": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.6994,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
   }
 }
