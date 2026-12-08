@@ -29,14 +29,14 @@ Scraping: uDiscover Music (shopify_store)
 ==================================================
   ✓ https://shop.udiscovermusic.com/products.json?limit=250 -> 250 products
 uDiscover Music: 250 products via Shopify JSON
-uDiscover Music: kept 94
+uDiscover Music: kept 96
 
 ==================================================
 Scraping: Fearless Records (shopify_store)
 ==================================================
   ✓ https://store.fearlessrecords.com/products.json?limit=250 -> 250 products
 Fearless Records: 250 products via Shopify JSON
-Fearless Records: kept 87
+Fearless Records: kept 79
 
 ==================================================
 Scraping: Fearless Vinyl (shopify_store)
@@ -46,7 +46,7 @@ Scraping: Fearless Vinyl (shopify_store)
   ✗ https://store.fearlessrecords.com/collections/vinyl/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://store.fearlessrecords.com/products.json?limit=250 -> 250 products
 Fearless Vinyl: 250 products via Shopify JSON
-Fearless Vinyl: kept 87
+Fearless Vinyl: kept 79
 
 ==================================================
 Scraping: Rise Records (shopify_store)
@@ -77,7 +77,7 @@ Scraping: Revolver (shopify_store)
 ==================================================
   ✓ https://shop.revolvermag.com/products.json?limit=250 -> 250 products
 Revolver: 250 products via Shopify JSON
-Revolver: kept 119
+Revolver: kept 120
 
 ==================================================
 Scraping: Newbury Comics (shopify_store)
@@ -101,7 +101,7 @@ Scraping: Craft Recordings (shopify_store)
 ==================================================
   ✓ https://craftrecordings.com/products.json?limit=250 -> 250 products
 Craft Recordings: 250 products via Shopify JSON
-Craft Recordings: kept 96
+Craft Recordings: kept 94
 
 ==================================================
 Scraping: MNRK Heavy (shopify_store)
@@ -122,7 +122,7 @@ Scraping: Rhino (shopify_store)
 ==================================================
   ✓ https://store.rhino.com/products.json?limit=250 -> 246 products
 Rhino: 246 products via Shopify JSON
-Rhino: kept 164
+Rhino: kept 166
 
 ==================================================
 Scraping: Interscope Records (shopify_store)
@@ -143,7 +143,7 @@ Scraping: Rock Metal Fan Nation (shopify_store)
 ==================================================
   ✓ https://rmfnvinyl.com/products.json?limit=250 -> 250 products
 Rock Metal Fan Nation: 250 products via Shopify JSON
-Rock Metal Fan Nation: kept 183
+Rock Metal Fan Nation: kept 184
 
 ==================================================
 Scraping: RMFN All (shopify_store)
@@ -153,7 +153,7 @@ Scraping: RMFN All (shopify_store)
   ✗ https://rmfnvinyl.com/collections/all/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://rmfnvinyl.com/products.json?limit=250 -> 250 products
 RMFN All: 250 products via Shopify JSON
-RMFN All: kept 183
+RMFN All: kept 184
 
 ==================================================
 Scraping: Sumerian Records (shopify_store)
@@ -165,8 +165,8 @@ Sumerian Records: kept 83
 ==================================================
 Scraping: Solid State Records (shopify_store)
 ==================================================
-  ✓ https://solidstaterecords.store/products.json?limit=250 -> 184 products
-Solid State Records: 184 products via Shopify JSON
+  ✓ https://solidstaterecords.store/products.json?limit=250 -> 183 products
+Solid State Records: 183 products via Shopify JSON
 Solid State Records: kept 68
 
 ==================================================
@@ -175,8 +175,8 @@ Scraping: Solid State Vinyl (shopify_store)
   -> retry 1/2 for https://solidstaterecords.store/collections/vinyl/products.json/products.json?limit=250 | HTTP Error 404: Not Found
   -> retry 2/2 for https://solidstaterecords.store/collections/vinyl/products.json/products.json?limit=250 | HTTP Error 404: Not Found
   ✗ https://solidstaterecords.store/collections/vinyl/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
-  ✓ https://solidstaterecords.store/products.json?limit=250 -> 184 products
-Solid State Vinyl: 184 products via Shopify JSON
+  ✓ https://solidstaterecords.store/products.json?limit=250 -> 183 products
+Solid State Vinyl: 183 products via Shopify JSON
 Solid State Vinyl: kept 68
 
 ==================================================
@@ -413,14 +413,14 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2619 normalized vinyl listings
+[Stage2] 2615 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 9957 entries
-[Discogs] Enriching 2619 vinyl records with Mint pricing...
-[Discogs] Cache saved (9957 entries)
+[Discogs] Loaded cache with 9963 entries
+[Discogs] Enriching 2615 vinyl records with Mint pricing...
+[Discogs] Cache saved (9963 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 415098 bytes
+[UpcomingVinyl] Got 415254 bytes
 [UpcomingVinyl] Found 471 raw record URLs
 [UpcomingVinyl] MATCH: Bleed From Within | Era
 [UpcomingVinyl] MATCH: Bleed From Within | Fracture
@@ -450,7 +450,7 @@ SCRAPING UPCOMING VINYL RELEASES
 [UpcomingVinyl] MATCH: Yellowcard | Better Days
 [UpcomingVinyl] Total Korndog matches: 6
 [UpcomingVinyl] 6 whitelist matches saved to upcoming_releases.json
-[BuySignals] 210 qualified signals saved
+[BuySignals] 202 qualified signals saved
 
 ==================================================
 SOURCE STATUS SUMMARY
@@ -458,23 +458,23 @@ SOURCE STATUS SUMMARY
   Rollin Records: 229 deals
   Rollin Preorders: 229 deals
   Sound of Vinyl: 230 deals
-  uDiscover Music: 94 deals
-  Fearless Records: 87 deals
-  Fearless Vinyl: 87 deals
+  uDiscover Music: 96 deals
+  Fearless Records: 79 deals
+  Fearless Vinyl: 79 deals
   Rise Records: 95 deals
   Rise All: 95 deals
   Brooklyn Vegan: 119 deals
-  Revolver: 119 deals
+  Revolver: 120 deals
   Newbury Comics: 200 deals
   Newbury Preorders: 200 deals
-  Craft Recordings: 96 deals
+  Craft Recordings: 94 deals
   MNRK Heavy: 126 deals
   Equal Vision: 100 deals
-  Rhino: 164 deals
+  Rhino: 166 deals
   Interscope Records: 150 deals
   SharpTone Records: 114 deals
-  Rock Metal Fan Nation: 183 deals
-  RMFN All: 183 deals
+  Rock Metal Fan Nation: 184 deals
+  RMFN All: 184 deals
   Sumerian Records: 83 deals
   Solid State Records: 68 deals
   Solid State Vinyl: 68 deals
@@ -499,9 +499,9 @@ SOURCE STATUS SUMMARY
 ----- SOURCE SUMMARY -----
 Amazon: 1
 Brooklyn Vegan: 119
-Craft Recordings: 96
+Craft Recordings: 94
 Equal Vision: 100
-Fearless Records: 87
+Fearless Records: 79
 Hopeless Records: 67
 Hot Topic: 14
 Interscope Records: 150
@@ -509,10 +509,10 @@ MNRK Heavy: 126
 Newbury Comics: 200
 Pirates Press Records: 103
 Pure Noise Records: 88
-Revolver: 119
-Rhino: 164
+Revolver: 120
+Rhino: 166
 Rise Records: 95
-Rock Metal Fan Nation: 183
+Rock Metal Fan Nation: 184
 Rollin Records: 229
 SharpTone Records: 114
 Solid State Records: 68
@@ -520,5 +520,5 @@ Sound of Vinyl: 230
 Spinefarm Records: 88
 Sumerian Records: 82
 Target: 1
-uDiscover Music: 94
+uDiscover Music: 96
 Walmart: 1
