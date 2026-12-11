@@ -109115,5 +109115,147 @@
     "discogs_num_for_sale": 7,
     "discogs_have": 199,
     "discogs_want": 13
+  },
+  "niis|play niis purple and yellow smush ep": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "niis|play niis blue galaxy ep": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "universal|mot rhead the world is ours vol 2 anyplace crazy as anywhere else 2": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "universal|mot rhead the world is ours vol 1 everywhere further than everyplace else 2": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "universal|the cranberries wake up and smell the coffee 25th anniversary": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.7323,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "universal|john williams john williams legacy 2": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.7129,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "thelonious monk|brilliant corners": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Thelonious Monk",
+    "discogs_title": "Brilliant Corners",
+    "discogs_release_id": 10322532,
+    "discogs_url": "https://www.discogs.com/release/10322532-Thelonious-Monk-Brilliant-Corners",
+    "discogs_mint_price": 25.0,
+    "discogs_lowest": 25.0,
+    "discogs_num_for_sale": 3,
+    "discogs_have": 37,
+    "discogs_want": 209
+  },
+  "wes montgomery trio|the wes montgomery trio": {
+    "discogs_found": true,
+    "discogs_match_confidence": 0.9744,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "The Wes Montgomery Trio",
+    "discogs_title": "The Wes Montgomery Trio",
+    "discogs_release_id": 8491755,
+    "discogs_url": "https://www.discogs.com/release/8491755-The-Wes-Montgomery-Trio-The-Wes-Montgomery-Trio",
+    "discogs_mint_price": 54.35,
+    "discogs_lowest": 54.35,
+    "discogs_num_for_sale": 1,
+    "discogs_have": 139,
+    "discogs_want": 206
+  },
+  "anarchy in the u k|the uk and us singles": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.742,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "otis redding|the definitive studio album collection": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Otis Redding",
+    "discogs_title": "The Definitive Studio Album Collection",
+    "discogs_release_id": 11285748,
+    "discogs_url": "https://www.discogs.com/release/11285748-Otis-Redding-The-Definitive-Studio-Album-Collection",
+    "discogs_mint_price": 6.99,
+    "discogs_lowest": 6.99,
+    "discogs_num_for_sale": 31,
+    "discogs_have": 1898,
+    "discogs_want": 600
+  },
+  "mark knopfler|the studio albums 1996 2007": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Mark Knopfler",
+    "discogs_title": "The Studio Albums 1996-2007",
+    "discogs_release_id": 20432557,
+    "discogs_url": "https://www.discogs.com/release/20432557-Mark-Knopfler-The-Studio-Albums-1996-2007",
+    "discogs_mint_price": 54.34,
+    "discogs_lowest": 54.34,
+    "discogs_num_for_sale": 19,
+    "discogs_have": 2082,
+    "discogs_want": 395
+  },
+  "john prine|live at the other end december 1975": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.2636,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "genesis|the last domino": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Genesis",
+    "discogs_title": "The Last Domino?",
+    "discogs_release_id": 20264347,
+    "discogs_url": "https://www.discogs.com/release/20264347-Genesis-The-Last-Domino",
+    "discogs_mint_price": 59.0,
+    "discogs_lowest": 59.0,
+    "discogs_num_for_sale": 24,
+    "discogs_have": 1365,
+    "discogs_want": 175
   }
 }
