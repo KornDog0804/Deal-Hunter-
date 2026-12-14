@@ -1,12 +1,9 @@
-[PriceLookup] Loaded 2383 deals
+[PriceLookup] Loaded 2382 deals
 [PriceLookup] Cache TTL: 7 days
 [PriceLookup] Min score for lookup: 45
-[PriceLookup] Eligible deals (score >= 45): 2380
-[PriceLookup] Cache entries: 10027
-[Discogs] Stats error for release 38930947: HTTP Error 429: Too Many Requests
+[PriceLookup] Eligible deals (score >= 45): 2379
+[PriceLookup] Cache entries: 10042
 [PriceLookup] Progress: 25 lookups done...
-[Discogs] Rate limited, sleeping 5s...
-[Discogs] Rate limited, sleeping 5s...
 [PriceLookup] Progress: 50 lookups done...
 [PriceLookup] Progress: 75 lookups done...
 [PriceLookup] Progress: 100 lookups done...
@@ -19,13 +16,11 @@
 [PriceLookup] Progress: 275 lookups done...
 [PriceLookup] Progress: 300 lookups done...
 [PriceLookup] Progress: 325 lookups done...
-[PriceLookup] Progress: 350 lookups done...
-[PriceLookup] Hit max lookups cap (350), stopping
 
 [PriceLookup] Summary:
-  Lookups performed: 350
-  Cache hits: 1988
-  Skipped (low score): 0
-  Deals enriched with real prices: 1158
+  Lookups performed: 339
+  Cache hits: 2040
+  Skipped (low score): 3
+  Deals enriched with real prices: 1190
 [PriceLookup] Updated /home/runner/work/Deal-Hunter-/Deal-Hunter-/live_deals.json
-[PriceLookup] Cache saved (10042 entries)
+[PriceLookup] Cache saved (10048 entries)
