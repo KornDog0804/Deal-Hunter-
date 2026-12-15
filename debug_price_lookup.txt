@@ -1,10 +1,11 @@
-[PriceLookup] Loaded 2382 deals
+[PriceLookup] Loaded 2408 deals
 [PriceLookup] Cache TTL: 7 days
 [PriceLookup] Min score for lookup: 45
-[PriceLookup] Eligible deals (score >= 45): 2379
-[PriceLookup] Cache entries: 10042
+[PriceLookup] Eligible deals (score >= 45): 2405
+[PriceLookup] Cache entries: 10048
 [PriceLookup] Progress: 25 lookups done...
 [PriceLookup] Progress: 50 lookups done...
+[Discogs] Rate limited on price suggestions, sleeping 5s...
 [PriceLookup] Progress: 75 lookups done...
 [PriceLookup] Progress: 100 lookups done...
 [PriceLookup] Progress: 125 lookups done...
@@ -18,9 +19,9 @@
 [PriceLookup] Progress: 325 lookups done...
 
 [PriceLookup] Summary:
-  Lookups performed: 339
-  Cache hits: 2040
+  Lookups performed: 326
+  Cache hits: 2079
   Skipped (low score): 3
-  Deals enriched with real prices: 1190
+  Deals enriched with real prices: 1200
 [PriceLookup] Updated /home/runner/work/Deal-Hunter-/Deal-Hunter-/live_deals.json
-[PriceLookup] Cache saved (10048 entries)
+[PriceLookup] Cache saved (10075 entries)
