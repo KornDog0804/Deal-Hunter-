@@ -68968,7 +68968,7 @@
     "artist": "Unknown Artist",
     "title": "I Know Too Much Pearl Sunrise Vinyl (Signed)",
     "found": false,
-    "cached_at": "2026-10-01T19:23:39.225895"
+    "cached_at": "2026-12-16T21:59:39.444563"
   },
   "unknown artist::in my mind lp": {
     "artist": "Unknown Artist",
@@ -77239,13 +77239,13 @@
     "artist": "Unknown Artist",
     "title": "Ready For Confetti Test Pressing",
     "found": false,
-    "cached_at": "2026-11-27T22:34:46.751132"
+    "cached_at": "2026-12-16T21:59:30.411776"
   },
   "unknown artist::gravitational forces test pressing": {
     "artist": "Unknown Artist",
     "title": "Gravitational Forces Test Pressing",
     "found": false,
-    "cached_at": "2026-11-27T22:34:48.031699"
+    "cached_at": "2026-12-16T21:59:31.716506"
   },
   "unknown artist::lechuza test pressing": {
     "artist": "Unknown Artist",
@@ -77257,7 +77257,7 @@
     "artist": "Unknown Artist",
     "title": "Cosmic Egg Test Pressing",
     "found": false,
-    "cached_at": "2026-12-06T21:40:06.740010"
+    "cached_at": "2026-12-16T21:59:33.016810"
   },
   "ben harper::live from mars 4lp": {
     "artist": "Ben Harper",
@@ -102522,5 +102522,104 @@
     "title": "Ethel Cain Perverts Triple Vinyl LP",
     "found": false,
     "cached_at": "2026-12-16T07:07:57.198910"
+  },
+  "universal::ferris buellers day off soundtrack deluxe 2lp translucent red milky white vinyl": {
+    "artist": "Universal",
+    "title": "FERRIS BUELLER'S DAY OFF SOUNDTRACK DELUXE 2LP (Translucent Red & Milky White Vinyl)",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:13.475547"
+  },
+  "various artists::ferris buellers day off 40th anniversary edition deluxe 2lp": {
+    "artist": "Various Artists",
+    "title": "Ferris Bueller's Day Off (40th Anniversary Edition) (Deluxe 2-LP)",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:14.775546"
+  },
+  "various artists::ferris buellers day off 40th anniversary edition varse sarabande exclusive leopard print splatter color 2lp": {
+    "artist": "Various Artists",
+    "title": "Ferris Bueller's Day Off (40th Anniversary Edition) (Varèse Sarabande Exclusive \"Leopard Print Splatter\" Color 2-LP)",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:16.115346"
+  },
+  "unknown artist::eyes open 20 year anniversary special edition gold 2lp": {
+    "artist": "Unknown Artist",
+    "title": "Eyes Open (20 Year Anniversary Special Edition Gold) 2LP",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:17.415736"
+  },
+  "universal::ferris buellers day off soundtrack lp": {
+    "artist": "Universal",
+    "title": "FERRIS BUELLER'S DAY OFF SOUNDTRACK LP",
+    "found": true,
+    "cached_at": "2026-12-16T21:59:21.264732",
+    "lowest_price": 30.0,
+    "num_for_sale": 9,
+    "price_mint": 52.25,
+    "price_nm": 46.75,
+    "price_vgplus": 35.75,
+    "price_vg": 24.75,
+    "suggested_sell_price": 46.75,
+    "release_id": 25149331,
+    "discogs_url": "https://www.discogs.com/release/25149331"
+  },
+  "ferris buellers day off soundtrack lp exclusive::race car red vinyl": {
+    "artist": "FERRIS BUELLER'S DAY OFF SOUNDTRACK LP (Exclusive",
+    "title": "Race Car Red Vinyl)",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:22.586685"
+  },
+  "various artists::ferris buellers day off 40th anniversary edition lp": {
+    "artist": "Various Artists",
+    "title": "Ferris Bueller's Day Off (40th Anniversary Edition) (LP)",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:23.865624"
+  },
+  "the feelies::only life opaque dark indigo vinyl": {
+    "artist": "The Feelies",
+    "title": "Only Life [Opaque Dark Indigo Vinyl]",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:25.153548"
+  },
+  "unknown artist::paradise theater lp": {
+    "artist": "Unknown Artist",
+    "title": "Paradise Theater LP",
+    "found": true,
+    "cached_at": "2026-12-16T21:59:29.007656",
+    "lowest_price": 2.14,
+    "num_for_sale": 12,
+    "price_mint": 13.75,
+    "price_nm": 12.3,
+    "price_vgplus": 9.41,
+    "price_vg": 6.51,
+    "suggested_sell_price": 12.3,
+    "release_id": 9971651,
+    "discogs_url": "https://www.discogs.com/release/9971651"
+  },
+  "unknown artist::second coming 180g 2lp": {
+    "artist": "Unknown Artist",
+    "title": "Second Coming 180G 2LP",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:34.314800"
+  },
+  "unknown artist::the grand illusion lp": {
+    "artist": "Unknown Artist",
+    "title": "The Grand Illusion LP",
+    "found": true,
+    "cached_at": "2026-12-16T21:59:38.146349",
+    "lowest_price": 4.84,
+    "num_for_sale": 8,
+    "price_mint": 30.53,
+    "price_nm": 27.32,
+    "price_vgplus": 20.89,
+    "price_vg": 14.46,
+    "suggested_sell_price": 27.32,
+    "release_id": 14507139,
+    "discogs_url": "https://www.discogs.com/release/14507139"
+  },
+  "unknown artist::casablanco signed gold vinyl": {
+    "artist": "Unknown Artist",
+    "title": "Casablanco Signed Gold Vinyl",
+    "found": false,
+    "cached_at": "2026-12-16T21:59:40.724540"
   }
 }
