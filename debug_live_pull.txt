@@ -70,21 +70,21 @@ Scraping: Brooklyn Vegan (shopify_store)
 ==================================================
   ✓ https://shop.brooklynvegan.com/products.json?limit=250 -> 250 products
 Brooklyn Vegan: 250 products via Shopify JSON
-Brooklyn Vegan: kept 17
+Brooklyn Vegan: kept 20
 
 ==================================================
 Scraping: Revolver (shopify_store)
 ==================================================
   ✓ https://shop.revolvermag.com/products.json?limit=250 -> 250 products
 Revolver: 250 products via Shopify JSON
-Revolver: kept 17
+Revolver: kept 20
 
 ==================================================
 Scraping: Newbury Comics (shopify_store)
 ==================================================
   ✓ https://www.newburycomics.com/products.json?limit=250 -> 250 products
 Newbury Comics: 250 products via Shopify JSON
-Newbury Comics: kept 199
+Newbury Comics: kept 198
 
 ==================================================
 Scraping: Newbury Preorders (shopify_store)
@@ -94,14 +94,14 @@ Scraping: Newbury Preorders (shopify_store)
   ✗ https://www.newburycomics.com/collections/pre-orders/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://www.newburycomics.com/products.json?limit=250 -> 250 products
 Newbury Preorders: 250 products via Shopify JSON
-Newbury Preorders: kept 199
+Newbury Preorders: kept 198
 
 ==================================================
 Scraping: Craft Recordings (shopify_store)
 ==================================================
   ✓ https://craftrecordings.com/products.json?limit=250 -> 250 products
 Craft Recordings: 250 products via Shopify JSON
-Craft Recordings: kept 95
+Craft Recordings: kept 93
 
 ==================================================
 Scraping: MNRK Heavy (shopify_store)
@@ -129,7 +129,7 @@ Scraping: Interscope Records (shopify_store)
 ==================================================
   ✓ https://interscope.com/products.json?limit=250 -> 250 products
 Interscope Records: 250 products via Shopify JSON
-Interscope Records: kept 141
+Interscope Records: kept 145
 
 ==================================================
 Scraping: SharpTone Records (shopify_store)
@@ -413,14 +413,14 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2384 normalized vinyl listings
+[Stage2] 2391 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 10035 entries
-[Discogs] Enriching 2384 vinyl records with Mint pricing...
-[Discogs] Cache saved (10035 entries)
+[Discogs] Loaded cache with 10051 entries
+[Discogs] Enriching 2391 vinyl records with Mint pricing...
+[Discogs] Cache saved (10051 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,13 +440,13 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 351481 bytes
-[UpcomingVinyl] Found 403 raw record URLs
+[UpcomingVinyl] Got 361986 bytes
+[UpcomingVinyl] Found 416 raw record URLs
 [UpcomingVinyl] MATCH: Nothing More | Nothing More 10th Anniversary
 [UpcomingVinyl] MATCH: The Doobie Brothers | Takin It To The Streets
 [UpcomingVinyl] Total Korndog matches: 2
 [UpcomingVinyl] 2 whitelist matches saved to upcoming_releases.json
-[BuySignals] 148 qualified signals saved
+[BuySignals] 149 qualified signals saved
 
 ==================================================
 SOURCE STATUS SUMMARY
@@ -459,15 +459,15 @@ SOURCE STATUS SUMMARY
   Fearless Vinyl: 77 deals
   Rise Records: 94 deals
   Rise All: 94 deals
-  Brooklyn Vegan: 17 deals
-  Revolver: 17 deals
-  Newbury Comics: 199 deals
-  Newbury Preorders: 199 deals
-  Craft Recordings: 95 deals
+  Brooklyn Vegan: 20 deals
+  Revolver: 20 deals
+  Newbury Comics: 198 deals
+  Newbury Preorders: 198 deals
+  Craft Recordings: 93 deals
   MNRK Heavy: 125 deals
   Equal Vision: 101 deals
   Rhino: 150 deals
-  Interscope Records: 141 deals
+  Interscope Records: 145 deals
   SharpTone Records: 113 deals
   Rock Metal Fan Nation: 183 deals
   RMFN All: 183 deals
@@ -494,18 +494,18 @@ SOURCE STATUS SUMMARY
   Amazon: 1 catalog portal
 ----- SOURCE SUMMARY -----
 Amazon: 1
-Brooklyn Vegan: 17
-Craft Recordings: 95
+Brooklyn Vegan: 20
+Craft Recordings: 93
 Equal Vision: 101
 Fearless Records: 77
 Hopeless Records: 66
 Hot Topic: 13
-Interscope Records: 141
+Interscope Records: 145
 MNRK Heavy: 125
-Newbury Comics: 199
+Newbury Comics: 198
 Pirates Press Records: 102
 Pure Noise Records: 88
-Revolver: 17
+Revolver: 20
 Rhino: 150
 Rise Records: 94
 Rock Metal Fan Nation: 183
