@@ -895,44 +895,6 @@
     "discogs_num_for_sale": 0
   },
   {
-    "artist": "My Chemical Romance",
-    "title": "The Black Parade 20th Anniversary Deluxe Edition (Tan & Black Galaxy)",
-    "raw_title": "My Chemical Romance The Black Parade 20th Anniversary Deluxe Edition (Tan & Black Galaxy) Double Vinyl LP Hot Topic Exclusive",
-    "price": 42.0,
-    "source": "Hot Topic",
-    "source_type": "html_store",
-    "link": "https://www.hottopic.com/product/my-chemical-romance-the-black-parade-20th-anniversary-deluxe-edition-tan-black-galaxy-double-vinyl-lp-hot-topic-exclusive/37053523.html",
-    "image": "https://cdn.media.amplience.net/s/hottopic/37053522_hi?h=630",
-    "score": 68,
-    "stage2_score": 68,
-    "quality": "watch",
-    "signals": [
-      "exclusive",
-      "anniversary",
-      "deluxe",
-      "2lp"
-    ],
-    "release_key": "my chemical romance::the black parade 20th anniversary deluxe edition tan black galaxy",
-    "version": "exclusive anniversary deluxe",
-    "format": "vinyl",
-    "buyer_score": 87,
-    "inventory_lane": "Bread & Butter",
-    "customer_lanes": [
-      "Collector",
-      "Gift Buyer"
-    ],
-    "decision": "BUY NOW",
-    "recommended_qty": 0,
-    "sale_price": 0,
-    "margin_dollars": 0,
-    "store_fit": "High Traffic",
-    "why_buy": "Bread & Butter, strong dollar margin, steady mover, collector appeal, buy now",
-    "shelf_placement": "Main Floor",
-    "discogs_mint_price": 0,
-    "discogs_lowest": 0,
-    "discogs_num_for_sale": 0
-  },
-  {
     "artist": "Epilogue: The Cellar Tapes (Mahogany Smoke LP",
     "title": "Exclusive) (Limited Edition of 500)",
     "raw_title": "Epilogue: The Cellar Tapes (Mahogany Smoke LP - Exclusive) (Limited Edition of 500)",
@@ -2813,42 +2775,6 @@
       "under-$25"
     ],
     "release_key": "circa survive::on letting go white w blue orange black splatter limited to 2 000",
-    "version": "limited splatter",
-    "format": "vinyl",
-    "buyer_score": 100,
-    "inventory_lane": "Trend / Hype",
-    "customer_lanes": [
-      "Collector"
-    ],
-    "decision": "BUY NOW",
-    "recommended_qty": 0,
-    "sale_price": 0,
-    "margin_dollars": 0,
-    "store_fit": "Attention Grabber",
-    "why_buy": "Trend / Hype, strong dollar margin, collector appeal, buy now",
-    "shelf_placement": "Front Table",
-    "discogs_mint_price": 0,
-    "discogs_lowest": 0,
-    "discogs_num_for_sale": 0
-  },
-  {
-    "artist": "Circa Survive",
-    "title": "Juturna • Orange And White Swirl w/ Blue & Black Splatter • Limited to 2,000",
-    "raw_title": "Juturna • Orange And White Swirl w/ Blue & Black Splatter • Limited to 2,000",
-    "price": 25.0,
-    "source": "Equal Vision",
-    "source_type": "shopify_store",
-    "link": "https://equalvision.com/products/csv0jtrnrs-lp",
-    "image": "https://cdn.shopify.com/s/files/1/0465/3940/7526/products/57496cbebbfa4821b67aa10f9e3bef8d.jpg?v=1705933868",
-    "score": 60,
-    "stage2_score": 60,
-    "quality": "watch",
-    "signals": [
-      "limited",
-      "splatter",
-      "under-$25"
-    ],
-    "release_key": "circa survive::juturna orange and white swirl w blue black splatter limited to 2 000",
     "version": "limited splatter",
     "format": "vinyl",
     "buyer_score": 100,
