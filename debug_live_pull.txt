@@ -29,7 +29,7 @@ Scraping: uDiscover Music (shopify_store)
 ==================================================
   ✓ https://shop.udiscovermusic.com/products.json?limit=250 -> 250 products
 uDiscover Music: 250 products via Shopify JSON
-uDiscover Music: kept 105
+uDiscover Music: kept 108
 
 ==================================================
 Scraping: Fearless Records (shopify_store)
@@ -108,7 +108,7 @@ Scraping: MNRK Heavy (shopify_store)
 ==================================================
   ✓ https://mnrkheavy.com/products.json?limit=250 -> 250 products
 MNRK Heavy: 250 products via Shopify JSON
-MNRK Heavy: kept 125
+MNRK Heavy: kept 128
 
 ==================================================
 Scraping: Equal Vision (shopify_store)
@@ -413,13 +413,13 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2391 normalized vinyl listings
+[Stage2] 2397 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
 [Discogs] Loaded cache with 10051 entries
-[Discogs] Enriching 2391 vinyl records with Mint pricing...
+[Discogs] Enriching 2397 vinyl records with Mint pricing...
 [Discogs] Cache saved (10051 entries)
 [Discogs] Enrichment complete!
 
@@ -427,7 +427,7 @@ ENRICHING WITH DISCOGS MINT PRICING
 SCRAPING r/VINYLRELEASES
 ==================================================
 [r/VinylReleases] HTTP 404 on https://www.reddit.com/r/VinylReleases/new/.rss?limit=50 (attempt 1)
-[r/VinylReleases] HTTP 429 on https://www.reddit.com/r/VinylReleases/new/.rss?limit=50 (attempt 2)
+[r/VinylReleases] HTTP 404 on https://www.reddit.com/r/VinylReleases/new/.rss?limit=50 (attempt 2)
 [r/VinylReleases] HTTP 429 on https://www.reddit.com/r/VinylReleases/new/.rss?limit=50 (attempt 3)
 [r/VinylReleases] Success on https://old.reddit.com/r/VinylReleases/new/.rss?limit=50
 
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 361986 bytes
+[UpcomingVinyl] Got 362520 bytes
 [UpcomingVinyl] Found 416 raw record URLs
 [UpcomingVinyl] MATCH: Nothing More | Nothing More 10th Anniversary
 [UpcomingVinyl] MATCH: The Doobie Brothers | Takin It To The Streets
@@ -454,7 +454,7 @@ SOURCE STATUS SUMMARY
   Rollin Records: 227 deals
   Rollin Preorders: 227 deals
   Sound of Vinyl: 230 deals
-  uDiscover Music: 105 deals
+  uDiscover Music: 108 deals
   Fearless Records: 77 deals
   Fearless Vinyl: 77 deals
   Rise Records: 94 deals
@@ -464,7 +464,7 @@ SOURCE STATUS SUMMARY
   Newbury Comics: 198 deals
   Newbury Preorders: 198 deals
   Craft Recordings: 93 deals
-  MNRK Heavy: 125 deals
+  MNRK Heavy: 128 deals
   Equal Vision: 101 deals
   Rhino: 150 deals
   Interscope Records: 145 deals
@@ -501,7 +501,7 @@ Fearless Records: 77
 Hopeless Records: 66
 Hot Topic: 13
 Interscope Records: 145
-MNRK Heavy: 125
+MNRK Heavy: 128
 Newbury Comics: 198
 Pirates Press Records: 102
 Pure Noise Records: 88
@@ -516,5 +516,5 @@ Sound of Vinyl: 230
 Spinefarm Records: 88
 Sumerian Records: 82
 Target: 1
-uDiscover Music: 105
+uDiscover Music: 108
 Walmart: 1
