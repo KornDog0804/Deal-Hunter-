@@ -109727,5 +109727,110 @@
     "discogs_mint_price": 0,
     "discogs_lowest": 0,
     "discogs_num_for_sale": 0
+  },
+  "kiss|icon 1": {
+    "discogs_found": true,
+    "discogs_match_confidence": 0.9456,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Kiss",
+    "discogs_title": "Icon",
+    "discogs_release_id": 29087725,
+    "discogs_url": "https://www.discogs.com/release/29087725-Kiss-Icon",
+    "discogs_mint_price": 16.95,
+    "discogs_lowest": 16.95,
+    "discogs_num_for_sale": 25,
+    "discogs_have": 1255,
+    "discogs_want": 77
+  },
+  "def leppard|slang 2": {
+    "discogs_found": true,
+    "discogs_match_confidence": 0.9456,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Def Leppard",
+    "discogs_title": "Slang",
+    "discogs_release_id": 37099620,
+    "discogs_url": "https://www.discogs.com/release/37099620-Def-Leppard-Slang",
+    "discogs_mint_price": 20.0,
+    "discogs_lowest": 20.0,
+    "discogs_num_for_sale": 158,
+    "discogs_have": 1451,
+    "discogs_want": 73
+  },
+  "various artists|sing 2 2": {
+    "discogs_found": true,
+    "discogs_match_confidence": 0.92,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Various",
+    "discogs_title": "Sing 2 (Original Motion Picture Soundtrack)",
+    "discogs_release_id": 21945289,
+    "discogs_url": "https://www.discogs.com/release/21945289-Various-Sing-2-Original-Motion-Picture-Soundtrack",
+    "discogs_mint_price": 10.0,
+    "discogs_lowest": 10.0,
+    "discogs_num_for_sale": 36,
+    "discogs_have": 1508,
+    "discogs_want": 194
+  },
+  "various artists|ferris bueller s day off": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "black crown initiate|selves we cannot forgive test pressing": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "black crown initiate|the wreckage of stars test pressing": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|second coming 180g 2": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.742,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|the grand illusion": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.7511,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|paradise theater": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.7511,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|casablanco signed gold": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.7323,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
   }
 }
