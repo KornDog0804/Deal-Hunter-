@@ -5,7 +5,7 @@ Scraping: Rollin Records (shopify_store)
 ==================================================
   ✓ https://rollinrecs.com/products.json?limit=250 -> 250 products
 Rollin Records: 250 products via Shopify JSON
-Rollin Records: kept 227
+Rollin Records: kept 238
 
 ==================================================
 Scraping: Rollin Preorders (shopify_store)
@@ -15,7 +15,7 @@ Scraping: Rollin Preorders (shopify_store)
   ✗ https://rollinrecs.com/collections/pre-orders/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://rollinrecs.com/products.json?limit=250 -> 250 products
 Rollin Preorders: 250 products via Shopify JSON
-Rollin Preorders: kept 227
+Rollin Preorders: kept 238
 
 ==================================================
 Scraping: Sound of Vinyl (shopify_store)
@@ -108,7 +108,7 @@ Scraping: MNRK Heavy (shopify_store)
 ==================================================
   ✓ https://mnrkheavy.com/products.json?limit=250 -> 250 products
 MNRK Heavy: 250 products via Shopify JSON
-MNRK Heavy: kept 127
+MNRK Heavy: kept 126
 
 ==================================================
 Scraping: Equal Vision (shopify_store)
@@ -222,7 +222,7 @@ Scraping: Pirates Press Records (shopify_store)
 ==================================================
   ✓ https://shop.piratespressrecords.com/products.json?limit=250 -> 250 products
 Pirates Press Records: 250 products via Shopify JSON
-Pirates Press Records: kept 102
+Pirates Press Records: kept 103
 
 ==================================================
 Scraping: Smartpunk Records (shopify_store)
@@ -338,7 +338,7 @@ Merchbar: HTML source failed | HTTP Error 429: Too Many Requests
 Scraping: Hot Topic (html_store)
 ==================================================
 Hot Topic: found 42 HTML links
-Hot Topic: kept 13
+Hot Topic: kept 14
 
 ==================================================
 Scraping: Deep Discount (html_store)
@@ -413,14 +413,14 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2404 normalized vinyl listings
+[Stage2] 2416 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 10061 entries
-[Discogs] Enriching 2404 vinyl records with Mint pricing...
-[Discogs] Cache saved (10061 entries)
+[Discogs] Loaded cache with 10069 entries
+[Discogs] Enriching 2416 vinyl records with Mint pricing...
+[Discogs] Cache saved (10069 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -445,13 +445,13 @@ SCRAPING UPCOMING VINYL RELEASES
 [UpcomingVinyl] MATCH: Nothing More | Nothing More 10th Anniversary
 [UpcomingVinyl] Total Korndog matches: 1
 [UpcomingVinyl] 1 whitelist matches saved to upcoming_releases.json
-[BuySignals] 150 qualified signals saved
+[BuySignals] 152 qualified signals saved
 
 ==================================================
 SOURCE STATUS SUMMARY
 ==================================================
-  Rollin Records: 227 deals
-  Rollin Preorders: 227 deals
+  Rollin Records: 238 deals
+  Rollin Preorders: 238 deals
   Sound of Vinyl: 230 deals
   uDiscover Music: 108 deals
   Fearless Records: 76 deals
@@ -463,7 +463,7 @@ SOURCE STATUS SUMMARY
   Newbury Comics: 198 deals
   Newbury Preorders: 198 deals
   Craft Recordings: 93 deals
-  MNRK Heavy: 127 deals
+  MNRK Heavy: 126 deals
   Equal Vision: 100 deals
   Rhino: 152 deals
   Interscope Records: 147 deals
@@ -476,14 +476,14 @@ SOURCE STATUS SUMMARY
   Pure Noise Records: 88 deals
   Hopeless Records: 66 deals
   Hopeless Shopify: FAILED: <urlopen error [Errno -2] Name or service not known>
-  Pirates Press Records: 102 deals
+  Pirates Press Records: 103 deals
   Smartpunk Records: FAILED: HTTP Error 404: Not Found
   Spinefarm Records: 88 deals
   InVogue Records: FAILED: <urlopen error [Errno -2] Name or service not known>
   Thriller Records: FAILED: <urlopen error [Errno -2] Name or service not known>
   UNFD: FAILED: <urlopen error [Errno -2] Name or service not known>
   Merchbar: FAILED: HTTP Error 429: Too Many Requests
-  Hot Topic: 13 deals
+  Hot Topic: 14 deals
   Deep Discount: FAILED: HTTP Error 404: Not Found
   Millions of Records: FAILED: <urlopen error [Errno -2] Name or service not known>
   IndieMerchstore: 0 deals
@@ -498,17 +498,17 @@ Craft Recordings: 93
 Equal Vision: 100
 Fearless Records: 76
 Hopeless Records: 66
-Hot Topic: 13
+Hot Topic: 14
 Interscope Records: 147
-MNRK Heavy: 127
+MNRK Heavy: 126
 Newbury Comics: 198
-Pirates Press Records: 102
+Pirates Press Records: 103
 Pure Noise Records: 88
 Revolver: 23
 Rhino: 152
 Rise Records: 94
 Rock Metal Fan Nation: 183
-Rollin Records: 227
+Rollin Records: 238
 SharpTone Records: 113
 Solid State Records: 68
 Sound of Vinyl: 230
