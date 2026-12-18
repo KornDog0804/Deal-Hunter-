@@ -109832,5 +109832,87 @@
     "discogs_mint_price": 0,
     "discogs_lowest": 0,
     "discogs_num_for_sale": 0
+  },
+  "universal|you can see everything 2": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.6652,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "damien rice|o": {
+    "discogs_found": true,
+    "discogs_match_confidence": 1.0,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Damien Rice",
+    "discogs_title": "O",
+    "discogs_release_id": 11293982,
+    "discogs_url": "https://www.discogs.com/release/11293982-Damien-Rice-O",
+    "discogs_mint_price": 32.26,
+    "discogs_lowest": 32.26,
+    "discogs_num_for_sale": 62,
+    "discogs_have": 5919,
+    "discogs_want": 1959
+  },
+  "unknown artist|summertime 12 single test pressing": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.463,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|goodbye 12 single test pressing": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.3967,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|cry 12 single test pressing": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.3774,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|free 6lack ivc edition test pressing": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.0,
+    "discogs_match_reason": "not_found",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "unknown artist|same difference 2 test pressing": {
+    "discogs_found": false,
+    "discogs_match_confidence": 0.2624,
+    "discogs_match_reason": "low_confidence",
+    "discogs_url": "",
+    "discogs_mint_price": 0,
+    "discogs_lowest": 0,
+    "discogs_num_for_sale": 0
+  },
+  "michael clifford sidequest|ultra": {
+    "discogs_found": true,
+    "discogs_match_confidence": 0.7979,
+    "discogs_match_reason": "matched",
+    "discogs_artist": "Depeche Mode",
+    "discogs_title": "Ultra",
+    "discogs_release_id": 11839811,
+    "discogs_url": "https://www.discogs.com/release/11839811-Depeche-Mode-Ultra",
+    "discogs_mint_price": 17.19,
+    "discogs_lowest": 17.19,
+    "discogs_num_for_sale": 65,
+    "discogs_have": 6310,
+    "discogs_want": 618
   }
 }
