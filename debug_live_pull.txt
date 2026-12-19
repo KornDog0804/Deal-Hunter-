@@ -428,7 +428,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 [r/VinylReleases] HTTP 404 on https://www.reddit.com/r/VinylReleases/new/.rss?limit=50 (attempt 1)
 [r/VinylReleases] HTTP 429 on https://www.reddit.com/r/VinylReleases/new/.rss?limit=50 (attempt 2)
-[r/VinylReleases] HTTP 429 on https://www.reddit.com/r/VinylReleases/new/.rss?limit=50 (attempt 3)
+[r/VinylReleases] HTTP 404 on https://www.reddit.com/r/VinylReleases/new/.rss?limit=50 (attempt 3)
 [r/VinylReleases] Success on https://old.reddit.com/r/VinylReleases/new/.rss?limit=50
 
 ==================================================
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 321475 bytes
+[UpcomingVinyl] Got 321607 bytes
 [UpcomingVinyl] Found 366 raw record URLs
 [UpcomingVinyl] MATCH: Nothing More | Nothing More 10th Anniversary
 [UpcomingVinyl] Total Korndog matches: 1
