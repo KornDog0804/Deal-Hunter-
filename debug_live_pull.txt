@@ -36,7 +36,7 @@ Scraping: Fearless Records (shopify_store)
 ==================================================
   ✓ https://store.fearlessrecords.com/products.json?limit=250 -> 250 products
 Fearless Records: 250 products via Shopify JSON
-Fearless Records: kept 76
+Fearless Records: kept 77
 
 ==================================================
 Scraping: Fearless Vinyl (shopify_store)
@@ -46,7 +46,7 @@ Scraping: Fearless Vinyl (shopify_store)
   ✗ https://store.fearlessrecords.com/collections/vinyl/products.json/products.json?limit=250 -> HTTP Error 404: Not Found
   ✓ https://store.fearlessrecords.com/products.json?limit=250 -> 250 products
 Fearless Vinyl: 250 products via Shopify JSON
-Fearless Vinyl: kept 76
+Fearless Vinyl: kept 77
 
 ==================================================
 Scraping: Rise Records (shopify_store)
@@ -413,14 +413,14 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2416 normalized vinyl listings
+[Stage2] 2417 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 10069 entries
-[Discogs] Enriching 2416 vinyl records with Mint pricing...
-[Discogs] Cache saved (10069 entries)
+[Discogs] Loaded cache with 10079 entries
+[Discogs] Enriching 2417 vinyl records with Mint pricing...
+[Discogs] Cache saved (10079 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 321811 bytes
+[UpcomingVinyl] Got 321475 bytes
 [UpcomingVinyl] Found 366 raw record URLs
 [UpcomingVinyl] MATCH: Nothing More | Nothing More 10th Anniversary
 [UpcomingVinyl] Total Korndog matches: 1
@@ -454,8 +454,8 @@ SOURCE STATUS SUMMARY
   Rollin Preorders: 238 deals
   Sound of Vinyl: 230 deals
   uDiscover Music: 108 deals
-  Fearless Records: 76 deals
-  Fearless Vinyl: 76 deals
+  Fearless Records: 77 deals
+  Fearless Vinyl: 77 deals
   Rise Records: 94 deals
   Rise All: 94 deals
   Brooklyn Vegan: 23 deals
@@ -496,7 +496,7 @@ Amazon: 1
 Brooklyn Vegan: 23
 Craft Recordings: 93
 Equal Vision: 100
-Fearless Records: 76
+Fearless Records: 77
 Hopeless Records: 66
 Hot Topic: 14
 Interscope Records: 147
