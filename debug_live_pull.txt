@@ -418,9 +418,9 @@ Amazon: exposing 1 affiliate vinyl catalog portal
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 10079 entries
+[Discogs] Loaded cache with 10084 entries
 [Discogs] Enriching 2421 vinyl records with Mint pricing...
-[Discogs] Cache saved (10079 entries)
+[Discogs] Cache saved (10084 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 321475 bytes
+[UpcomingVinyl] Got 321811 bytes
 [UpcomingVinyl] Found 366 raw record URLs
 [UpcomingVinyl] MATCH: Nothing More | Nothing More 10th Anniversary
 [UpcomingVinyl] Total Korndog matches: 1
