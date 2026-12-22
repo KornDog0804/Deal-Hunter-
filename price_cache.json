@@ -15152,17 +15152,8 @@
   "held::grey on new you anthem vinyl": {
     "artist": "Held.",
     "title": "GREY on New You Anthem Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:17.051171",
-    "lowest_price": 23.13,
-    "num_for_sale": 4,
-    "price_mint": 44.63,
-    "price_nm": 39.93,
-    "price_vgplus": 30.54,
-    "price_vg": 21.14,
-    "suggested_sell_price": 39.93,
-    "release_id": 37120656,
-    "discogs_url": "https://www.discogs.com/release/37120656"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:17.078830"
   },
   "black label society::sonic brew grey vinyl": {
     "artist": "Black Label Society",
@@ -16153,17 +16144,8 @@
   "bishops green::a chance to change": {
     "artist": "Bishops Green",
     "title": "A Chance To Change",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:09.836770",
-    "lowest_price": 21.49,
-    "num_for_sale": 6,
-    "price_mint": 29.37,
-    "price_nm": 26.28,
-    "price_vgplus": 20.09,
-    "price_vg": 13.91,
-    "suggested_sell_price": 26.28,
-    "release_id": 6949865,
-    "discogs_url": "https://www.discogs.com/release/6949865"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:03.269527"
   },
   "elton john::captain fantastic the brown dirt cowboy": {
     "artist": "Elton John",
@@ -18019,27 +18001,14 @@
   "haste the day::dissenter horizon vinyl": {
     "artist": "Haste The Day",
     "title": "Dissenter Horizon Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:48.952685",
-    "lowest_price": 75.0,
-    "num_for_sale": 1,
-    "price_mint": 71.25,
-    "price_nm": 63.75,
-    "price_vgplus": 48.75,
-    "price_vg": 33.75,
-    "suggested_sell_price": 63.75,
-    "release_id": 37635444,
-    "discogs_url": "https://www.discogs.com/release/37635444"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:36.923016"
   },
   "haste the day::dissenter float vinyl": {
     "artist": "Haste The Day",
     "title": "Dissenter Float Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:52.646335",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 37620390,
-    "discogs_url": "https://www.discogs.com/release/37620390"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:38.140191"
   },
   "haste the day::coward 10 year anniversary remixed and remastered": {
     "artist": "Haste The Day",
@@ -18083,17 +18052,8 @@
   "a100s::rude and lovely": {
     "artist": "A-100s",
     "title": "Rude And Lovely",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:14.864547",
-    "lowest_price": 22.99,
-    "num_for_sale": 7,
-    "price_mint": 50.97,
-    "price_nm": 45.61,
-    "price_vgplus": 34.88,
-    "price_vg": 24.15,
-    "suggested_sell_price": 45.61,
-    "release_id": 37866426,
-    "discogs_url": "https://www.discogs.com/release/37866426"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:45.289373"
   },
   "the aggrolites::super atomic lp": {
     "artist": "The Aggrolites",
@@ -18119,17 +18079,8 @@
   "mess::under attack": {
     "artist": "Mess",
     "title": "Under Attack",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:36.826361",
-    "lowest_price": 21.99,
-    "num_for_sale": 4,
-    "price_mint": 27.48,
-    "price_nm": 24.59,
-    "price_vgplus": 18.8,
-    "price_vg": 13.02,
-    "suggested_sell_price": 24.59,
-    "release_id": 27864738,
-    "discogs_url": "https://www.discogs.com/release/27864738"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:52.458840"
   },
   "the drowns::blacked out": {
     "artist": "The Drowns",
@@ -20660,45 +20611,37 @@
     "artist": "Oceana",
     "title": "Kaboom Black Zip-Up",
     "found": false,
-    "cached_at": "2026-12-15T11:07:50.999673"
+    "cached_at": "2026-12-22T20:08:31.660595"
   },
   "watchout theres ghosts::drip white zipup": {
     "artist": "Watchout! Theres Ghosts",
     "title": "Drip White Zip-Up",
     "found": false,
-    "cached_at": "2026-12-15T11:07:52.218669"
+    "cached_at": "2026-12-22T20:08:32.850882"
   },
   "recon::viper city black zipup": {
     "artist": "Recon",
     "title": "Viper City Black Zip-Up",
     "found": false,
-    "cached_at": "2026-12-15T11:07:53.448493"
+    "cached_at": "2026-12-22T20:08:34.042127"
   },
   "recon::deer black zipup": {
     "artist": "Recon",
     "title": "Deer Black Zip-Up",
     "found": false,
-    "cached_at": "2026-12-15T11:07:54.671050"
+    "cached_at": "2026-12-22T20:08:35.229716"
   },
   "the devil wears prada::dragonfly black zipup": {
     "artist": "The Devil Wears Prada",
     "title": "Dragonfly Black Zip-Up",
     "found": false,
-    "cached_at": "2026-12-15T11:07:55.922120"
+    "cached_at": "2026-12-22T20:08:36.430582"
   },
   "spiritbox::tsunami sea standard black vinyl lp": {
     "artist": "Spiritbox",
     "title": "Tsunami Sea Standard Black Vinyl LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:59.559517",
-    "num_for_sale": 0,
-    "price_mint": 91.04,
-    "price_nm": 81.46,
-    "price_vgplus": 62.29,
-    "price_vg": 43.12,
-    "suggested_sell_price": 81.46,
-    "release_id": 33473927,
-    "discogs_url": "https://www.discogs.com/release/33473927"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:37.620347"
   },
   "miss may i::rose black": {
     "artist": "Miss May I",
@@ -21480,7 +21423,7 @@
     "artist": "Downswing",
     "title": "And Everything Was Dark Half N Half",
     "found": false,
-    "cached_at": "2026-12-15T11:09:08.481166"
+    "cached_at": "2026-12-22T20:09:13.499505"
   },
   "the blue stones::hidden gems glow in the dark blue vinyl band variant": {
     "artist": "The Blue Stones",
@@ -21491,23 +21434,14 @@
   "crowbar::time heals nothing black vinyl": {
     "artist": "Crowbar",
     "title": "Time Heals Nothing Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:12.170486",
-    "lowest_price": 37.99,
-    "num_for_sale": 14,
-    "price_mint": 61.74,
-    "price_nm": 55.24,
-    "price_vgplus": 42.24,
-    "price_vg": 29.25,
-    "suggested_sell_price": 55.24,
-    "release_id": 18018994,
-    "discogs_url": "https://www.discogs.com/release/18018994"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:14.691993"
   },
   "rolo tomassi::in the echoes of all dreams on eco mix 10 graphite vinyl": {
     "artist": "Rolo Tomassi",
     "title": "In the Echoes of All Dreams on Eco Mix 10\" Graphite Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:09:13.408907"
+    "cached_at": "2026-12-22T20:09:15.879498"
   },
   "fox lake::new world heat tough love merge": {
     "artist": "Fox Lake",
@@ -21537,17 +21471,8 @@
   "dogma::dogma translucent galaxy vinyl": {
     "artist": "Dogma",
     "title": "Dogma Translucent Galaxy Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:24.349185",
-    "lowest_price": 50.0,
-    "num_for_sale": 7,
-    "price_mint": 102.14,
-    "price_nm": 91.39,
-    "price_vgplus": 69.89,
-    "price_vg": 48.38,
-    "suggested_sell_price": 91.39,
-    "release_id": 31142810,
-    "discogs_url": "https://www.discogs.com/release/31142810"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:19.469412"
   },
   "a killers confession::victim 2 on color in color vinyl": {
     "artist": "A Killer's Confession",
@@ -21558,78 +21483,44 @@
   "fair to midland::arrows anchors vinyl lp": {
     "artist": "Fair To Midland",
     "title": "Arrows & Anchors Vinyl LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:28.030290",
-    "num_for_sale": 0,
-    "price_mint": 163.88,
-    "price_nm": 146.62,
-    "price_vgplus": 112.12,
-    "price_vg": 77.62,
-    "suggested_sell_price": 146.62,
-    "release_id": 3538985,
-    "discogs_url": "https://www.discogs.com/release/3538985"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:20.670056"
   },
   "darkest hour::darkest hour godless prophets the migrant flora tri color vinyl": {
     "artist": "Darkest Hour",
     "title": "Darkest Hour: Godless Prophets & the Migrant Flora Tri Color Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:09:29.269357"
+    "cached_at": "2026-12-22T20:09:21.870511"
   },
   "the contortionist::clairvoyant black silver swirl vinyl": {
     "artist": "The Contortionist",
     "title": "Clairvoyant Black Silver Swirl Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:32.950989",
-    "lowest_price": 19.23,
-    "num_for_sale": 7,
-    "price_mint": 61.28,
-    "price_nm": 54.83,
-    "price_vgplus": 41.93,
-    "price_vg": 29.03,
-    "suggested_sell_price": 54.83,
-    "release_id": 25154623,
-    "discogs_url": "https://www.discogs.com/release/25154623"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:23.059535"
   },
   "earpeace::music earplugs": {
     "artist": "EARPEACE",
     "title": "MUSIC Earplugs",
     "found": false,
-    "cached_at": "2026-12-15T11:09:34.160865"
+    "cached_at": "2026-12-22T20:09:24.264290"
   },
   "fox lake::new world heat canary yellow magenta and black vinyl": {
     "artist": "Fox Lake",
     "title": "New World Heat Canary Yellow Magenta and Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:37.858857",
-    "lowest_price": 27.0,
-    "num_for_sale": 1,
-    "price_mint": 30.18,
-    "price_nm": 27.0,
-    "price_vgplus": 20.65,
-    "price_vg": 14.29,
-    "suggested_sell_price": 27.0,
-    "release_id": 35817997,
-    "discogs_url": "https://www.discogs.com/release/35817997"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:25.460893"
   },
   "high on fire::luminiferous on 3 color stripe vinyl": {
     "artist": "High On Fire",
     "title": "Luminiferous on 3 Color Stripe Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:09:39.079699"
+    "cached_at": "2026-12-22T20:09:26.650739"
   },
   "fox lake::new world heat graphite eco mix vinyl": {
     "artist": "Fox Lake",
     "title": "New World Heat Graphite Eco Mix Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:42.768827",
-    "num_for_sale": 0,
-    "price_mint": 21.85,
-    "price_nm": 19.55,
-    "price_vgplus": 14.95,
-    "price_vg": 10.35,
-    "suggested_sell_price": 19.55,
-    "release_id": 35392228,
-    "discogs_url": "https://www.discogs.com/release/35392228"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:27.850421"
   },
   "high on fire::cometh the storm two color variant": {
     "artist": "High On Fire",
@@ -21640,29 +21531,20 @@
   "the blue stones::pretty monster opaque blue lp": {
     "artist": "The Blue Stones",
     "title": "Pretty Monster Opaque Blue LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:46.458985",
-    "lowest_price": 32.25,
-    "num_for_sale": 1,
-    "price_mint": 41.45,
-    "price_nm": 37.08,
-    "price_vgplus": 28.36,
-    "price_vg": 19.63,
-    "suggested_sell_price": 37.08,
-    "release_id": 25218496,
-    "discogs_url": "https://www.discogs.com/release/25218496"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:29.039029"
   },
   "the blue stones::pretty monster metallic gold lp": {
     "artist": "The Blue Stones",
     "title": "Pretty Monster Metallic Gold LP",
     "found": false,
-    "cached_at": "2026-12-15T11:09:47.678609"
+    "cached_at": "2026-12-22T20:09:30.244010"
   },
   "the blue stones::pretty monster tiger marble vinyl": {
     "artist": "The Blue Stones",
     "title": "Pretty Monster Tiger Marble Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:09:48.910598"
+    "cached_at": "2026-12-22T20:09:31.429162"
   },
   "slomosa::tundra rock hand pour vinyl": {
     "artist": "Slomosa",
@@ -21682,31 +21564,14 @@
   "slomosa::tundra rock clear smoke vinyl": {
     "artist": "Slomosa",
     "title": "Tundra Rock Clear Smoke Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:52.561499",
-    "num_for_sale": 0,
-    "price_mint": 29.98,
-    "price_nm": 26.82,
-    "price_vgplus": 20.51,
-    "price_vg": 14.2,
-    "suggested_sell_price": 26.82,
-    "release_id": 31800593,
-    "discogs_url": "https://www.discogs.com/release/31800593"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:32.629603"
   },
   "dogma::dogma scarlet blood black mass drip vinyl": {
     "artist": "Dogma",
     "title": "Dogma Scarlet Blood / Black Mass Drip Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:56.276153",
-    "lowest_price": 25.75,
-    "num_for_sale": 7,
-    "price_mint": 51.08,
-    "price_nm": 45.7,
-    "price_vgplus": 34.95,
-    "price_vg": 24.19,
-    "suggested_sell_price": 45.7,
-    "release_id": 34773875,
-    "discogs_url": "https://www.discogs.com/release/34773875"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:33.822337"
   },
   "fox lake::new world heat citrus eco mix vinyl": {
     "artist": "Fox Lake",
@@ -21726,16 +21591,8 @@
   "dark chapel::spirit in the glass galaxy apple vinyl": {
     "artist": "Dark Chapel",
     "title": "‘Spirit In The Glass' Galaxy Apple Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:59.951529",
-    "num_for_sale": 0,
-    "price_mint": 35.19,
-    "price_nm": 31.49,
-    "price_vgplus": 24.08,
-    "price_vg": 16.67,
-    "suggested_sell_price": 31.49,
-    "release_id": 33347588,
-    "discogs_url": "https://www.discogs.com/release/33347588"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:35.008879"
   },
   "the blue stones::hidden gems sky blue lp": {
     "artist": "The Blue Stones",
@@ -21755,17 +21612,8 @@
   "underoath::the place after this one ruby vinyl": {
     "artist": "Underoath",
     "title": "The Place After This One Ruby Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:03.622129",
-    "lowest_price": 12.17,
-    "num_for_sale": 38,
-    "price_mint": 30.93,
-    "price_nm": 27.67,
-    "price_vgplus": 21.16,
-    "price_vg": 14.65,
-    "suggested_sell_price": 27.67,
-    "release_id": 33535914,
-    "discogs_url": "https://www.discogs.com/release/33535914"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:36.200710"
   },
   "the callous daoboys::i dont want to see you in heaven seattle vinyl": {
     "artist": "The Callous Daoboys",
@@ -21786,37 +21634,19 @@
     "artist": "Somnuri",
     "title": "Desiderium (VINYL TEST PRESSING)",
     "found": false,
-    "cached_at": "2026-12-15T11:10:04.861384"
+    "cached_at": "2026-12-22T20:09:37.399414"
   },
   "kittie::until the end": {
     "artist": "Kittie",
     "title": "Until The End",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:08.549510",
-    "lowest_price": 10.0,
-    "num_for_sale": 57,
-    "price_mint": 30.44,
-    "price_nm": 27.24,
-    "price_vgplus": 20.83,
-    "price_vg": 14.42,
-    "suggested_sell_price": 27.24,
-    "release_id": 26845898,
-    "discogs_url": "https://www.discogs.com/release/26845898"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:38.589474"
   },
   "ace frehley::space invader": {
     "artist": "Ace Frehley",
     "title": "Space Invader",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:12.223521",
-    "lowest_price": 22.25,
-    "num_for_sale": 9,
-    "price_mint": 68.65,
-    "price_nm": 61.42,
-    "price_vgplus": 46.97,
-    "price_vg": 32.52,
-    "suggested_sell_price": 61.42,
-    "release_id": 6016044,
-    "discogs_url": "https://www.discogs.com/release/6016044"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:39.780349"
   },
   "ace frehley::spaceman": {
     "artist": "Ace Frehley",
@@ -21852,40 +21682,31 @@
     "artist": "Mastiff Deprecipice",
     "title": "Vinyl Test Pressing",
     "found": false,
-    "cached_at": "2026-12-15T11:10:13.448783"
+    "cached_at": "2026-12-22T20:09:40.979308"
   },
   "a killers confession::victim 1 bleach mix 013 translucent lp": {
     "artist": "A Killer's Confession",
     "title": "Victim 1 Bleach Mix 013 Translucent LP",
     "found": false,
-    "cached_at": "2026-12-15T11:10:14.711181"
+    "cached_at": "2026-12-22T20:09:42.182025"
   },
   "kittie::kittie until the end deep purple vinyl": {
     "artist": "Kittie",
     "title": "Kittie ‘Until the End' Deep Purple Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:18.359223",
-    "lowest_price": 79.0,
-    "num_for_sale": 1,
-    "price_mint": 75.05,
-    "price_nm": 67.15,
-    "price_vgplus": 51.35,
-    "price_vg": 35.55,
-    "suggested_sell_price": 67.15,
-    "release_id": 32465808,
-    "discogs_url": "https://www.discogs.com/release/32465808"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:43.380726"
   },
   "kaonashi::why did you do it painted candy apple vinyl lp": {
     "artist": "Kaonashi",
     "title": "Why Did You Do It? • Painted Candy Apple • Vinyl LP",
     "found": false,
-    "cached_at": "2026-12-15T11:10:37.909810"
+    "cached_at": "2026-12-22T20:09:50.579679"
   },
   "lover the lord has left us::opaque white": {
     "artist": "Lover The Lord Has Left Us",
     "title": "Opaque White",
     "found": false,
-    "cached_at": "2026-12-15T11:10:40.429035"
+    "cached_at": "2026-12-22T20:09:52.971000"
   },
   "xo::circle logo black zipup": {
     "artist": "XO",
@@ -22685,32 +22506,14 @@
   "mothica::somewhere in between toasted peppermint vinyl": {
     "artist": "Mothica",
     "title": "Somewhere In Between Toasted Peppermint Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:39.507566",
-    "lowest_price": 27.0,
-    "num_for_sale": 19,
-    "price_mint": 23.75,
-    "price_nm": 21.25,
-    "price_vgplus": 16.25,
-    "price_vg": 11.25,
-    "suggested_sell_price": 21.25,
-    "release_id": 37095990,
-    "discogs_url": "https://www.discogs.com/release/37095990"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:25.970077"
   },
   "psychoframe::psychoframe salvation laughs in the face of a grieving mother blue salvation vinyl": {
     "artist": "Psycho-Frame",
     "title": "PSYCHO-FRAME -SALVATION LAUGHS IN THE FACE OF A GRIEVING MOTHER Blue Salvation Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:43.177837",
-    "lowest_price": 199.98,
-    "num_for_sale": 1,
-    "price_mint": 28.5,
-    "price_nm": 25.5,
-    "price_vgplus": 19.5,
-    "price_vg": 13.5,
-    "suggested_sell_price": 25.5,
-    "release_id": 36866653,
-    "discogs_url": "https://www.discogs.com/release/36866653"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:27.179150"
   },
   "dying wish::flesh stays together solid red vinyl": {
     "artist": "Dying Wish",
@@ -22760,156 +22563,68 @@
   "knosis::genknosis silver vinyl": {
     "artist": "Knosis",
     "title": "GENKNOSIS Silver Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:48.118110",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 35566897,
-    "discogs_url": "https://www.discogs.com/release/35566897"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:29.569049"
   },
   "knosis::genknosis clear vinyl": {
     "artist": "Knosis",
     "title": "GENKNOSIS Clear Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:51.750119",
-    "lowest_price": 21.51,
-    "num_for_sale": 19,
-    "price_mint": 34.09,
-    "price_nm": 30.5,
-    "price_vgplus": 23.32,
-    "price_vg": 16.15,
-    "suggested_sell_price": 30.5,
-    "release_id": 34797704,
-    "discogs_url": "https://www.discogs.com/release/34797704"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:30.765980"
   },
   "god complex::he watches in silence vinyl 12 black vinyl": {
     "artist": "God Complex",
     "title": "He Watches In Silence Vinyl (12'' Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:55.389697",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 33577281,
-    "discogs_url": "https://www.discogs.com/release/33577281"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:31.959505"
   },
   "senna::stranger to love clear vinyl": {
     "artist": "Senna",
     "title": "Stranger To Love Clear Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:59.147965",
-    "lowest_price": 10.37,
-    "num_for_sale": 6,
-    "price_mint": 120.74,
-    "price_nm": 108.03,
-    "price_vgplus": 82.61,
-    "price_vg": 57.19,
-    "suggested_sell_price": 108.03,
-    "release_id": 34322554,
-    "discogs_url": "https://www.discogs.com/release/34322554"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:33.162708"
   },
   "luna kills::deathmatch transparent magenta marble vinyl": {
     "artist": "LUNA KILLS",
     "title": "DEATHMATCH Transparent Magenta Marble Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:02.807722",
-    "lowest_price": 38.7,
-    "num_for_sale": 1,
-    "price_mint": 17.06,
-    "price_nm": 15.27,
-    "price_vgplus": 11.68,
-    "price_vg": 8.08,
-    "suggested_sell_price": 15.27,
-    "release_id": 33609567,
-    "discogs_url": "https://www.discogs.com/release/33609567"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:34.360735"
   },
   "oversize::vital signs vinyl": {
     "artist": "OVERSIZE",
     "title": "Vital Signs Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:06.537757",
-    "lowest_price": 17.0,
-    "num_for_sale": 9,
-    "price_mint": 23.58,
-    "price_nm": 21.1,
-    "price_vgplus": 16.13,
-    "price_vg": 11.17,
-    "suggested_sell_price": 21.1,
-    "release_id": 33314118,
-    "discogs_url": "https://www.discogs.com/release/33314118"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:35.550891"
   },
   "great american ghost::tragedy of the commons ghostly light blue vinyl": {
     "artist": "Great American Ghost",
     "title": "Tragedy of The Commons (Ghostly Light Blue Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:10.207021",
-    "num_for_sale": 0,
-    "price_mint": 23.65,
-    "price_nm": 21.16,
-    "price_vgplus": 16.18,
-    "price_vg": 11.2,
-    "suggested_sell_price": 21.16,
-    "release_id": 33045945,
-    "discogs_url": "https://www.discogs.com/release/33045945"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:36.750374"
   },
   "stick to your guns::keep planting flowers red yellow galaxy vinyl": {
     "artist": "Stick To Your Guns",
     "title": "Keep Planting Flowers (Red & Yellow Galaxy Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:13.857205",
-    "lowest_price": 32.0,
-    "num_for_sale": 5,
-    "price_mint": 40.8,
-    "price_nm": 36.51,
-    "price_vgplus": 27.92,
-    "price_vg": 19.33,
-    "suggested_sell_price": 36.51,
-    "release_id": 32804388,
-    "discogs_url": "https://www.discogs.com/release/32804388"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:37.950986"
   },
   "vukovi::my god has got a gun blackwhite split vinyl": {
     "artist": "VUKOVI",
     "title": "MY GOD HAS GOT A GUN Black/White Split Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:17.528370",
-    "lowest_price": 30.0,
-    "num_for_sale": 1,
-    "price_mint": 35.75,
-    "price_nm": 31.99,
-    "price_vgplus": 24.46,
-    "price_vg": 16.94,
-    "suggested_sell_price": 31.99,
-    "release_id": 33276780,
-    "discogs_url": "https://www.discogs.com/release/33276780"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:39.160259"
   },
   "ocean grove::oddworld blackwhite corona vinyl": {
     "artist": "Ocean Grove",
     "title": "Oddworld (Black/White Corona Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:21.177786",
-    "lowest_price": 25.0,
-    "num_for_sale": 3,
-    "price_mint": 27.55,
-    "price_nm": 24.65,
-    "price_vgplus": 18.85,
-    "price_vg": 13.05,
-    "suggested_sell_price": 24.65,
-    "release_id": 32449011,
-    "discogs_url": "https://www.discogs.com/release/32449011"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:40.350881"
   },
   "alpha wolf::half living things vinyl": {
     "artist": "Alpha Wolf",
     "title": "Half Living Things Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:28.797343",
-    "lowest_price": 20.0,
-    "num_for_sale": 5,
-    "price_mint": 26.6,
-    "price_nm": 23.8,
-    "price_vgplus": 18.2,
-    "price_vg": 12.6,
-    "suggested_sell_price": 23.8,
-    "release_id": 30390350,
-    "discogs_url": "https://www.discogs.com/release/30390350"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:42.739291"
   },
   "paramore::brand new eyes black vinyl": {
     "artist": "PARAMORE",
@@ -23256,17 +22971,8 @@
   "the chariot::war rumors gunpowder clear w gunpowder smoke": {
     "artist": "The Chariot",
     "title": "War & Rumors Gunpowder (Clear W/ Gunpowder Smoke)",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:02.196990",
-    "lowest_price": 54.0,
-    "num_for_sale": 7,
-    "price_mint": 68.24,
-    "price_nm": 61.05,
-    "price_vgplus": 46.69,
-    "price_vg": 32.32,
-    "suggested_sell_price": 61.05,
-    "release_id": 23803910,
-    "discogs_url": "https://www.discogs.com/release/23803910"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:57.328843"
   },
   "lonely god lp::realm": {
     "artist": "Lonely God LP",
@@ -23285,60 +22991,26 @@
   "lonely god lp::heir": {
     "artist": "Lonely God LP",
     "title": "Heir",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:05.838093",
-    "num_for_sale": 0,
-    "price_mint": 70.47,
-    "price_nm": 63.05,
-    "price_vgplus": 48.22,
-    "price_vg": 33.38,
-    "suggested_sell_price": 63.05,
-    "release_id": 34750893,
-    "discogs_url": "https://www.discogs.com/release/34750893"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:58.549713"
   },
   "lonely god lp::usurper": {
     "artist": "Lonely God LP",
     "title": "Usurper",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:09.517996",
-    "lowest_price": 34.6,
-    "num_for_sale": 1,
-    "price_mint": 43.45,
-    "price_nm": 38.88,
-    "price_vgplus": 29.73,
-    "price_vg": 20.58,
-    "suggested_sell_price": 38.88,
-    "release_id": 34748466,
-    "discogs_url": "https://www.discogs.com/release/34748466"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:59.752759"
   },
   "lonely god lp::crown": {
     "artist": "Lonely God LP",
     "title": "Crown",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:13.178748",
-    "num_for_sale": 0,
-    "price_mint": 23.14,
-    "price_nm": 20.7,
-    "price_vgplus": 15.83,
-    "price_vg": 10.96,
-    "suggested_sell_price": 20.7,
-    "release_id": 5759930,
-    "discogs_url": "https://www.discogs.com/release/5759930"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:00.953130"
   },
   "lonely god lp::monarch": {
     "artist": "Lonely God LP",
     "title": "Monarch",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:16.836393",
-    "lowest_price": 18.0,
-    "num_for_sale": 2,
-    "price_mint": 17.1,
-    "price_nm": 15.3,
-    "price_vgplus": 11.7,
-    "price_vg": 8.1,
-    "suggested_sell_price": 15.3,
-    "release_id": 8060994,
-    "discogs_url": "https://www.discogs.com/release/8060994"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:02.165509"
   },
   "haste the day::burning bridges vinyl": {
     "artist": "Haste the Day",
@@ -23566,7 +23238,7 @@
     "artist": "The Ongoing Concept",
     "title": "Again \"Laser Disk\" Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:16:19.337595"
+    "cached_at": "2026-12-22T20:12:05.762008"
   },
   "aaron west and the roaring twenties::aaron west the roaring twenties bittersweet black 7": {
     "artist": "Aaron West and the Roaring Twenties",
@@ -24767,17 +24439,8 @@
   "crowbar::crowbar black vinyl": {
     "artist": "Crowbar",
     "title": "\"Crowbar\" Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:20.722943",
-    "lowest_price": 59.14,
-    "num_for_sale": 3,
-    "price_mint": 66.49,
-    "price_nm": 59.49,
-    "price_vgplus": 45.49,
-    "price_vg": 31.5,
-    "suggested_sell_price": 59.49,
-    "release_id": 17566873,
-    "discogs_url": "https://www.discogs.com/release/17566873"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:18.280083"
   },
   "bodysnatcher::bleedabide opaque orchid vinyl": {
     "artist": "Bodysnatcher",
@@ -25782,7 +25445,7 @@
     "artist": "New Order",
     "title": "Power, Corruption & Lies (1LP) [2020 Remaster]",
     "found": false,
-    "cached_at": "2026-12-15T11:17:06.156999"
+    "cached_at": "2026-12-22T20:12:22.549936"
   },
   "new order::movement 1lp 2019 remaster": {
     "artist": "New Order",
@@ -25952,16 +25615,8 @@
   "kingdom of giants::burning chrome bleeding star ep": {
     "artist": "Kingdom Of Giants",
     "title": "Burning Chrome & Bleeding Star EP",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:13.475959",
-    "num_for_sale": 0,
-    "price_mint": 25.69,
-    "price_nm": 22.99,
-    "price_vgplus": 17.58,
-    "price_vg": 12.17,
-    "suggested_sell_price": 22.99,
-    "release_id": 35970913,
-    "discogs_url": "https://www.discogs.com/release/35970913"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:24.932900"
   },
   "nothing but thieves::moral panic 150 gram vinyl": {
     "artist": "NOTHING BUT THIEVES",
@@ -26079,17 +25734,8 @@
   "acres::the host": {
     "artist": "Acres",
     "title": "The Host",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:45.277860",
-    "lowest_price": 33.32,
-    "num_for_sale": 4,
-    "price_mint": 37.13,
-    "price_nm": 33.23,
-    "price_vgplus": 25.41,
-    "price_vg": 17.59,
-    "suggested_sell_price": 33.23,
-    "release_id": 35209819,
-    "discogs_url": "https://www.discogs.com/release/35209819"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:35.710413"
   },
   "colorblind::who sold you this truth ep": {
     "artist": "Colorblind",
@@ -26118,17 +25764,8 @@
   "lightworker::how the beautiful decay cocoon vinyl": {
     "artist": "Lightworker",
     "title": "How The Beautiful Decay \"Cocoon\" Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:26.997201",
-    "lowest_price": 15.0,
-    "num_for_sale": 1,
-    "price_mint": 21.85,
-    "price_nm": 19.55,
-    "price_vgplus": 14.95,
-    "price_vg": 10.35,
-    "suggested_sell_price": 19.55,
-    "release_id": 30458441,
-    "discogs_url": "https://www.discogs.com/release/30458441"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:29.718700"
   },
   "demon hunter::demon hunter st vinyl": {
     "artist": "Demon Hunter",
@@ -26147,17 +25784,8 @@
   "training for utopia::throwing a wrench into the american music machine vinyl": {
     "artist": "Training For Utopia",
     "title": "Throwing A Wrench Into The American Music Machine Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:56.347444",
-    "lowest_price": 65.0,
-    "num_for_sale": 1,
-    "price_mint": 72.65,
-    "price_nm": 65.0,
-    "price_vgplus": 49.71,
-    "price_vg": 34.41,
-    "suggested_sell_price": 65.0,
-    "release_id": 28404283,
-    "discogs_url": "https://www.discogs.com/release/28404283"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:39.329262"
   },
   "earth groans::tongue tiedthe body swirl vinyl": {
     "artist": "Earth Groans",
@@ -26168,17 +25796,8 @@
   "wolves at the gate::lost in translation echo vinyl": {
     "artist": "Wolves At The Gate",
     "title": "Lost In Translation \"Echo\" Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:00.026782",
-    "lowest_price": 22.53,
-    "num_for_sale": 1,
-    "price_mint": 25.71,
-    "price_nm": 23.0,
-    "price_vgplus": 17.59,
-    "price_vg": 12.18,
-    "suggested_sell_price": 23.0,
-    "release_id": 28560502,
-    "discogs_url": "https://www.discogs.com/release/28560502"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:40.522073"
   },
   "oh sleeper::bloodied unbowed black 12 am vinyl": {
     "artist": "Oh, Sleeper",
@@ -26189,31 +25808,14 @@
   "the drowned god::pale home vinyl": {
     "artist": "The Drowned God",
     "title": "Pale Home Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:03.688726",
-    "num_for_sale": 0,
-    "price_mint": 19.28,
-    "price_nm": 17.25,
-    "price_vgplus": 13.19,
-    "price_vg": 9.13,
-    "suggested_sell_price": 17.25,
-    "release_id": 18576721,
-    "discogs_url": "https://www.discogs.com/release/18576721"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:41.710757"
   },
   "the drowned god::ill always be the same blackwater blue vinyl": {
     "artist": "The Drowned God",
     "title": "I'll Always Be The Same Blackwater Blue Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:30.682342",
-    "lowest_price": 24.99,
-    "num_for_sale": 4,
-    "price_mint": 18.94,
-    "price_nm": 16.95,
-    "price_vgplus": 12.96,
-    "price_vg": 8.97,
-    "suggested_sell_price": 16.95,
-    "release_id": 13367165,
-    "discogs_url": "https://www.discogs.com/release/13367165"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:30.918627"
   },
   "phinehas::the fire itself black": {
     "artist": "Phinehas",
@@ -26230,92 +25832,38 @@
   "squirtgun::ghostly sunflowers": {
     "artist": "Squirtgun",
     "title": "Ghostly Sunflowers",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:29.517531",
-    "lowest_price": 19.99,
-    "num_for_sale": 8,
-    "price_mint": 29.5,
-    "price_nm": 26.4,
-    "price_vgplus": 20.18,
-    "price_vg": 13.97,
-    "suggested_sell_price": 26.4,
-    "release_id": 36729007,
-    "discogs_url": "https://www.discogs.com/release/36729007"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:50.070444"
   },
   "the aggrolites::reggae now lp": {
     "artist": "The Aggrolites",
     "title": "Reggae Now! LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:33.183098",
-    "lowest_price": 16.5,
-    "num_for_sale": 16,
-    "price_mint": 24.13,
-    "price_nm": 21.59,
-    "price_vgplus": 16.51,
-    "price_vg": 11.43,
-    "suggested_sell_price": 21.59,
-    "release_id": 13625977,
-    "discogs_url": "https://www.discogs.com/release/13625977"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:51.269110"
   },
   "the riptides::tales from planet earth lp": {
     "artist": "The Riptides",
     "title": "Tales from Planet Earth LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:47.846379",
-    "lowest_price": 46.24,
-    "num_for_sale": 2,
-    "price_mint": 34.07,
-    "price_nm": 30.48,
-    "price_vgplus": 23.31,
-    "price_vg": 16.14,
-    "suggested_sell_price": 30.48,
-    "release_id": 5661628,
-    "discogs_url": "https://www.discogs.com/release/5661628"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:56.100767"
   },
   "the riptides::burn after listening": {
     "artist": "The Riptides",
     "title": "Burn After Listening",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:51.536614",
-    "lowest_price": 20.0,
-    "num_for_sale": 5,
-    "price_mint": 28.6,
-    "price_nm": 25.59,
-    "price_vgplus": 19.57,
-    "price_vg": 13.55,
-    "suggested_sell_price": 25.59,
-    "release_id": 33452636,
-    "discogs_url": "https://www.discogs.com/release/33452636"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:57.292197"
   },
   "noise::on and on": {
     "artist": "NOi!SE",
     "title": "On and On",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:18.526107",
-    "lowest_price": 26.0,
-    "num_for_sale": 2,
-    "price_mint": 31.56,
-    "price_nm": 28.24,
-    "price_vgplus": 21.6,
-    "price_vg": 14.95,
-    "suggested_sell_price": 28.24,
-    "release_id": 35965531,
-    "discogs_url": "https://www.discogs.com/release/35965531"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:46.487692"
   },
   "lions law::logo": {
     "artist": "Lion's Law",
     "title": "Logo",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:58.856531",
-    "lowest_price": 12.82,
-    "num_for_sale": 26,
-    "price_mint": 23.0,
-    "price_nm": 20.58,
-    "price_vgplus": 15.74,
-    "price_vg": 10.9,
-    "suggested_sell_price": 20.58,
-    "release_id": 17537620,
-    "discogs_url": "https://www.discogs.com/release/17537620"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:59.682169"
   },
   "mess::fuego": {
     "artist": "Mess",
@@ -26335,83 +25883,38 @@
   "flores y fuego::wabisabi": {
     "artist": "Flores y Fuego",
     "title": "Wabi-Sabi",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:02.537647",
-    "lowest_price": 19.99,
-    "num_for_sale": 1,
-    "price_mint": 18.99,
-    "price_nm": 16.99,
-    "price_vgplus": 12.99,
-    "price_vg": 9.0,
-    "suggested_sell_price": 16.99,
-    "release_id": 37769091,
-    "discogs_url": "https://www.discogs.com/release/37769091"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:00.869434"
   },
   "the slackers::money is king": {
     "artist": "The Slackers",
     "title": "Money Is King",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:06.186341",
-    "lowest_price": 20.14,
-    "num_for_sale": 5,
-    "price_mint": 29.22,
-    "price_nm": 26.14,
-    "price_vgplus": 19.99,
-    "price_vg": 13.84,
-    "suggested_sell_price": 26.14,
-    "release_id": 35927443,
-    "discogs_url": "https://www.discogs.com/release/35927443"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:02.078793"
   },
   "bishops green::st": {
     "artist": "Bishops Green",
     "title": "S/T",
     "found": false,
-    "cached_at": "2026-12-15T11:19:11.078109"
+    "cached_at": "2026-12-22T20:13:04.459332"
   },
   "booze glory::the reggae sessions vol 1": {
     "artist": "Booze & Glory",
     "title": "The Reggae Sessions Vol. 1",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:14.746482",
-    "lowest_price": 9.99,
-    "num_for_sale": 17,
-    "price_mint": 24.3,
-    "price_nm": 21.74,
-    "price_vgplus": 16.62,
-    "price_vg": 11.51,
-    "suggested_sell_price": 21.74,
-    "release_id": 11919012,
-    "discogs_url": "https://www.discogs.com/release/11919012"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:05.657419"
   },
   "the slackers::peculiar": {
     "artist": "The Slackers",
     "title": "Peculiar",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:18.476165",
-    "lowest_price": 20.83,
-    "num_for_sale": 16,
-    "price_mint": 48.72,
-    "price_nm": 43.59,
-    "price_vgplus": 33.33,
-    "price_vg": 23.08,
-    "suggested_sell_price": 43.59,
-    "release_id": 2160896,
-    "discogs_url": "https://www.discogs.com/release/2160896"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:06.859417"
   },
   "starving wolves::the fire the wolf the fang lp": {
     "artist": "Starving Wolves",
     "title": "The Fire, The Wolf, The Fang LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:22.137380",
-    "lowest_price": 20.0,
-    "num_for_sale": 3,
-    "price_mint": 27.58,
-    "price_nm": 24.68,
-    "price_vgplus": 18.87,
-    "price_vg": 13.06,
-    "suggested_sell_price": 24.68,
-    "release_id": 30754113,
-    "discogs_url": "https://www.discogs.com/release/30754113"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:08.069243"
   },
   "crown court::heavy manners": {
     "artist": "Crown Court",
@@ -26579,7 +26082,7 @@
     "artist": "The Old Firm Casuals",
     "title": "S/T White W/ Blue Silkscreened Bside Vinyl LP",
     "found": false,
-    "cached_at": "2026-12-15T11:19:39.276417"
+    "cached_at": "2026-12-22T20:13:17.639578"
   },
   "richard hawley::coles corner 20th anniversary edition deluxe lp": {
     "artist": "Richard Hawley",
@@ -26630,7 +26133,7 @@
     "artist": "Attack Attack",
     "title": "AA Logo Silver-Colored Necklace",
     "found": false,
-    "cached_at": "2026-12-15T11:19:46.616651"
+    "cached_at": "2026-12-22T20:13:21.220243"
   },
   "cheer::redboneblack ice tristripe lp": {
     "artist": "Cheer",
@@ -26752,28 +26255,19 @@
     "artist": "Sincere Engineer",
     "title": "Sincere Engineer Album 1,000 Piece Puzzle",
     "found": false,
-    "cached_at": "2026-12-15T11:20:13.725783"
+    "cached_at": "2026-12-22T20:13:35.549613"
   },
   "tigers jaw::tigers jaw baptized on a redwood drive candle": {
     "artist": "Tigers Jaw",
     "title": "Tigers Jaw 'Baptized on a Redwood Drive' Candle",
     "found": false,
-    "cached_at": "2026-12-15T11:20:18.607546"
+    "cached_at": "2026-12-22T20:13:36.739538"
   },
   "aaron west and the roaring twenties::aaron west and the roaring twenties in lieu of flowers purple clear split vinyl": {
     "artist": "Aaron West and the Roaring Twenties",
     "title": "Aaron West And The Roaring Twenties 'In Lieu Of Flowers' Purple & Clear Split Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:22.345423",
-    "lowest_price": 18.95,
-    "num_for_sale": 14,
-    "price_mint": 23.73,
-    "price_nm": 21.23,
-    "price_vgplus": 16.24,
-    "price_vg": 11.24,
-    "suggested_sell_price": 21.23,
-    "release_id": 30390593,
-    "discogs_url": "https://www.discogs.com/release/30390593"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:37.929017"
   },
   "the ready set::the ready set i will be nothing without your love black vinyl": {
     "artist": "The Ready Set",
@@ -26793,47 +26287,20 @@
   "hold close::hold close time clear vinyl": {
     "artist": "Hold Close",
     "title": "Hold Close 'Time' Clear Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:26.006897",
-    "lowest_price": 5.12,
-    "num_for_sale": 13,
-    "price_mint": 13.96,
-    "price_nm": 12.49,
-    "price_vgplus": 9.55,
-    "price_vg": 6.61,
-    "suggested_sell_price": 12.49,
-    "release_id": 13207190,
-    "discogs_url": "https://www.discogs.com/release/13207190"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:39.119140"
   },
   "the wonder years::the wonder years the hum goes on forever orange vinyl lp": {
     "artist": "The Wonder Years",
     "title": "The Wonder Years 'The Hum Goes On Forever' Orange Vinyl LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:29.686152",
-    "lowest_price": 71.43,
-    "num_for_sale": 1,
-    "price_mint": 32.76,
-    "price_nm": 29.32,
-    "price_vgplus": 22.42,
-    "price_vg": 15.52,
-    "suggested_sell_price": 29.32,
-    "release_id": 24675560,
-    "discogs_url": "https://www.discogs.com/release/24675560"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:40.308604"
   },
   "the wonder years::the wonder years suburbia ive given you all and now im nothing transparent blue": {
     "artist": "The Wonder Years",
     "title": "The Wonder Years 'Suburbia I've Given You All And Now I'm Nothing' Transparent Blue",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:33.347370",
-    "lowest_price": 23.08,
-    "num_for_sale": 5,
-    "price_mint": 50.35,
-    "price_nm": 45.05,
-    "price_vgplus": 34.45,
-    "price_vg": 23.85,
-    "suggested_sell_price": 45.05,
-    "release_id": 26026639,
-    "discogs_url": "https://www.discogs.com/release/26026639"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:41.511434"
   },
   "thrice::thrice the illusion of safety reissue yellow lp": {
     "artist": "Thrice",
@@ -27114,27 +26581,14 @@
   "the devil wears prada::chemical 7": {
     "artist": "The Devil Wears Prada",
     "title": "Chemical 7\"",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:37.148752",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 33279486,
-    "discogs_url": "https://www.discogs.com/release/33279486"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:42.699912"
   },
   "solid state::logo black mask": {
     "artist": "Solid State",
     "title": "Logo Black Mask",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:40.862644",
-    "lowest_price": 27.71,
-    "num_for_sale": 32,
-    "price_mint": 41.78,
-    "price_nm": 37.38,
-    "price_vgplus": 28.59,
-    "price_vg": 19.79,
-    "suggested_sell_price": 37.38,
-    "release_id": 8911381,
-    "discogs_url": "https://www.discogs.com/release/8911381"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:43.888885"
   },
   "devon kay the solutions grieving expectation::white in clear w splatter lp": {
     "artist": "Devon Kay & The Solutions Grieving Expectation",
@@ -29220,17 +28674,8 @@
   "blink182::dude ranch": {
     "artist": "blink-182",
     "title": "Dude Ranch",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:09.219043",
-    "lowest_price": 24.01,
-    "num_for_sale": 34,
-    "price_mint": 34.07,
-    "price_nm": 30.48,
-    "price_vgplus": 23.31,
-    "price_vg": 16.14,
-    "suggested_sell_price": 30.48,
-    "release_id": 9152561,
-    "discogs_url": "https://www.discogs.com/release/9152561"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:16.050942"
   },
   "yeah yeah yeahs::its blitz black vinyl": {
     "artist": "YEAH YEAH YEAHS",
@@ -30578,18 +30023,14 @@
   "colorblind::who sold you this truth was it yours to hold rem vinyl": {
     "artist": "Colorblind",
     "title": "Who Sold You This Truth ++ Was It Yours To Hold \"REM\" Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:57.257440",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 38465013,
-    "discogs_url": "https://www.discogs.com/release/38465013"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:54.927331"
   },
   "colorblind::who sold you this truth was it yours to hold lucid vinyl": {
     "artist": "Colorblind",
     "title": "Who Sold You This Truth ++ Was It Yours To Hold \"Lucid\" Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:15:58.487682"
+    "cached_at": "2026-12-22T20:11:56.131984"
   },
   "aec::aha hunting high and low lp": {
     "artist": "AEC",
@@ -34397,62 +33838,26 @@
   "loathe::a stranger to you transparent red vinyl": {
     "artist": "Loathe",
     "title": "A Stranger To You Transparent Red Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:24.878679",
-    "lowest_price": 89.0,
-    "num_for_sale": 1,
-    "price_mint": 97.23,
-    "price_nm": 87.0,
-    "price_vgplus": 66.53,
-    "price_vg": 46.06,
-    "suggested_sell_price": 87.0,
-    "release_id": 37990002,
-    "discogs_url": "https://www.discogs.com/release/37990002"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:21.149157"
   },
   "loathe::a stranger to you transparent turquoise vinyl": {
     "artist": "Loathe",
     "title": "A Stranger To You Transparent Turquoise Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:28.549622",
-    "lowest_price": 59.95,
-    "num_for_sale": 5,
-    "price_mint": 52.25,
-    "price_nm": 46.75,
-    "price_vgplus": 35.75,
-    "price_vg": 24.75,
-    "suggested_sell_price": 46.75,
-    "release_id": 37934625,
-    "discogs_url": "https://www.discogs.com/release/37934625"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:22.358658"
   },
   "loathe::a stranger to you natural vinyl": {
     "artist": "Loathe",
     "title": "A Stranger To You Natural Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:32.188550",
-    "lowest_price": 49.99,
-    "num_for_sale": 10,
-    "price_mint": 164.41,
-    "price_nm": 147.1,
-    "price_vgplus": 112.49,
-    "price_vg": 77.88,
-    "suggested_sell_price": 147.1,
-    "release_id": 37906650,
-    "discogs_url": "https://www.discogs.com/release/37906650"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:23.561121"
   },
   "loathe::a stranger to you whiteblack marbled vinyl": {
     "artist": "Loathe",
     "title": "A Stranger To You White/Black Marbled Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:35.847776",
-    "lowest_price": 57.0,
-    "num_for_sale": 6,
-    "price_mint": 57.0,
-    "price_nm": 51.0,
-    "price_vgplus": 39.0,
-    "price_vg": 27.0,
-    "suggested_sell_price": 51.0,
-    "release_id": 37934586,
-    "discogs_url": "https://www.discogs.com/release/37934586"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:24.762443"
   },
   "nothing is beautiful::white vinyl lp": {
     "artist": "Nothing Is Beautiful",
@@ -34704,17 +34109,8 @@
   "held::grey on grey vinyl": {
     "artist": "Held.",
     "title": "GREY on GREY Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:07.251154",
-    "lowest_price": 23.13,
-    "num_for_sale": 4,
-    "price_mint": 44.63,
-    "price_nm": 39.93,
-    "price_vgplus": 30.54,
-    "price_vg": 21.14,
-    "suggested_sell_price": 39.93,
-    "release_id": 37120656,
-    "discogs_url": "https://www.discogs.com/release/37120656"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:12.291987"
   },
   "warner::ween 12 golden country greats 3lp deluxe 20th anniversary edition": {
     "artist": "WARNER",
@@ -35875,7 +35271,7 @@
     "artist": "Mastiff",
     "title": "Leave Me The Ashes Of The Earth *TEST PRESS*",
     "found": false,
-    "cached_at": "2026-12-15T11:09:03.570411"
+    "cached_at": "2026-12-22T20:09:11.099717"
   },
   "orchard::the jim carroll band dry dreams lp": {
     "artist": "ORCHARD",
@@ -35959,7 +35355,7 @@
     "artist": "Fontaines D.C.",
     "title": "Romance LP with Autographed Print",
     "found": false,
-    "cached_at": "2026-12-15T11:08:10.789774"
+    "cached_at": "2026-12-22T20:08:50.740400"
   },
   "chris cornell::carry on reissue double 180 gram vinyl 2lp preorder": {
     "artist": "CHRIS CORNELL",
@@ -38415,17 +37811,8 @@
   "gordon lightfoot::summertime dream rhino reserve": {
     "artist": "Gordon Lightfoot",
     "title": "Summertime Dream (Rhino Reserve)",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:47.778339",
-    "lowest_price": 26.0,
-    "num_for_sale": 6,
-    "price_mint": 44.63,
-    "price_nm": 39.93,
-    "price_vgplus": 30.54,
-    "price_vg": 21.14,
-    "suggested_sell_price": 39.93,
-    "release_id": 37995501,
-    "discogs_url": "https://www.discogs.com/release/37995501"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:55.369877"
   },
   "bootsys rubber band::stretchin out in bootsys rubber band rhino reserve": {
     "artist": "Bootsy's Rubber Band",
@@ -38445,17 +37832,8 @@
   "rod stewart::a night on the town rhino reserve": {
     "artist": "Rod Stewart",
     "title": "A Night on the Town (Rhino Reserve)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:03.828973",
-    "lowest_price": 30.0,
-    "num_for_sale": 12,
-    "price_mint": 48.71,
-    "price_nm": 43.58,
-    "price_vgplus": 33.33,
-    "price_vg": 23.07,
-    "suggested_sell_price": 43.58,
-    "release_id": 38000295,
-    "discogs_url": "https://www.discogs.com/release/38000295"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:01.340715"
   },
   "interscope records::ella mai lp": {
     "artist": "Interscope Records",
@@ -38596,7 +37974,7 @@
     "artist": "U LP",
     "title": "In-Store Pickup and Signing at Harvard Square 6/14",
     "found": false,
-    "cached_at": "2026-12-15T11:08:09.520965"
+    "cached_at": "2026-12-22T20:08:49.530393"
   },
   "honey revenge loving and losing lp exclusive::limited to 500 purple black colorincolor vinyl": {
     "artist": "HONEY REVENGE ‘LOVING AND LOSING' LP (Exclusive",
@@ -38733,17 +38111,8 @@
   "no cure::i hope i die here silver vinyl": {
     "artist": "No Cure",
     "title": "I Hope I Die Here Silver Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:09.806716",
-    "lowest_price": 28.0,
-    "num_for_sale": 2,
-    "price_mint": 33.61,
-    "price_nm": 30.07,
-    "price_vgplus": 22.99,
-    "price_vg": 15.92,
-    "suggested_sell_price": 30.07,
-    "release_id": 37884918,
-    "discogs_url": "https://www.discogs.com/release/37884918"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:23.739540"
   },
   "preorder 0724 charli xcx::music fashion film indie exclusive smoke vinyl": {
     "artist": "** PRE-ORDER 07/24 ** Charli XCX",
@@ -41009,17 +40378,8 @@
   "dark chapel::spirit in the glass black vinyl": {
     "artist": "Dark Chapel",
     "title": "‘Spirit In The Glass' Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:09:00.878811",
-    "lowest_price": 25.0,
-    "num_for_sale": 6,
-    "price_mint": 43.69,
-    "price_nm": 39.09,
-    "price_vgplus": 29.89,
-    "price_vg": 20.7,
-    "suggested_sell_price": 39.09,
-    "release_id": 33277410,
-    "discogs_url": "https://www.discogs.com/release/33277410"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:08.710538"
   },
   "interscope records::whacks museum vinyl": {
     "artist": "Interscope Records",
@@ -48633,7 +47993,7 @@
     "artist": "Downswing",
     "title": "And Everything Was Dark (Yellow Blend)",
     "found": false,
-    "cached_at": "2026-12-15T11:08:57.218816"
+    "cached_at": "2026-12-22T20:09:07.519915"
   },
   "aec::gilt i saw myself in the black screen lp multicolor splatter vinyl": {
     "artist": "AEC",
@@ -49119,68 +48479,32 @@
   "the rolling stones::foreign tongues marvel collectors series wolverine 2lp": {
     "artist": "The Rolling Stones",
     "title": "Foreign Tongues (Marvel Collector's Series) (Wolverine) 2LP",
-    "found": true,
-    "cached_at": "2026-08-25T14:38:50.224791",
-    "lowest_price": 69.99,
-    "num_for_sale": 19,
-    "price_mint": 107.35,
-    "price_nm": 96.05,
-    "price_vgplus": 73.45,
-    "price_vg": 50.85,
-    "suggested_sell_price": 96.05,
-    "release_id": 37897338,
-    "discogs_url": "https://www.discogs.com/release/37897338"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:24.739835"
   },
   "the rolling stones::foreign tongues marvel collectors series thor 2lp": {
     "artist": "The Rolling Stones",
     "title": "Foreign Tongues (Marvel Collector's Series) (Thor) 2LP",
-    "found": true,
-    "cached_at": "2026-08-25T14:38:53.969853",
-    "lowest_price": 59.99,
-    "num_for_sale": 19,
-    "price_mint": 135.86,
-    "price_nm": 121.56,
-    "price_vgplus": 92.96,
-    "price_vg": 64.36,
-    "suggested_sell_price": 121.56,
-    "release_id": 37876800,
-    "discogs_url": "https://www.discogs.com/release/37876800"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:25.938975"
   },
   "the rolling stones::foreign tongues marvel collectors series captain america 2lp": {
     "artist": "The Rolling Stones",
     "title": "Foreign Tongues (Marvel Collector's Series) (Captain America) 2LP",
-    "found": true,
-    "cached_at": "2026-08-25T14:38:57.731003",
-    "lowest_price": 69.95,
-    "num_for_sale": 16,
-    "price_mint": 176.74,
-    "price_nm": 158.14,
-    "price_vgplus": 120.93,
-    "price_vg": 83.72,
-    "suggested_sell_price": 158.14,
-    "release_id": 37867260,
-    "discogs_url": "https://www.discogs.com/release/37867260"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:23.551978"
   },
   "the rolling stones::foreign tongues marvel collectors series hulk 2lp": {
     "artist": "The Rolling Stones",
     "title": "Foreign Tongues (Marvel Collector's Series) (Hulk) 2LP",
-    "found": true,
-    "cached_at": "2026-08-25T14:39:01.493881",
-    "lowest_price": 59.99,
-    "num_for_sale": 19,
-    "price_mint": 209.88,
-    "price_nm": 187.79,
-    "price_vgplus": 143.6,
-    "price_vg": 99.42,
-    "suggested_sell_price": 187.79,
-    "release_id": 37876755,
-    "discogs_url": "https://www.discogs.com/release/37876755"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:27.130342"
   },
   "the rolling stones::foreign tongues marvel collectors series spiderman 2lp": {
     "artist": "The Rolling Stones",
     "title": "Foreign Tongues (Marvel Collector's Series) (Spider-Man) 2LP",
     "found": false,
-    "cached_at": "2026-08-25T14:39:02.819175"
+    "cached_at": "2026-12-22T20:07:22.359848"
   },
   "ace frehley::origins vol2 red green edition vinyl": {
     "artist": "Ace Frehley",
@@ -49972,32 +49296,14 @@
   "a killers confession::victim 1 black vinyl": {
     "artist": "A Killer's Confession",
     "title": "Victim 1 Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:29.349495",
-    "lowest_price": 15.0,
-    "num_for_sale": 3,
-    "price_mint": 10.87,
-    "price_nm": 9.72,
-    "price_vgplus": 7.44,
-    "price_vg": 5.15,
-    "suggested_sell_price": 9.72,
-    "release_id": 31828019,
-    "discogs_url": "https://www.discogs.com/release/31828019"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:47.002149"
   },
   "a killers confession::victim 1 translucent galaxy vinyl": {
     "artist": "A Killer's Confession",
     "title": "Victim 1 Translucent Galaxy Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:25.699726",
-    "lowest_price": 15.0,
-    "num_for_sale": 3,
-    "price_mint": 10.87,
-    "price_nm": 9.72,
-    "price_vgplus": 7.44,
-    "price_vg": 5.15,
-    "suggested_sell_price": 9.72,
-    "release_id": 31828019,
-    "discogs_url": "https://www.discogs.com/release/31828019"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:45.810061"
   },
   "ace frehley::origins vol 2": {
     "artist": "Ace Frehley",
@@ -50125,12 +49431,8 @@
   "no cure::it is going to get dark transparent tan vinyl": {
     "artist": "No Cure",
     "title": "It Is Going To Get Dark Transparent Tan Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:20.015507",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 38014023,
-    "discogs_url": "https://www.discogs.com/release/38014023"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:18.669315"
   },
   "crowbar::zero and below blue ghost vinyl": {
     "artist": "Crowbar",
@@ -50941,17 +50243,8 @@
   "roofman roofman blue::lp": {
     "artist": "Roofman (\"Roofman\" Blue",
     "title": "LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:45.029677",
-    "lowest_price": 21.31,
-    "num_for_sale": 11,
-    "price_mint": 92.78,
-    "price_nm": 83.02,
-    "price_vgplus": 63.48,
-    "price_vg": 43.95,
-    "suggested_sell_price": 83.02,
-    "release_id": 36813949,
-    "discogs_url": "https://www.discogs.com/release/36813949"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:02.699515"
   },
   "john williams::star wars trilogy the vinyl": {
     "artist": "John Williams",
@@ -52486,17 +51779,8 @@
   "loathe::a stranger to you white vinyl": {
     "artist": "Loathe",
     "title": "A Stranger To You White Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:05.398343",
-    "lowest_price": 34.4,
-    "num_for_sale": 19,
-    "price_mint": 42.62,
-    "price_nm": 38.13,
-    "price_vgplus": 29.16,
-    "price_vg": 20.19,
-    "suggested_sell_price": 38.13,
-    "release_id": 37903920,
-    "discogs_url": "https://www.discogs.com/release/37903920"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:13.888798"
   },
   "sony::willie nelson stardust lp": {
     "artist": "SONY",
@@ -52522,17 +51806,8 @@
   "suedehead::let the song sell itself": {
     "artist": "Suedehead",
     "title": "Let The Song Sell Itself",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:25.835290",
-    "lowest_price": 26.75,
-    "num_for_sale": 4,
-    "price_mint": 31.13,
-    "price_nm": 27.85,
-    "price_vgplus": 21.3,
-    "price_vg": 14.75,
-    "suggested_sell_price": 27.85,
-    "release_id": 38636304,
-    "discogs_url": "https://www.discogs.com/release/38636304"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:48.879698"
   },
   "reckoning::swamp green cloudy lp": {
     "artist": "Reckoning",
@@ -54119,17 +53394,8 @@
   "charger::last call": {
     "artist": "Charger",
     "title": "Last Call",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:22.167469",
-    "lowest_price": 26.29,
-    "num_for_sale": 5,
-    "price_mint": 35.69,
-    "price_nm": 31.93,
-    "price_vgplus": 24.42,
-    "price_vg": 16.91,
-    "suggested_sell_price": 31.93,
-    "release_id": 38749065,
-    "discogs_url": "https://www.discogs.com/release/38749065"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:47.681440"
   },
   "hole::celebrity skin lp": {
     "artist": "Hole",
@@ -55132,17 +54398,8 @@
   "three oclock high lp::black vinyl": {
     "artist": "Three O'Clock High (LP",
     "title": "Black Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:41.369165",
-    "lowest_price": 6.0,
-    "num_for_sale": 4,
-    "price_mint": 19.0,
-    "price_nm": 17.0,
-    "price_vgplus": 13.0,
-    "price_vg": 9.0,
-    "suggested_sell_price": 17.0,
-    "release_id": 22143076,
-    "discogs_url": "https://www.discogs.com/release/22143076"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:01.501457"
   },
   "sony::jimmy eat world surviving lp": {
     "artist": "SONY",
@@ -55162,17 +54419,8 @@
   "joel mcneely::last of the mohicans vinyl": {
     "artist": "Joel McNeely",
     "title": "Last of the Mohicans (Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:26.708424",
-    "lowest_price": 22.53,
-    "num_for_sale": 11,
-    "price_mint": 59.54,
-    "price_nm": 53.28,
-    "price_vgplus": 40.74,
-    "price_vg": 28.2,
-    "suggested_sell_price": 53.28,
-    "release_id": 14408106,
-    "discogs_url": "https://www.discogs.com/release/14408106"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:08.150524"
   },
   "aec::escape the fate i am human lp": {
     "artist": "AEC",
@@ -57560,13 +56808,13 @@
     "artist": "Paledusk",
     "title": "Palehell Blue Demon Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:14:21.234790"
+    "cached_at": "2026-12-22T20:11:19.955255"
   },
   "don broco::technology reissue transparent yellow vinyl": {
     "artist": "Don Broco",
     "title": "Technology (Reissue) Transparent Yellow Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:14:44.399403"
+    "cached_at": "2026-12-22T20:11:28.375989"
   },
   "paul mccartney::flowers in the dirt 180 gram black vinyl": {
     "artist": "PAUL MCCARTNEY",
@@ -60272,7 +59520,7 @@
     "artist": "Stella Lefty",
     "title": "Long Way Home LP (In-Store Pickup and Signing at Faneuil Hall 8/27",
     "found": false,
-    "cached_at": "2026-12-15T11:08:08.261499"
+    "cached_at": "2026-12-22T20:08:48.340011"
   },
   "anberlin::currency custom candle": {
     "artist": "Anberlin",
@@ -60902,17 +60150,8 @@
   "extol::aura of decay lp": {
     "artist": "Extol",
     "title": "Aura Of Decay LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:34.316571",
-    "lowest_price": 49.99,
-    "num_for_sale": 2,
-    "price_mint": 47.49,
-    "price_nm": 42.49,
-    "price_vgplus": 32.49,
-    "price_vg": 22.5,
-    "suggested_sell_price": 42.49,
-    "release_id": 38995673,
-    "discogs_url": "https://www.discogs.com/release/38995673"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:32.109704"
   },
   "hive mind feat denzel curry::clear w black and red splatter 12 single": {
     "artist": "Hive Mind (Feat. Denzel Curry)",
@@ -62813,17 +62052,8 @@
   "heaven let them die::wine deluxe marble lp": {
     "artist": "Heaven Let Them Die",
     "title": "Wine Deluxe Marble LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:23.037026",
-    "lowest_price": 21.0,
-    "num_for_sale": 1,
-    "price_mint": 28.49,
-    "price_nm": 25.49,
-    "price_vgplus": 19.49,
-    "price_vg": 13.5,
-    "suggested_sell_price": 25.49,
-    "release_id": 32501481,
-    "discogs_url": "https://www.discogs.com/release/32501481"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:06.960877"
   },
   "amy winehouse::back to black 20 zoetrope 1lp": {
     "artist": "Amy Winehouse",
@@ -66735,17 +65965,8 @@
   "altered pasts::deep purple w hot pink neon violet twist lp": {
     "artist": "Altered Pasts",
     "title": "Deep Purple W/ Hot Pink & Neon Violet Twist LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:30.388691",
-    "lowest_price": 9.99,
-    "num_for_sale": 5,
-    "price_mint": 29.61,
-    "price_nm": 26.5,
-    "price_vgplus": 20.26,
-    "price_vg": 14.03,
-    "suggested_sell_price": 26.5,
-    "release_id": 24419654,
-    "discogs_url": "https://www.discogs.com/release/24419654"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:09.339464"
   },
   "happysad::clear w heavy baby pink baby blue splatter": {
     "artist": "Happysad",
@@ -67673,13 +66894,8 @@
   "coleman hawkins::wrapped tight acoustic sounds series lp": {
     "artist": "Coleman Hawkins",
     "title": "Wrapped Tight (Acoustic Sounds Series) LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:44.862744",
-    "lowest_price": 37.0,
-    "num_for_sale": 27,
-    "suggested_sell_price": 37.0,
-    "release_id": 38825568,
-    "discogs_url": "https://www.discogs.com/release/38825568"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:26.849648"
   },
   "jawbreaker::dear you sky blue 1lp": {
     "artist": "Jawbreaker",
@@ -67859,17 +67075,8 @@
   "selena gomez::droplets lp rsd 2026": {
     "artist": "Selena Gomez",
     "title": "Droplets LP (RSD 2026)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:14.438203",
-    "lowest_price": 64.52,
-    "num_for_sale": 39,
-    "price_mint": 94.99,
-    "price_nm": 84.99,
-    "price_vgplus": 64.99,
-    "price_vg": 45.0,
-    "suggested_sell_price": 84.99,
-    "release_id": 37097478,
-    "discogs_url": "https://www.discogs.com/release/37097478"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:51.939871"
   },
   "orchestral manoeuvres in the dark::unreleased archive 1 2lp rsd 2026": {
     "artist": "Orchestral Manoeuvres In The Dark",
@@ -67911,7 +67118,7 @@
     "artist": "Unknown Artist",
     "title": "Kittie Oracle Orange & Black Marble Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:09:02.101351"
+    "cached_at": "2026-12-22T20:09:09.900235"
   },
   "unknown artist::high on fire snakes for the divine 2 lp": {
     "artist": "Unknown Artist",
@@ -67938,7 +67145,7 @@
     "artist": "Drunk Like Bible Times",
     "title": "Opaque Pink",
     "found": false,
-    "cached_at": "2026-12-15T11:10:39.178592"
+    "cached_at": "2026-12-22T20:09:51.779965"
   },
   "unknown artist::she wants revenge 2lp": {
     "artist": "Unknown Artist",
@@ -68358,17 +67565,8 @@
   "story of the year::tear me to pieces halfhalf orange pink vinyl": {
     "artist": "Story Of The Year",
     "title": "'Tear Me To Pieces' Half/Half Orange & Pink Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:25.145821",
-    "lowest_price": 30.71,
-    "num_for_sale": 2,
-    "price_mint": 48.15,
-    "price_nm": 43.08,
-    "price_vgplus": 32.95,
-    "price_vg": 22.81,
-    "suggested_sell_price": 43.08,
-    "release_id": 26458052,
-    "discogs_url": "https://www.discogs.com/release/26458052"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:41.551190"
   },
   "tears for fears::rule the world double black vinyl 2lp": {
     "artist": "TEARS FOR FEARS",
@@ -68780,16 +67978,8 @@
   "slomosa::tundra rock black vinyl": {
     "artist": "Slomosa",
     "title": "Tundra Rock Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:55.999087",
-    "num_for_sale": 0,
-    "price_mint": 117.47,
-    "price_nm": 105.11,
-    "price_vgplus": 80.38,
-    "price_vg": 55.65,
-    "suggested_sell_price": 105.11,
-    "release_id": 31742273,
-    "discogs_url": "https://www.discogs.com/release/31742273"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:06.300424"
   },
   "sony::ella langley hungover lp fruit punch vinyl": {
     "artist": "SONY",
@@ -69866,47 +69056,20 @@
   "teenage bottlerocket::ready to roll": {
     "artist": "Teenage Bottlerocket",
     "title": "Ready To Roll",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:40.486654",
-    "lowest_price": 18.99,
-    "num_for_sale": 23,
-    "price_mint": 37.27,
-    "price_nm": 33.35,
-    "price_vgplus": 25.5,
-    "price_vg": 17.66,
-    "suggested_sell_price": 33.35,
-    "release_id": 35094680,
-    "discogs_url": "https://www.discogs.com/release/35094680"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:53.709320"
   },
   "crim::futur medieval": {
     "artist": "Crim",
     "title": "Futur Medieval",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:44.136536",
-    "lowest_price": 19.35,
-    "num_for_sale": 5,
-    "price_mint": 25.54,
-    "price_nm": 22.85,
-    "price_vgplus": 17.47,
-    "price_vg": 12.1,
-    "suggested_sell_price": 22.85,
-    "release_id": 35713078,
-    "discogs_url": "https://www.discogs.com/release/35713078"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:54.909777"
   },
   "teenage bottlerocket::logo": {
     "artist": "Teenage Bottlerocket",
     "title": "Logo",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:55.196224",
-    "lowest_price": 36.15,
-    "num_for_sale": 2,
-    "price_mint": 37.99,
-    "price_nm": 33.99,
-    "price_vgplus": 25.99,
-    "price_vg": 18.0,
-    "suggested_sell_price": 33.99,
-    "release_id": 17088489,
-    "discogs_url": "https://www.discogs.com/release/17088489"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:58.488988"
   },
   "rounder records::amythyst kiah wary strange mug": {
     "artist": "Rounder Records",
@@ -70036,7 +69199,7 @@
     "artist": "Teenage Bottlerocket/Queers",
     "title": "Split",
     "found": false,
-    "cached_at": "2026-12-15T11:19:34.395112"
+    "cached_at": "2026-12-22T20:13:15.249721"
   },
   "slayyyter::starfer indie exclusive redpink vinyl": {
     "artist": "Slayyyter",
@@ -70440,17 +69603,8 @@
   "teenage bottlerocket::the invisible man 7": {
     "artist": "Teenage Bottlerocket",
     "title": "The Invisible Man 7\"",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:38.024588",
-    "lowest_price": 12.9,
-    "num_for_sale": 11,
-    "price_mint": 15.32,
-    "price_nm": 13.71,
-    "price_vgplus": 10.48,
-    "price_vg": 7.26,
-    "suggested_sell_price": 13.71,
-    "release_id": 36538906,
-    "discogs_url": "https://www.discogs.com/release/36538906"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:16.449799"
   },
   "unknown artist::billie eilish hit me hard and soft the tour live blue yellow red triple vinyl lp": {
     "artist": "Unknown Artist",
@@ -70467,47 +69621,20 @@
   "phototroph::yellow blue galaxy lp": {
     "artist": "Phototroph",
     "title": "Yellow & Blue Galaxy LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:56.385101",
-    "lowest_price": 15.0,
-    "num_for_sale": 5,
-    "price_mint": 45.51,
-    "price_nm": 40.72,
-    "price_vgplus": 31.14,
-    "price_vg": 21.56,
-    "suggested_sell_price": 40.72,
-    "release_id": 23306750,
-    "discogs_url": "https://www.discogs.com/release/23306750"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:26.000560"
   },
   "crux::half black half silver lp": {
     "artist": "Crux",
     "title": "Half Black / Half Silver LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:00.064271",
-    "lowest_price": 24.08,
-    "num_for_sale": 4,
-    "price_mint": 29.1,
-    "price_nm": 26.04,
-    "price_vgplus": 19.91,
-    "price_vg": 13.79,
-    "suggested_sell_price": 26.04,
-    "release_id": 14562413,
-    "discogs_url": "https://www.discogs.com/release/14562413"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:27.190866"
   },
   "crux::yellow blue galaxy lp": {
     "artist": "Crux",
     "title": "Yellow & Blue Galaxy LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:03.734685",
-    "lowest_price": 12.76,
-    "num_for_sale": 4,
-    "price_mint": 22.35,
-    "price_nm": 20.0,
-    "price_vgplus": 15.29,
-    "price_vg": 10.59,
-    "suggested_sell_price": 20.0,
-    "release_id": 28373680,
-    "discogs_url": "https://www.discogs.com/release/28373680"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:28.379840"
   },
   "the correlation between entrance and exit wounds::magenta white blue galaxy lp": {
     "artist": "The Correlation Between Entrance And Exit Wounds",
@@ -70519,7 +69646,7 @@
     "artist": "Prude",
     "title": "Purple/Pink/Orange Aside/Bside Vinyl LP",
     "found": false,
-    "cached_at": "2026-12-15T11:20:04.956662"
+    "cached_at": "2026-12-22T20:13:29.580865"
   },
   "the process::brown white baby pink asidebside lp": {
     "artist": "The Process",
@@ -70958,7 +70085,7 @@
     "artist": "Reclus.É",
     "title": "The World Can't Take Much More Red & Black Galaxy Vinyl LP",
     "found": false,
-    "cached_at": "2026-12-15T11:07:49.789919"
+    "cached_at": "2026-12-22T20:08:30.459834"
   },
   "redeye::glasswaves while true lp greenblack galaxy vinyl": {
     "artist": "Redeye",
@@ -71963,17 +71090,8 @@
   "sleepwalk::view from the outside concrete mix vinyl": {
     "artist": "Sleepwalk",
     "title": "View From The Outside Concrete Mix Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:52.349213",
-    "lowest_price": 28.95,
-    "num_for_sale": 4,
-    "price_mint": 30.63,
-    "price_nm": 27.41,
-    "price_vgplus": 20.96,
-    "price_vg": 14.51,
-    "suggested_sell_price": 27.41,
-    "release_id": 39207774,
-    "discogs_url": "https://www.discogs.com/release/39207774"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:05.090132"
   },
   "sleepwalk::view from the outside": {
     "artist": "Sleepwalk",
@@ -72780,32 +71898,14 @@
   "156silence::people watching candyland vinyl": {
     "artist": "156/Silence",
     "title": "People Watching Candyland Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:09.060152",
-    "lowest_price": 60.0,
-    "num_for_sale": 4,
-    "price_mint": 66.5,
-    "price_nm": 59.5,
-    "price_vgplus": 45.5,
-    "price_vg": 31.5,
-    "suggested_sell_price": 59.5,
-    "release_id": 37772679,
-    "discogs_url": "https://www.discogs.com/release/37772679"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:15.090671"
   },
   "mothica::somewhere in between transparent light blue vinyl": {
     "artist": "Mothica",
     "title": "Somewhere In Between Transparent Light Blue Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:16.359268",
-    "lowest_price": 27.0,
-    "num_for_sale": 19,
-    "price_mint": 23.75,
-    "price_nm": 21.25,
-    "price_vgplus": 16.25,
-    "price_vg": 11.25,
-    "suggested_sell_price": 21.25,
-    "release_id": 37095990,
-    "discogs_url": "https://www.discogs.com/release/37095990"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:17.480956"
   },
   "aaron lewis::give my country back black vinyl": {
     "artist": "AARON LEWIS",
@@ -73693,7 +72793,7 @@
     "artist": "Billy Mitchell",
     "title": "This Is Billy Mitchell (Verve Vault Series) LP",
     "found": false,
-    "cached_at": "2026-12-15T11:07:36.271297"
+    "cached_at": "2026-12-22T20:08:25.648777"
   },
   "eminem::revival 2lp": {
     "artist": "Eminem",
@@ -74034,7 +73134,7 @@
     "artist": "Phil Collins",
     "title": "Dance Into The Light (30th Anniversary Edition) (2LP Translucent Orange / Translucent Blue)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:04.569481"
+    "cached_at": "2026-12-22T20:07:35.479131"
   },
   "orchard::girlschool tokyo breakdown 1982 lp redblack splatter vinyl": {
     "artist": "ORCHARD",
@@ -74502,92 +73602,38 @@
   "concrete blonde::walking in london streetlight gold 1lp": {
     "artist": "Concrete Blonde",
     "title": "Walking In London (Streetlight Gold) 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:24.058619",
-    "lowest_price": 43.0,
-    "num_for_sale": 4,
-    "price_mint": 49.73,
-    "price_nm": 44.5,
-    "price_vgplus": 34.03,
-    "price_vg": 23.56,
-    "suggested_sell_price": 44.5,
-    "release_id": 36024613,
-    "discogs_url": "https://www.discogs.com/release/36024613"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:20.861604"
   },
   "concrete blonde::free pink sapphire 1lp": {
     "artist": "Concrete Blonde",
     "title": "Free (Pink Sapphire) 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:27.710640",
-    "lowest_price": 73.11,
-    "num_for_sale": 1,
-    "price_mint": 54.61,
-    "price_nm": 48.87,
-    "price_vgplus": 37.37,
-    "price_vg": 25.87,
-    "suggested_sell_price": 48.87,
-    "release_id": 36024568,
-    "discogs_url": "https://www.discogs.com/release/36024568"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:22.060052"
   },
   "concrete blonde::mexican moon midnight rosary 2lp": {
     "artist": "Concrete Blonde",
     "title": "Mexican Moon (Midnight Rosary) 2LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:31.388759",
-    "lowest_price": 48.95,
-    "num_for_sale": 4,
-    "price_mint": 89.63,
-    "price_nm": 80.2,
-    "price_vgplus": 61.33,
-    "price_vg": 42.46,
-    "suggested_sell_price": 80.2,
-    "release_id": 35952619,
-    "discogs_url": "https://www.discogs.com/release/35952619"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:23.259544"
   },
   "concrete blonde::concrete blonde ashen orchid 1lp": {
     "artist": "Concrete Blonde",
     "title": "Concrete Blonde (Ashen Orchid) 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:35.030126",
-    "lowest_price": 45.14,
-    "num_for_sale": 3,
-    "price_mint": 47.5,
-    "price_nm": 42.5,
-    "price_vgplus": 32.5,
-    "price_vg": 22.5,
-    "suggested_sell_price": 42.5,
-    "release_id": 36024517,
-    "discogs_url": "https://www.discogs.com/release/36024517"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:24.458942"
   },
   "stevie wonder::music of my mind 1lp": {
     "artist": "Stevie Wonder",
     "title": "Music Of My Mind 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:06:42.789642",
-    "lowest_price": 15.0,
-    "num_for_sale": 37,
-    "price_mint": 92.84,
-    "price_nm": 83.07,
-    "price_vgplus": 63.52,
-    "price_vg": 43.98,
-    "suggested_sell_price": 83.07,
-    "release_id": 638885,
-    "discogs_url": "https://www.discogs.com/release/638885"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:07.709211"
   },
   "stevie wonder::innervisions 1lp": {
     "artist": "Stevie Wonder",
     "title": "Innervisions 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:06:46.740876",
-    "lowest_price": 5.0,
-    "num_for_sale": 77,
-    "price_mint": 189.95,
-    "price_nm": 169.96,
-    "price_vgplus": 129.97,
-    "price_vg": 89.98,
-    "suggested_sell_price": 169.96,
-    "release_id": 223419,
-    "discogs_url": "https://www.discogs.com/release/223419"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:08.899219"
   },
   "stromae::multitude white 1lp": {
     "artist": "Stromae",
@@ -75519,47 +74565,20 @@
   "blink182::2lp": {
     "artist": "blink-182",
     "title": "2LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:12.950221",
-    "lowest_price": 34.72,
-    "num_for_sale": 22,
-    "price_mint": 56.99,
-    "price_nm": 50.99,
-    "price_vgplus": 38.99,
-    "price_vg": 27.0,
-    "suggested_sell_price": 50.99,
-    "release_id": 9152378,
-    "discogs_url": "https://www.discogs.com/release/9152378"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:17.240270"
   },
   "mazzy star::so tonight that i might see 1lp": {
     "artist": "Mazzy Star",
     "title": "So Tonight That I Might See 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:16.749028",
-    "lowest_price": 43.01,
-    "num_for_sale": 13,
-    "price_mint": 102.15,
-    "price_nm": 91.4,
-    "price_vgplus": 69.89,
-    "price_vg": 48.39,
-    "suggested_sell_price": 91.4,
-    "release_id": 2171980,
-    "discogs_url": "https://www.discogs.com/release/2171980"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:18.459726"
   },
   "emperor::anthems to the welkin at dusk black white green swirl 1lp": {
     "artist": "Emperor",
     "title": "Anthems To The Welkin At Dusk (Black, White, Green Swirl) 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:20.409363",
-    "lowest_price": 32.25,
-    "num_for_sale": 5,
-    "price_mint": 71.25,
-    "price_nm": 63.75,
-    "price_vgplus": 48.75,
-    "price_vg": 33.75,
-    "suggested_sell_price": 63.75,
-    "release_id": 24064760,
-    "discogs_url": "https://www.discogs.com/release/24064760"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:19.671342"
   },
   "the rolling stones::a bigger bang halfspeed master 2lp": {
     "artist": "The Rolling Stones",
@@ -75622,7 +74641,7 @@
     "artist": "Lukas Graham",
     "title": "Good Times LP (In-Store Signing and Performance at Harvard Square 9/26)",
     "found": false,
-    "cached_at": "2026-12-15T11:08:07.010165"
+    "cached_at": "2026-12-22T20:08:47.149196"
   },
   "bush::the sea of memories 15th anniversary edition triple 180 gram vinyl 3lp": {
     "artist": "BUSH",
@@ -75666,32 +74685,14 @@
   "sonny terry::sonnys story bluesville 180g lp": {
     "artist": "Sonny Terry",
     "title": "Sonny's Story (Bluesville) (180g LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:34.039720",
-    "lowest_price": 34.19,
-    "num_for_sale": 8,
-    "price_mint": 79.64,
-    "price_nm": 71.25,
-    "price_vgplus": 54.49,
-    "price_vg": 37.72,
-    "suggested_sell_price": 71.25,
-    "release_id": 39171084,
-    "discogs_url": "https://www.discogs.com/release/39171084"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:59.119823"
   },
   "brownie mcghee::brownies blues bluesville 180g lp": {
     "artist": "Brownie McGhee",
     "title": "Brownie's Blues (Bluesville) (180g LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:37.690965",
-    "lowest_price": 34.19,
-    "num_for_sale": 9,
-    "price_mint": 55.56,
-    "price_nm": 49.71,
-    "price_vgplus": 38.01,
-    "price_vg": 26.32,
-    "suggested_sell_price": 49.71,
-    "release_id": 39171069,
-    "discogs_url": "https://www.discogs.com/release/39171069"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:00.309038"
   },
   "universal::james horner aliens soundtrack 40th anniversary lp silver vinyl": {
     "artist": "Universal",
@@ -75937,37 +74938,19 @@
     "artist": "The Tommy Flanagan Trio",
     "title": "Moodsville, Volume 9 (Moodsville) (180g LP)",
     "found": false,
-    "cached_at": "2026-12-15T11:08:19.390468"
+    "cached_at": "2026-12-22T20:08:54.319300"
   },
   "eddie lockjaw davis shirley scott::moodsville volume 4 moodsville 180g lp": {
     "artist": "Eddie \"Lockjaw\" Davis & Shirley Scott",
     "title": "Moodsville, Volume 4 (Moodsville) (180g LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:23.039244",
-    "lowest_price": 33.0,
-    "num_for_sale": 20,
-    "price_mint": 44.44,
-    "price_nm": 39.76,
-    "price_vgplus": 30.4,
-    "price_vg": 21.05,
-    "suggested_sell_price": 39.76,
-    "release_id": 39003197,
-    "discogs_url": "https://www.discogs.com/release/39003197"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:55.511232"
   },
   "coleman hawkins::at ease with coleman hawkins moodsville 180g lp": {
     "artist": "Coleman Hawkins",
     "title": "At Ease With Coleman Hawkins (Moodsville) (180g LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:26.709037",
-    "lowest_price": 34.21,
-    "num_for_sale": 22,
-    "price_mint": 44.44,
-    "price_nm": 39.76,
-    "price_vgplus": 30.4,
-    "price_vg": 21.05,
-    "suggested_sell_price": 39.76,
-    "release_id": 39003245,
-    "discogs_url": "https://www.discogs.com/release/39003245"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:56.720794"
   },
   "bob seger::face the promise 20th anniversary expanded edition double black vinyl booklet 2lp": {
     "artist": "BOB SEGER",
@@ -76002,17 +74985,8 @@
   "linda ronstadt and ann savoy::adieu false heart lp": {
     "artist": "Linda Ronstadt and Ann Savoy",
     "title": "Adieu False Heart (LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:30.371279",
-    "lowest_price": 20.0,
-    "num_for_sale": 4,
-    "price_mint": 32.28,
-    "price_nm": 28.88,
-    "price_vgplus": 22.09,
-    "price_vg": 15.29,
-    "suggested_sell_price": 28.88,
-    "release_id": 39121368,
-    "discogs_url": "https://www.discogs.com/release/39121368"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:57.920292"
   },
   "unknown artist::the lorax soundtrack lp test pressing": {
     "artist": "Unknown Artist",
@@ -76142,17 +75116,8 @@
   "misfits::american psycho orangeredblack 1lp": {
     "artist": "Misfits",
     "title": "American Psycho (Orange/Red/Black) 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:05.549192",
-    "lowest_price": 28.41,
-    "num_for_sale": 35,
-    "price_mint": 61.28,
-    "price_nm": 54.83,
-    "price_vgplus": 41.93,
-    "price_vg": 29.03,
-    "suggested_sell_price": 54.83,
-    "release_id": 39023543,
-    "discogs_url": "https://www.discogs.com/release/39023543"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:14.858577"
   },
   "universal::silverstein discovering the waterfront lp": {
     "artist": "Universal",
@@ -76335,62 +75300,26 @@
   "kanye west::jesus is king blue 1lp": {
     "artist": "Kanye West",
     "title": "JESUS IS KING (Blue) 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:06:50.550539",
-    "lowest_price": 20.0,
-    "num_for_sale": 58,
-    "price_mint": 44.9,
-    "price_nm": 40.17,
-    "price_vgplus": 30.72,
-    "price_vg": 21.27,
-    "suggested_sell_price": 40.17,
-    "release_id": 15288738,
-    "discogs_url": "https://www.discogs.com/release/15288738"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:10.089207"
   },
   "papa roach::infest 1lp": {
     "artist": "Papa Roach",
     "title": "Infest 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:06:54.269667",
-    "lowest_price": 20.0,
-    "num_for_sale": 16,
-    "price_mint": 50.28,
-    "price_nm": 44.99,
-    "price_vgplus": 34.4,
-    "price_vg": 23.82,
-    "suggested_sell_price": 44.99,
-    "release_id": 10818173,
-    "discogs_url": "https://www.discogs.com/release/10818173"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:11.280190"
   },
   "stevie wonder::fulfillingness first finale lp": {
     "artist": "Stevie Wonder",
     "title": "Fulfillingness' First Finale [LP]",
-    "found": true,
-    "cached_at": "2026-12-15T11:06:57.980824",
-    "lowest_price": 2.99,
-    "num_for_sale": 130,
-    "price_mint": 54.81,
-    "price_nm": 49.04,
-    "price_vgplus": 37.5,
-    "price_vg": 25.96,
-    "suggested_sell_price": 49.04,
-    "release_id": 223420,
-    "discogs_url": "https://www.discogs.com/release/223420"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:12.469244"
   },
   "stevie wonder::hotter than july lp": {
     "artist": "Stevie Wonder",
     "title": "Hotter Than July [LP]",
-    "found": true,
-    "cached_at": "2026-12-15T11:07:01.801108",
-    "lowest_price": 2.99,
-    "num_for_sale": 107,
-    "price_mint": 38.0,
-    "price_nm": 34.0,
-    "price_vgplus": 26.0,
-    "price_vg": 18.0,
-    "suggested_sell_price": 34.0,
-    "release_id": 307545,
-    "discogs_url": "https://www.discogs.com/release/307545"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:13.669687"
   },
   "samara joy::live at the blue note la ep 1lp": {
     "artist": "Samara Joy",
@@ -77063,13 +75992,13 @@
     "artist": "Benny Carter",
     "title": "Further Definitions (Acoustic Sounds Series) LP",
     "found": false,
-    "cached_at": "2026-12-15T11:06:37.850203"
+    "cached_at": "2026-12-22T20:08:05.320357"
   },
   "big john patton::that certain feeling blue note classic series lp": {
     "artist": "Big John Patton",
     "title": "That Certain Feeling (Blue Note Classic Series) LP",
     "found": false,
-    "cached_at": "2026-12-15T11:06:39.089841"
+    "cached_at": "2026-12-22T20:08:06.519987"
   },
   "aec::the sword warp riders lp reissue": {
     "artist": "AEC",
@@ -77621,17 +76550,8 @@
   "unknown artist::through the looking glass 180g lp": {
     "artist": "Unknown Artist",
     "title": "Through The Looking Glass 180g LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:10.108369",
-    "lowest_price": 750.0,
-    "num_for_sale": 3,
-    "price_mint": 700.57,
-    "price_nm": 626.82,
-    "price_vgplus": 479.34,
-    "price_vg": 331.85,
-    "suggested_sell_price": 626.82,
-    "release_id": 6265588,
-    "discogs_url": "https://www.discogs.com/release/6265588"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:00.709410"
   },
   "unknown artist::a kiss in the dreamhouse 180g lp": {
     "artist": "Unknown Artist",
@@ -77758,22 +76678,13 @@
     "artist": "Former Self",
     "title": "Black Ice/Gold LP",
     "found": false,
-    "cached_at": "2026-12-15T11:19:49.074866"
+    "cached_at": "2026-12-22T20:13:23.610161"
   },
   "former self::comet torrent lp": {
     "artist": "Former Self",
     "title": "Comet Torrent LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:52.734687",
-    "lowest_price": 30.0,
-    "num_for_sale": 1,
-    "price_mint": 28.5,
-    "price_nm": 25.5,
-    "price_vgplus": 19.5,
-    "price_vg": 13.5,
-    "suggested_sell_price": 25.5,
-    "release_id": 39034151,
-    "discogs_url": "https://www.discogs.com/release/39034151"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:24.800146"
   },
   "logic::the incredible true story limited edition space blue 2lp": {
     "artist": "Logic",
@@ -78840,22 +77751,14 @@
   "save us::death to something aurum vinyl": {
     "artist": "Save Us",
     "title": "Death To Something \"Aurum\" Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:37.967828",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 39082494,
-    "discogs_url": "https://www.discogs.com/release/39082494"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:33.302564"
   },
   "save us::death to something terra vinyl": {
     "artist": "Save Us",
     "title": "Death To Something \"Terra\" Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:41.626146",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 38834742,
-    "discogs_url": "https://www.discogs.com/release/38834742"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:34.499202"
   },
   "elton john::rock of the westies 50th anniversary edition blue jay baby blue and sunshine yellow 1lp": {
     "artist": "Elton John",
@@ -79693,7 +78596,7 @@
     "artist": "Wolf Alice",
     "title": "The Clearing LP (In-Store Pickup and Signing at Harvard Square 10/17)",
     "found": false,
-    "cached_at": "2026-12-15T11:08:05.763466"
+    "cached_at": "2026-12-22T20:08:45.959634"
   },
   "beastie boys::licensed to ill 30th anniversary edition": {
     "artist": "Beastie Boys",
@@ -80263,52 +79166,25 @@
     "artist": "Unknown Artist",
     "title": "Blue Banisters Transparent Yellow 2LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:55.459739"
+    "cached_at": "2026-12-22T20:10:55.931516"
   },
   "unknown artist::honeymoon red vinyl": {
     "artist": "Unknown Artist",
     "title": "Honeymoon Red Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:59.131587",
-    "lowest_price": 3.22,
-    "num_for_sale": 8,
-    "price_mint": 8.22,
-    "price_nm": 7.36,
-    "price_vgplus": 5.63,
-    "price_vg": 3.9,
-    "suggested_sell_price": 7.36,
-    "release_id": 10148819,
-    "discogs_url": "https://www.discogs.com/release/10148819"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:57.129537"
   },
   "unknown artist::home again lp": {
     "artist": "Unknown Artist",
     "title": "Home Again LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:02.778910",
-    "lowest_price": 4.3,
-    "num_for_sale": 3,
-    "price_mint": 16.81,
-    "price_nm": 15.04,
-    "price_vgplus": 11.5,
-    "price_vg": 7.96,
-    "suggested_sell_price": 15.04,
-    "release_id": 3257491,
-    "discogs_url": "https://www.discogs.com/release/3257491"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:58.319728"
   },
   "unknown artist::love hate vinyl": {
     "artist": "Unknown Artist",
     "title": "Love & Hate Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:06.429796",
-    "lowest_price": 5.82,
-    "num_for_sale": 1,
-    "price_mint": 7.48,
-    "price_nm": 6.69,
-    "price_vgplus": 5.12,
-    "price_vg": 3.54,
-    "suggested_sell_price": 6.69,
-    "release_id": 24540998,
-    "discogs_url": "https://www.discogs.com/release/24540998"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:59.521553"
   },
   "robert plant::beacon theatre double clear vinyl 2lp": {
     "artist": "ROBERT PLANT",
@@ -81190,17 +80066,8 @@
   "the tony rice unit::acoustics lp": {
     "artist": "The Tony Rice Unit",
     "title": "Acoustics (LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:18.149650",
-    "lowest_price": 20.83,
-    "num_for_sale": 22,
-    "price_mint": 78.12,
-    "price_nm": 69.89,
-    "price_vgplus": 53.45,
-    "price_vg": 37.0,
-    "suggested_sell_price": 69.89,
-    "release_id": 1746777,
-    "discogs_url": "https://www.discogs.com/release/1746777"
+    "found": false,
+    "cached_at": "2026-12-22T20:08:53.130834"
   },
   "unknown artist::icon oceania blue lp": {
     "artist": "Unknown Artist",
@@ -81283,74 +80150,56 @@
   "ghost::in the machine half speed mastering": {
     "artist": "Ghost",
     "title": "In The Machine [Half Speed Mastering]",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:41.817593",
-    "lowest_price": 10.75,
-    "num_for_sale": 8,
-    "price_mint": 57.9,
-    "price_nm": 51.81,
-    "price_vgplus": 39.62,
-    "price_vg": 27.43,
-    "suggested_sell_price": 51.81,
-    "release_id": 8507947,
-    "discogs_url": "https://www.discogs.com/release/8507947"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:45.140638"
   },
   "unknown artist::why are you ok alt cover lp": {
     "artist": "Unknown Artist",
     "title": "Why Are You Ok [Alt. Cover LP]",
     "found": false,
-    "cached_at": "2026-12-15T11:12:43.078615"
+    "cached_at": "2026-12-22T20:10:46.341572"
   },
   "unknown artist::44876 yellow lp": {
     "artist": "Unknown Artist",
     "title": "44/876 [Yellow LP]",
     "found": false,
-    "cached_at": "2026-12-15T11:12:44.317688"
+    "cached_at": "2026-12-22T20:10:47.530044"
   },
   "unknown artist::autobiography pink lp": {
     "artist": "Unknown Artist",
     "title": "Autobiography Pink LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:45.547696"
+    "cached_at": "2026-12-22T20:10:48.720275"
   },
   "unknown artist::the reminder red lp": {
     "artist": "Unknown Artist",
     "title": "The Reminder Red LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:46.769519"
+    "cached_at": "2026-12-22T20:10:49.959324"
   },
   "unknown artist::encore blue 2lp": {
     "artist": "Unknown Artist",
     "title": "Encore [Blue 2LP]",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:50.508582",
-    "lowest_price": 16.03,
-    "num_for_sale": 23,
-    "price_mint": 35.24,
-    "price_nm": 31.53,
-    "price_vgplus": 24.11,
-    "price_vg": 16.69,
-    "suggested_sell_price": 31.53,
-    "release_id": 8130633,
-    "discogs_url": "https://www.discogs.com/release/8130633"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:51.162356"
   },
   "unknown artist::fortnite radio lp": {
     "artist": "Unknown Artist",
     "title": "Fortnite Radio LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:51.751545"
+    "cached_at": "2026-12-22T20:10:52.350131"
   },
   "unknown artist::the eminem show lp": {
     "artist": "Unknown Artist",
     "title": "The Eminem Show LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:52.977370"
+    "cached_at": "2026-12-22T20:10:53.540430"
   },
   "unknown artist::strictly 4 my niggaz 2lp": {
     "artist": "Unknown Artist",
     "title": "Strictly 4 My N.I.G.G.A.Z. 2LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:54.197144"
+    "cached_at": "2026-12-22T20:10:54.739666"
   },
   "matador direct::butthole surfers piouhgd lp": {
     "artist": "MATADOR DIRECT",
@@ -82547,7 +81396,7 @@
     "artist": "You Won't Go Before You're Supposed To",
     "title": "Forest Green Ghost LP",
     "found": false,
-    "cached_at": "2026-12-15T11:19:47.855803"
+    "cached_at": "2026-12-22T20:13:22.411114"
   },
   "sleep token::take me back to eden": {
     "artist": "Sleep Token",
@@ -83356,13 +82205,13 @@
     "artist": "MICO",
     "title": "When The Lights Turn On LP (In-Store Pickup and Signing at Harvard Square 11/02)",
     "found": false,
-    "cached_at": "2026-12-15T11:08:04.509620"
+    "cached_at": "2026-12-22T20:08:44.770779"
   },
   "the ratchets::mania": {
     "artist": "The Ratchets",
     "title": "Mania",
     "found": false,
-    "cached_at": "2026-12-15T11:19:33.177348"
+    "cached_at": "2026-12-22T20:13:14.050576"
   },
   "metallica::woodstock 99 gold": {
     "artist": "Metallica",
@@ -83969,22 +82818,13 @@
     "artist": "Unknown Artist",
     "title": "Chemtrails Over The Country Club Green Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:12:34.418984"
+    "cached_at": "2026-12-22T20:10:42.751220"
   },
   "unknown artist::the fame blue lp": {
     "artist": "Unknown Artist",
     "title": "The Fame Blue LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:38.118588",
-    "lowest_price": 18.54,
-    "num_for_sale": 26,
-    "price_mint": 83.31,
-    "price_nm": 74.54,
-    "price_vgplus": 57.0,
-    "price_vg": 39.46,
-    "suggested_sell_price": 74.54,
-    "release_id": 690287,
-    "discogs_url": "https://www.discogs.com/release/690287"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:43.950481"
   },
   "kiss::paul stanley 1lp": {
     "artist": "KISS",
@@ -84429,7 +83269,7 @@
     "artist": "Unknown Artist",
     "title": "Bodhiria (Black Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:12:33.200425"
+    "cached_at": "2026-12-22T20:10:41.559516"
   },
   "secretly distro::the flaming lips the teardrop throbs lp": {
     "artist": "SECRETLY DISTRO",
@@ -85042,17 +83882,8 @@
   "creeping death::wretched illusions grape galaxy lp": {
     "artist": "Creeping Death",
     "title": "\"Wretched Illusions\" Grape Galaxy LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:22.028018",
-    "lowest_price": 26.0,
-    "num_for_sale": 3,
-    "price_mint": 61.28,
-    "price_nm": 54.83,
-    "price_vgplus": 41.93,
-    "price_vg": 29.03,
-    "suggested_sell_price": 54.83,
-    "release_id": 16002479,
-    "discogs_url": "https://www.discogs.com/release/16002479"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:44.599996"
   },
   "creeping death::boundless domain canary yellow vinyl": {
     "artist": "Creeping Death",
@@ -85097,12 +83928,8 @@
   "greyhaven::keep it quiet vinyl cloudy orange": {
     "artist": "Greyhaven",
     "title": "Keep It Quiet Vinyl (Cloudy Orange)",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:23.266180",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 39139437,
-    "discogs_url": "https://www.discogs.com/release/39139437"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:28.529415"
   },
   "greyhaven::stereo grief ultra clear with blue wave 10 vinyl": {
     "artist": "Greyhaven",
@@ -85865,170 +84692,80 @@
   "the chills::submarine bells rhino reserve 1lp": {
     "artist": "The Chills",
     "title": "Submarine Bells (Rhino Reserve) (1LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:07.488984",
-    "lowest_price": 27.99,
-    "num_for_sale": 26,
-    "price_mint": 43.91,
-    "price_nm": 39.29,
-    "price_vgplus": 30.05,
-    "price_vg": 20.8,
-    "suggested_sell_price": 39.29,
-    "release_id": 38903451,
-    "discogs_url": "https://www.discogs.com/release/38903451"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:02.550175"
   },
   "the b52s::cosmic thing 1lp rhino reserve": {
     "artist": "The B-52's",
     "title": "Cosmic Thing (1LP) (Rhino Reserve)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:11.139555",
-    "lowest_price": 31.98,
-    "num_for_sale": 33,
-    "price_mint": 45.86,
-    "price_nm": 41.03,
-    "price_vgplus": 31.37,
-    "price_vg": 21.72,
-    "suggested_sell_price": 41.03,
-    "release_id": 38884638,
-    "discogs_url": "https://www.discogs.com/release/38884638"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:03.741005"
   },
   "todd rundgren::runt the ballad of todd rundgren rhino reserve 1lp": {
     "artist": "Todd Rundgren",
     "title": "Runt: The Ballad of Todd Rundgren (Rhino Reserve) (1LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:14.899897",
-    "lowest_price": 29.99,
-    "num_for_sale": 22,
-    "price_mint": 23.74,
-    "price_nm": 21.24,
-    "price_vgplus": 16.24,
-    "price_vg": 11.25,
-    "suggested_sell_price": 21.24,
-    "release_id": 38904411,
-    "discogs_url": "https://www.discogs.com/release/38904411"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:04.945228"
   },
   "todd rundgren::runt rhino reserve 1lp": {
     "artist": "Todd Rundgren",
     "title": "Runt (Rhino Reserve) (1LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:18.558677",
-    "lowest_price": 29.99,
-    "num_for_sale": 22,
-    "price_mint": 23.74,
-    "price_nm": 21.24,
-    "price_vgplus": 16.24,
-    "price_vg": 11.25,
-    "suggested_sell_price": 21.24,
-    "release_id": 38904411,
-    "discogs_url": "https://www.discogs.com/release/38904411"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:06.140620"
   },
   "porno for pyros::good gods urge rhino reserve 1lp": {
     "artist": "Porno For Pyros",
     "title": "Good God's Urge (Rhino Reserve) (1LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:22.222486",
-    "lowest_price": 32.0,
-    "num_for_sale": 29,
-    "price_mint": 34.19,
-    "price_nm": 30.59,
-    "price_vgplus": 23.39,
-    "price_vg": 16.2,
-    "suggested_sell_price": 30.59,
-    "release_id": 38917333,
-    "discogs_url": "https://www.discogs.com/release/38917333"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:07.340774"
   },
   "ministry::filth pig expanded edition 2lp": {
     "artist": "Ministry",
     "title": "Filth Pig (Expanded Edition) (2LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:25.859244",
-    "lowest_price": 20.43,
-    "num_for_sale": 43,
-    "price_mint": 36.09,
-    "price_nm": 32.29,
-    "price_vgplus": 24.69,
-    "price_vg": 17.1,
-    "suggested_sell_price": 32.29,
-    "release_id": 38897973,
-    "discogs_url": "https://www.discogs.com/release/38897973"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:08.562805"
   },
   "buddy guy junior wells::play the blues rhino reserve 1lp": {
     "artist": "Buddy Guy & Junior Wells",
     "title": "Play The Blues (Rhino Reserve) (1LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:29.531281",
-    "lowest_price": 29.66,
-    "num_for_sale": 26,
-    "price_mint": 33.24,
-    "price_nm": 29.74,
-    "price_vgplus": 22.74,
-    "price_vg": 15.75,
-    "suggested_sell_price": 29.74,
-    "release_id": 38918587,
-    "discogs_url": "https://www.discogs.com/release/38918587"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:09.769435"
   },
   "unknown artist::dedicated purple lp": {
     "artist": "Unknown Artist",
     "title": "Dedicated Purple LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:14.841490",
-    "lowest_price": 7.69,
-    "num_for_sale": 6,
-    "price_mint": 18.95,
-    "price_nm": 16.96,
-    "price_vgplus": 12.97,
-    "price_vg": 8.98,
-    "suggested_sell_price": 16.96,
-    "release_id": 12098835,
-    "discogs_url": "https://www.discogs.com/release/12098835"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:30.350025"
   },
   "unknown artist::american hero purple lp": {
     "artist": "Unknown Artist",
     "title": "American Hero Purple LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:16.071854"
+    "cached_at": "2026-12-22T20:10:31.539007"
   },
   "unknown artist::sunshine sky blue lp": {
     "artist": "Unknown Artist",
     "title": "Sunshine Sky Blue LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:19.739284",
-    "lowest_price": 8.6,
-    "num_for_sale": 3,
-    "price_mint": 16.17,
-    "price_nm": 14.47,
-    "price_vgplus": 11.06,
-    "price_vg": 7.66,
-    "suggested_sell_price": 14.47,
-    "release_id": 21017905,
-    "discogs_url": "https://www.discogs.com/release/21017905"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:32.784493"
   },
   "unknown artist::forever is a feeling red translucent lp": {
     "artist": "Unknown Artist",
     "title": "Forever Is A Feeling Red Translucent LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:20.969734"
+    "cached_at": "2026-12-22T20:10:33.980791"
   },
   "unknown artist::god does like ugly light blue lp": {
     "artist": "Unknown Artist",
     "title": "God Does Like Ugly Light Blue LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:22.209441"
+    "cached_at": "2026-12-22T20:10:35.188201"
   },
   "unknown artist::oh my my red lp": {
     "artist": "Unknown Artist",
     "title": "Oh My My Red LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:25.879866",
-    "lowest_price": 0.72,
-    "num_for_sale": 29,
-    "price_mint": 4.99,
-    "price_nm": 4.47,
-    "price_vgplus": 3.42,
-    "price_vg": 2.36,
-    "suggested_sell_price": 4.47,
-    "release_id": 2781065,
-    "discogs_url": "https://www.discogs.com/release/2781065"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:36.379685"
   },
   "the beach boys::the pet sounds sessions highlights 2lp multicolor splatter vinyl with lithograph": {
     "artist": "The Beach Boys",
@@ -87618,17 +86355,8 @@
   "unknown artist::death race for love lp": {
     "artist": "Unknown Artist",
     "title": "Death Race For Love LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:29.528230",
-    "lowest_price": 2.0,
-    "num_for_sale": 17,
-    "price_mint": 9.06,
-    "price_nm": 8.11,
-    "price_vgplus": 6.2,
-    "price_vg": 4.29,
-    "suggested_sell_price": 8.11,
-    "release_id": 5518607,
-    "discogs_url": "https://www.discogs.com/release/5518607"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:37.572240"
   },
   "unknown artist::decemberunderground transparent smoke lp": {
     "artist": "Unknown Artist",
@@ -87640,7 +86368,7 @@
     "artist": "Unknown Artist",
     "title": "Recovering The Satellites Lava Red 2LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:30.748119"
+    "cached_at": "2026-12-22T20:10:38.794436"
   },
   "unknown artist::hellbilly glow in the dark lp": {
     "artist": "Unknown Artist",
@@ -87652,37 +86380,19 @@
     "artist": "Unknown Artist",
     "title": "The End Continues 181g LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:31.980136"
+    "cached_at": "2026-12-22T20:10:40.367249"
   },
   "glasswaves::whiletrue green and black galaxy vinyl": {
     "artist": "Glasswaves",
     "title": "while(True) Green and Black Galaxy Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:00.339100",
-    "lowest_price": 30.0,
-    "num_for_sale": 8,
-    "price_mint": 126.21,
-    "price_nm": 112.92,
-    "price_vgplus": 86.35,
-    "price_vg": 59.78,
-    "suggested_sell_price": 112.92,
-    "release_id": 38864955,
-    "discogs_url": "https://www.discogs.com/release/38864955"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:11.491029"
   },
   "the devil wears prada::the act vinyl": {
     "artist": "The Devil Wears Prada",
     "title": "The Act Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:53.569414",
-    "lowest_price": 109.95,
-    "num_for_sale": 2,
-    "price_mint": 101.13,
-    "price_nm": 90.48,
-    "price_vgplus": 69.19,
-    "price_vg": 47.9,
-    "suggested_sell_price": 90.48,
-    "release_id": 14410021,
-    "discogs_url": "https://www.discogs.com/release/14410021"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:52.370556"
   },
   "unknown artist::atomic city red 10 lp": {
     "artist": "Unknown Artist",
@@ -87825,17 +86535,8 @@
   "kittie::spit leopard print vinyl": {
     "artist": "Kittie",
     "title": "Spit Leopard Print Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:33.008668",
-    "lowest_price": 79.0,
-    "num_for_sale": 2,
-    "price_mint": 94.05,
-    "price_nm": 84.15,
-    "price_vgplus": 64.35,
-    "price_vg": 44.55,
-    "suggested_sell_price": 84.15,
-    "release_id": 31310154,
-    "discogs_url": "https://www.discogs.com/release/31310154"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:48.198993"
   },
   "uicideboy::stop staring at the shadows gray marble vinyl": {
     "artist": "$uicideboy$",
@@ -87996,7 +86697,7 @@
     "artist": "Dying Wish",
     "title": "Flesh Stays Together Crystal Clear & Red Split Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:13:34.790029"
+    "cached_at": "2026-12-22T20:11:03.101076"
   },
   "the vaughan brothers::family style mov limited 1 of 2000 numbered edition 180 gram blue vinyl import": {
     "artist": "THE VAUGHAN BROTHERS",
@@ -88473,37 +87174,19 @@
     "artist": "Sleeping With Sirens",
     "title": "An Ending In Itself LP (Opened & Signed)",
     "found": false,
-    "cached_at": "2026-12-15T11:08:03.248989"
+    "cached_at": "2026-12-22T20:08:43.580328"
   },
   "loathe::i let it in and it took everything black smoke vinyl": {
     "artist": "Loathe",
     "title": "I Let It In And It Took Everything Black Smoke Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:38.427621",
-    "lowest_price": 39.54,
-    "num_for_sale": 5,
-    "price_mint": 40.85,
-    "price_nm": 36.55,
-    "price_vgplus": 27.95,
-    "price_vg": 19.35,
-    "suggested_sell_price": 36.55,
-    "release_id": 39228423,
-    "discogs_url": "https://www.discogs.com/release/39228423"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:04.293129"
   },
   "loathe::the cold sun black vinyl": {
     "artist": "Loathe",
     "title": "The Cold Sun Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:42.091033",
-    "lowest_price": 150.0,
-    "num_for_sale": 7,
-    "price_mint": 306.35,
-    "price_nm": 274.1,
-    "price_vgplus": 209.61,
-    "price_vg": 145.11,
-    "suggested_sell_price": 274.1,
-    "release_id": 16447377,
-    "discogs_url": "https://www.discogs.com/release/16447377"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:05.492512"
   },
   "we came as romans::all is beautiful because were doomed circularity last light vinyl": {
     "artist": "We Came As Romans",
@@ -88532,27 +87215,14 @@
   "kingdom of giants::usurper transparent yellow vinyl": {
     "artist": "Kingdom Of Giants",
     "title": "Usurper Transparent Yellow Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:45.737699",
-    "lowest_price": 34.95,
-    "num_for_sale": 2,
-    "price_mint": 33.23,
-    "price_nm": 29.73,
-    "price_vgplus": 22.74,
-    "price_vg": 15.74,
-    "suggested_sell_price": 29.73,
-    "release_id": 39031661,
-    "discogs_url": "https://www.discogs.com/release/39031661"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:06.692248"
   },
   "kingdom of giants::usurper green yellow galaxy vinyl": {
     "artist": "Kingdom Of Giants",
     "title": "Usurper Green / Yellow Galaxy Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:49.397388",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 39031220,
-    "discogs_url": "https://www.discogs.com/release/39031220"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:07.891260"
   },
   "olivia rodrigo::expectations la behavior blue translucent 7 single": {
     "artist": "Olivia Rodrigo",
@@ -88589,7 +87259,7 @@
     "artist": "Anarbor",
     "title": "Anarbor 'Free Your Mind' Neon Purple LP",
     "found": false,
-    "cached_at": "2026-12-15T11:20:12.483462"
+    "cached_at": "2026-12-22T20:13:34.358465"
   },
   "christian death::the iron mask purple silver splatter vinyl": {
     "artist": "Christian Death",
@@ -90189,32 +88859,14 @@
   "equal vision records::logo on black": {
     "artist": "Equal Vision Records",
     "title": "Logo On Black",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:36.669607",
-    "lowest_price": 51.0,
-    "num_for_sale": 3,
-    "price_mint": 59.24,
-    "price_nm": 53.0,
-    "price_vgplus": 40.53,
-    "price_vg": 28.06,
-    "suggested_sell_price": 53.0,
-    "release_id": 37930896,
-    "discogs_url": "https://www.discogs.com/release/37930896"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:49.391539"
   },
   "pirouette::red vinyl": {
     "artist": "PIROUETTE",
     "title": "Red Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:11.189372",
-    "lowest_price": 38.7,
-    "num_for_sale": 13,
-    "price_mint": 38.94,
-    "price_nm": 34.84,
-    "price_vgplus": 26.64,
-    "price_vg": 18.45,
-    "suggested_sell_price": 34.84,
-    "release_id": 39044369,
-    "discogs_url": "https://www.discogs.com/release/39044369"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:29.079926"
   },
   "thee sacred souls::thee sacred souls": {
     "artist": "Thee Sacred Souls",
@@ -91704,13 +90356,13 @@
     "artist": "Hey There Delilah",
     "title": "Opaque Violet 7\" Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:19:27.034911"
+    "cached_at": "2026-12-22T20:13:10.452197"
   },
   "hey there delilah::opaque blue 7 vinyl": {
     "artist": "Hey There Delilah",
     "title": "Opaque Blue 7\" Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:19:28.255466"
+    "cached_at": "2026-12-22T20:13:11.649861"
   },
   "laurie anderson::songs from the bardo": {
     "artist": "Laurie Anderson",
@@ -91847,93 +90499,62 @@
   "kittie::spit on black vinyl": {
     "artist": "Kittie",
     "title": "Spit on Black Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:08:48.678475",
-    "lowest_price": 85.0,
-    "num_for_sale": 1,
-    "price_mint": 80.75,
-    "price_nm": 72.25,
-    "price_vgplus": 55.25,
-    "price_vg": 38.25,
-    "suggested_sell_price": 72.25,
-    "release_id": 36242248,
-    "discogs_url": "https://www.discogs.com/release/36242248"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:03.901642"
   },
   "unknown artist::the sweet escape metallic gold lp": {
     "artist": "Unknown Artist",
     "title": "The Sweet Escape Metallic Gold LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:03.785962"
+    "cached_at": "2026-12-22T20:10:24.196776"
   },
   "unknown artist::bite me tangerine lp": {
     "artist": "Unknown Artist",
     "title": "Bite Me Tangerine LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:05.007974"
+    "cached_at": "2026-12-22T20:10:25.395160"
   },
   "unknown artist::33 cobolt lp": {
     "artist": "Unknown Artist",
     "title": "33° Cobolt LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:06.298955"
+    "cached_at": "2026-12-22T20:10:26.614017"
   },
   "unknown artist::deeper well alt cover transparent lp": {
     "artist": "Unknown Artist",
     "title": "Deeper Well Alt Cover Transparent LP",
     "found": false,
-    "cached_at": "2026-12-15T11:12:07.547442"
+    "cached_at": "2026-12-22T20:10:27.882832"
   },
   "kingdom of giants::passenger reissue sea blue galaxy vinyl": {
     "artist": "Kingdom Of Giants",
     "title": "Passenger (Reissue) Sea Blue Galaxy Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:13:33.560291"
+    "cached_at": "2026-12-22T20:11:01.912419"
   },
   "comeback kid::chosen hell total clear gold turquoise red crusher vinyl": {
     "artist": "Comeback Kid",
     "title": "Chosen Hell Total Clear / Gold / Turquoise / Red Crusher Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:53.048121",
-    "num_for_sale": 0,
-    "suggested_sell_price": 0.0,
-    "release_id": 38960111,
-    "discogs_url": "https://www.discogs.com/release/38960111"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:09.079139"
   },
   "comeback kid::chosen hell green vinyl": {
     "artist": "Comeback Kid",
     "title": "Chosen Hell Green Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:13:56.683833",
-    "lowest_price": 29.96,
-    "num_for_sale": 22,
-    "price_mint": 33.11,
-    "price_nm": 29.62,
-    "price_vgplus": 22.65,
-    "price_vg": 15.68,
-    "suggested_sell_price": 29.62,
-    "release_id": 38960291,
-    "discogs_url": "https://www.discogs.com/release/38960291"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:10.293532"
   },
   "loathe::a stranger to you turquoisewhite marble vinyl": {
     "artist": "Loathe",
     "title": "A Stranger To You Turquoise/White Marble Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:14:01.557915"
+    "cached_at": "2026-12-22T20:11:12.701828"
   },
   "unpeople::we are unpeople demon red vinyl": {
     "artist": "unpeople",
     "title": "we are unpeople Demon Red Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:14:12.710305",
-    "lowest_price": 29.0,
-    "num_for_sale": 3,
-    "price_mint": 35.13,
-    "price_nm": 31.43,
-    "price_vgplus": 24.04,
-    "price_vg": 16.64,
-    "suggested_sell_price": 31.43,
-    "release_id": 38669472,
-    "discogs_url": "https://www.discogs.com/release/38669472"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:16.289608"
   },
   "the verve::urban hymns double 180 gram vinyl 2lp": {
     "artist": "THE VERVE",
@@ -93103,32 +91724,14 @@
   "coup de grce::beer w black red splatter lp": {
     "artist": "Coup de Grâce",
     "title": "Beer W/ Black & Red Splatter LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:07.475828",
-    "lowest_price": 19.48,
-    "num_for_sale": 10,
-    "price_mint": 33.7,
-    "price_nm": 30.15,
-    "price_vgplus": 23.06,
-    "price_vg": 15.96,
-    "suggested_sell_price": 30.15,
-    "release_id": 30452102,
-    "discogs_url": "https://www.discogs.com/release/30452102"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:42.911882"
   },
   "blood and sugar::blood orange 7 vinyl": {
     "artist": "BLOOD AND SUGAR",
     "title": "Blood Orange 7\" Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:31.945002",
-    "lowest_price": 15.0,
-    "num_for_sale": 2,
-    "price_mint": 27.94,
-    "price_nm": 25.0,
-    "price_vgplus": 19.12,
-    "price_vg": 13.24,
-    "suggested_sell_price": 25.0,
-    "release_id": 28085101,
-    "discogs_url": "https://www.discogs.com/release/28085101"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:12.849557"
   },
   "television::adventure rhino high fidelity": {
     "artist": "Television",
@@ -93267,28 +91870,19 @@
     "artist": "Murals",
     "title": "Murals • Flexi Collection",
     "found": false,
-    "cached_at": "2026-12-15T11:16:49.916987"
+    "cached_at": "2026-12-22T20:12:16.561964"
   },
   "the romance of affliction::cloudy swamp green lp": {
     "artist": "The Romance Of Affliction",
     "title": "Cloudy Swamp Green LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:44.165396",
-    "lowest_price": 24.99,
-    "num_for_sale": 5,
-    "price_mint": 14.41,
-    "price_nm": 12.9,
-    "price_vgplus": 9.86,
-    "price_vg": 6.83,
-    "suggested_sell_price": 12.9,
-    "release_id": 23150264,
-    "discogs_url": "https://www.discogs.com/release/23150264"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:18.830827"
   },
   "the romance of affliction::swamp green beer pinwheel w heavy bone splatter lp": {
     "artist": "The Romance Of Affliction",
     "title": "Swamp Green & Beer Pinwheel w/ Heavy Bone Splatter LP",
     "found": false,
-    "cached_at": "2026-12-15T11:19:45.394803"
+    "cached_at": "2026-12-22T20:13:20.018953"
   },
   "the weeknd::echoes of silence 2lp": {
     "artist": "The Weeknd",
@@ -94122,180 +92716,92 @@
   "unknown artist::chase this light lp": {
     "artist": "Unknown Artist",
     "title": "Chase This Light LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:43.019771",
-    "lowest_price": 4.29,
-    "num_for_sale": 46,
-    "price_mint": 28.19,
-    "price_nm": 25.23,
-    "price_vgplus": 19.29,
-    "price_vg": 13.35,
-    "suggested_sell_price": 25.23,
-    "release_id": 4420937,
-    "discogs_url": "https://www.discogs.com/release/4420937"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:15.771102"
   },
   "unknown artist::mondo lp": {
     "artist": "Unknown Artist",
     "title": "Mondo LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:46.669112",
-    "lowest_price": 74.77,
-    "num_for_sale": 4,
-    "price_mint": 126.51,
-    "price_nm": 113.19,
-    "price_vgplus": 86.56,
-    "price_vg": 59.93,
-    "suggested_sell_price": 113.19,
-    "release_id": 8295703,
-    "discogs_url": "https://www.discogs.com/release/8295703"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:16.979934"
   },
   "river deep::mountain high lp": {
     "artist": "River Deep",
     "title": "Mountain High LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:50.328026",
-    "lowest_price": 2.69,
-    "num_for_sale": 81,
-    "price_mint": 12.9,
-    "price_nm": 11.54,
-    "price_vgplus": 8.82,
-    "price_vg": 6.11,
-    "suggested_sell_price": 11.54,
-    "release_id": 619802,
-    "discogs_url": "https://www.discogs.com/release/619802"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:18.182916"
   },
   "unknown artist::tales from the punch bowl 2lp": {
     "artist": "Unknown Artist",
     "title": "Tales From The Punch Bowl 2LP",
     "found": false,
-    "cached_at": "2026-12-15T11:11:51.559858"
+    "cached_at": "2026-12-22T20:10:19.370744"
   },
   "unknown artist::antipop 2lp": {
     "artist": "Unknown Artist",
     "title": "Antipop 2LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:55.220351",
-    "num_for_sale": 0,
-    "price_mint": 43.71,
-    "price_nm": 39.11,
-    "price_vgplus": 29.91,
-    "price_vg": 20.71,
-    "suggested_sell_price": 39.11,
-    "release_id": 316391,
-    "discogs_url": "https://www.discogs.com/release/316391"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:20.570154"
   },
   "unknown artist::brown album 2lp": {
     "artist": "Unknown Artist",
     "title": "Brown Album 2LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:58.889820",
-    "num_for_sale": 0,
-    "price_mint": 136.56,
-    "price_nm": 122.19,
-    "price_vgplus": 93.44,
-    "price_vg": 64.69,
-    "suggested_sell_price": 122.19,
-    "release_id": 2004368,
-    "discogs_url": "https://www.discogs.com/release/2004368"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:21.771013"
   },
   "unknown artist::regatta de blanc lp": {
     "artist": "Unknown Artist",
     "title": "Regatta De Blanc LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:12:02.549971",
-    "lowest_price": 10.0,
-    "num_for_sale": 2,
-    "price_mint": 16.38,
-    "price_nm": 14.65,
-    "price_vgplus": 11.21,
-    "price_vg": 7.76,
-    "suggested_sell_price": 14.65,
-    "release_id": 1381415,
-    "discogs_url": "https://www.discogs.com/release/1381415"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:22.972244"
   },
   "gorillaz::the fall black vinyl": {
     "artist": "GORILLAZ",
     "title": "THE FALL (Black Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:43.716328",
-    "lowest_price": 27.78,
-    "num_for_sale": 23,
-    "price_mint": 56.18,
-    "price_nm": 50.27,
-    "price_vgplus": 38.44,
-    "price_vg": 26.61,
-    "suggested_sell_price": 50.27,
-    "release_id": 13460159,
-    "discogs_url": "https://www.discogs.com/release/13460159"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:47.561914"
   },
   "the fray::how to save a life 150 gram vinyl": {
     "artist": "THE FRAY",
     "title": "HOW TO SAVE A LIFE (150 Gram Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:15:44.978379"
+    "cached_at": "2026-12-22T20:11:48.759332"
   },
   "radiohead::amnesiac 45rpm double black vinyl 2lp": {
     "artist": "RADIOHEAD",
     "title": "AMNESIAC (45RPM Double Black Vinyl) (2LP)",
     "found": false,
-    "cached_at": "2026-12-15T11:15:46.196777"
+    "cached_at": "2026-12-22T20:11:49.950724"
   },
   "violent nature::into hell vinyl": {
     "artist": "Violent Nature",
     "title": "Into Hell Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:45.046986",
-    "lowest_price": 27.74,
-    "num_for_sale": 7,
-    "price_mint": 32.88,
-    "price_nm": 29.42,
-    "price_vgplus": 22.5,
-    "price_vg": 15.58,
-    "suggested_sell_price": 29.42,
-    "release_id": 35138345,
-    "discogs_url": "https://www.discogs.com/release/35138345"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:14.168910"
   },
   "foster the people::torches 180 gram vinyl": {
     "artist": "FOSTER THE PEOPLE",
     "title": "TORCHES (180 Gram Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:17.156879",
-    "lowest_price": 20.43,
-    "num_for_sale": 20,
-    "price_mint": 31.65,
-    "price_nm": 28.32,
-    "price_vgplus": 21.66,
-    "price_vg": 14.99,
-    "suggested_sell_price": 28.32,
-    "release_id": 3979540,
-    "discogs_url": "https://www.discogs.com/release/3979540"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:26.132801"
   },
   "there for tomorrow::there for tomorrow a little faster sky blue lp": {
     "artist": "There For Tomorrow",
     "title": "There For Tomorrow 'A Little Faster' Sky Blue LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:20:08.605394",
-    "lowest_price": 19.95,
-    "num_for_sale": 1,
-    "price_mint": 22.3,
-    "price_nm": 19.95,
-    "price_vgplus": 15.26,
-    "price_vg": 10.56,
-    "suggested_sell_price": 19.95,
-    "release_id": 30716327,
-    "discogs_url": "https://www.discogs.com/release/30716327"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:30.769792"
   },
   "anarbor::anarbor the words you dont swallow highlighter yellow lp": {
     "artist": "Anarbor",
     "title": "Anarbor 'The Words You Don't Swallow' Highlighter Yellow LP",
     "found": false,
-    "cached_at": "2026-12-15T11:20:09.844385"
+    "cached_at": "2026-12-22T20:13:31.958803"
   },
   "we are the in crowd::we are the in crowd best intentions burgundy lp": {
     "artist": "We Are The In Crowd",
     "title": "We Are The In Crowd ‘Best Intentions' Burgundy LP",
     "found": false,
-    "cached_at": "2026-12-15T11:20:11.214579"
+    "cached_at": "2026-12-22T20:13:33.170572"
   },
   "the traveling wilburys::the traveling wilburys vol 3 rsdbf26 exclusive picture disc limit of 1": {
     "artist": "The Traveling Wilburys",
@@ -94378,17 +92884,8 @@
   "demon hunter::storm the gates of hell dirty halo vinyl": {
     "artist": "Demon Hunter",
     "title": "Storm the Gates of Hell (Dirty Halo Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:49.897584",
-    "lowest_price": 89.0,
-    "num_for_sale": 1,
-    "price_mint": 84.55,
-    "price_nm": 75.65,
-    "price_vgplus": 57.85,
-    "price_vg": 40.05,
-    "suggested_sell_price": 75.65,
-    "release_id": 39269457,
-    "discogs_url": "https://www.discogs.com/release/39269457"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:51.160745"
   },
   "nothing here is permanent::yellow gold white galaxy lp": {
     "artist": "Nothing Here Is Permanent",
@@ -94414,17 +92911,8 @@
   "violent nature::synthetic soul vinyl": {
     "artist": "Violent Nature",
     "title": "Synthetic Soul Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:48.699361",
-    "lowest_price": 27.74,
-    "num_for_sale": 7,
-    "price_mint": 32.88,
-    "price_nm": 29.42,
-    "price_vgplus": 22.5,
-    "price_vg": 15.58,
-    "suggested_sell_price": 29.42,
-    "release_id": 35138345,
-    "discogs_url": "https://www.discogs.com/release/35138345"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:15.359880"
   },
   "depeche mode::speak spell 180 gram vinyl": {
     "artist": "DEPECHE MODE",
@@ -97827,70 +96315,61 @@
     "artist": "Unknown Artist",
     "title": "'Chemtrails Over the Country Club' Exclusive Chemtrail Grey Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:05:59.610914"
+    "cached_at": "2026-12-22T20:07:30.711688"
   },
   "unknown artist::chemtrails over the country club exclusive transparent vinyl": {
     "artist": "Unknown Artist",
     "title": "'Chemtrails Over the Country Club' Exclusive Transparent Vinyl",
     "found": false,
-    "cached_at": "2026-12-15T11:06:00.838362"
+    "cached_at": "2026-12-22T20:07:31.899006"
   },
   "the distillers::prey black blue quad w neon yellow splatter vinyl lp 1000": {
     "artist": "The Distillers",
     "title": "Prey Black & Blue Quad w/ Neon Yellow Splatter Vinyl LP (/1000)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:05.819533"
+    "cached_at": "2026-12-22T20:07:36.678261"
   },
   "carmell jones::business meetin lp tone poet vinyl series": {
     "artist": "Carmell Jones",
     "title": "Business Meetin' LP (Tone Poet Vinyl Series)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:11.999963"
+    "cached_at": "2026-12-22T20:07:46.239900"
   },
   "lee morgan::charisma lp tone poet vinyl series": {
     "artist": "Lee Morgan",
     "title": "Charisma LP (Tone Poet Vinyl Series)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:13.230114"
+    "cached_at": "2026-12-22T20:07:47.429222"
   },
   "lee morgan::charisma blue note tone poet series lp": {
     "artist": "Lee Morgan",
     "title": "Charisma (Blue Note Tone Poet Series) LP",
     "found": false,
-    "cached_at": "2026-12-15T11:06:14.460481"
+    "cached_at": "2026-12-22T20:07:48.619793"
   },
   "carmell jones::business meetin blue note tone poet series lp": {
     "artist": "Carmell Jones",
     "title": "Business Meetin' (Blue Note Tone Poet Series) LP",
     "found": false,
-    "cached_at": "2026-12-15T11:06:15.696455"
+    "cached_at": "2026-12-22T20:07:49.812422"
   },
   "dear god::blue smoke vinyl": {
     "artist": "Dear God",
     "title": "Blue Smoke Vinyl",
-    "found": true,
-    "cached_at": "2026-12-15T11:06:23.093639",
-    "lowest_price": 59.95,
-    "num_for_sale": 6,
-    "price_mint": 114.0,
-    "price_nm": 102.0,
-    "price_vgplus": 78.0,
-    "price_vg": 54.0,
-    "suggested_sell_price": 102.0,
-    "release_id": 37725207,
-    "discogs_url": "https://www.discogs.com/release/37725207"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:53.392957"
   },
   "the distillers::prey black clear neon green stripes": {
     "artist": "The Distillers",
     "title": "Prey Black, Clear & Neon Green Stripes",
     "found": false,
-    "cached_at": "2026-12-15T11:07:47.319016"
+    "cached_at": "2026-12-22T20:08:28.041289"
   },
   "the distillers::prey neon green neon yellow black smush": {
     "artist": "The Distillers",
     "title": "Prey Neon Green, Neon Yellow & Black Smush",
     "found": false,
-    "cached_at": "2026-12-15T11:07:48.551000"
+    "cached_at": "2026-12-22T20:08:29.260058"
   },
   "warner::teddy swims ugly lp ultra marine blue vinyl": {
     "artist": "WARNER",
@@ -97961,16 +96440,8 @@
   "joni mitchell::for the roses lp color vinyl": {
     "artist": "Joni Mitchell",
     "title": "For The Roses (LP, Color Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:44.120172",
-    "num_for_sale": 0,
-    "price_mint": 24.03,
-    "price_nm": 21.5,
-    "price_vgplus": 16.45,
-    "price_vg": 11.38,
-    "suggested_sell_price": 21.5,
-    "release_id": 7817590,
-    "discogs_url": "https://www.discogs.com/release/7817590"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:54.171614"
   },
   "pet shop boys::discography the complete singles collection 2lp blue vinyl": {
     "artist": "Pet Shop Boys",
@@ -97990,140 +96461,68 @@
   "the smiths::the world wont listen remastered 2lp 180 gram vinyl": {
     "artist": "The Smiths",
     "title": "The World Won't Listen (Remastered) (2LP 180 Gram Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:51.458898",
-    "lowest_price": 32.26,
-    "num_for_sale": 22,
-    "price_mint": 54.64,
-    "price_nm": 48.89,
-    "price_vgplus": 37.39,
-    "price_vg": 25.88,
-    "suggested_sell_price": 48.89,
-    "release_id": 8606663,
-    "discogs_url": "https://www.discogs.com/release/8606663"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:56.558917"
   },
   "the smiths::louder than bombs remastered 2lp 180 gram vinyl": {
     "artist": "The Smiths",
     "title": "Louder Than Bombs (Remastered) (2LP 180 Gram Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:10:55.139374",
-    "lowest_price": 33.77,
-    "num_for_sale": 26,
-    "price_mint": 44.49,
-    "price_nm": 39.81,
-    "price_vgplus": 30.44,
-    "price_vg": 21.07,
-    "suggested_sell_price": 39.81,
-    "release_id": 8606671,
-    "discogs_url": "https://www.discogs.com/release/8606671"
+    "found": false,
+    "cached_at": "2026-12-22T20:09:57.749263"
   },
   "joni mitchell::for the roses 2022 remaster 1lp": {
     "artist": "Joni Mitchell",
     "title": "For The Roses (2022 Remaster) (1LP)",
     "found": false,
-    "cached_at": "2026-12-15T11:10:56.380189"
+    "cached_at": "2026-12-22T20:09:58.951001"
   },
   "talking heads::more songs about buildings and food 2lpblack vinyl": {
     "artist": "Talking Heads",
     "title": "More Songs About Buildings And Food [2LP](Black Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:00.129482",
-    "lowest_price": 6.41,
-    "num_for_sale": 46,
-    "price_mint": 85.5,
-    "price_nm": 76.5,
-    "price_vgplus": 58.5,
-    "price_vg": 40.5,
-    "suggested_sell_price": 76.5,
-    "release_id": 539638,
-    "discogs_url": "https://www.discogs.com/release/539638"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:00.140475"
   },
   "unknown artist::dicaprio 2 1lp": {
     "artist": "Unknown Artist",
     "title": "DiCaprio 2 1LP",
     "found": false,
-    "cached_at": "2026-12-15T11:11:30.740515"
+    "cached_at": "2026-12-22T20:10:10.961096"
   },
   "unknown artist::hit me hard and soft blue marble lp": {
     "artist": "Unknown Artist",
     "title": "Hit Me Hard And Soft Blue Marble LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:34.429649",
-    "lowest_price": 38.46,
-    "num_for_sale": 28,
-    "price_mint": 63.65,
-    "price_nm": 56.95,
-    "price_vgplus": 43.55,
-    "price_vg": 30.15,
-    "suggested_sell_price": 56.95,
-    "release_id": 30697537,
-    "discogs_url": "https://www.discogs.com/release/30697537"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:12.159713"
   },
   "unknown artist::rocketman music from the motion picture 2lp": {
     "artist": "Unknown Artist",
     "title": "Rocketman (Music From The Motion Picture) 2LP",
     "found": false,
-    "cached_at": "2026-12-15T11:11:35.668961"
+    "cached_at": "2026-12-22T20:10:13.359872"
   },
   "unknown artist::redemption 1lp": {
     "artist": "Unknown Artist",
     "title": "Redemption 1LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:11:39.333415",
-    "lowest_price": 2.55,
-    "num_for_sale": 4,
-    "price_mint": 8.08,
-    "price_nm": 7.23,
-    "price_vgplus": 5.53,
-    "price_vg": 3.83,
-    "suggested_sell_price": 7.23,
-    "release_id": 2815497,
-    "discogs_url": "https://www.discogs.com/release/2815497"
+    "found": false,
+    "cached_at": "2026-12-22T20:10:14.554777"
   },
   "star moles::highway to hell hellfire vinyl": {
     "artist": "Star Moles",
     "title": "Highway To Hell (Hellfire Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:34.066193",
-    "lowest_price": 31.17,
-    "num_for_sale": 2,
-    "price_mint": 34.06,
-    "price_nm": 30.47,
-    "price_vgplus": 23.3,
-    "price_vg": 16.13,
-    "suggested_sell_price": 30.47,
-    "release_id": 39259140,
-    "discogs_url": "https://www.discogs.com/release/39259140"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:10.560249"
   },
   "chet baker::chet baker sings blue note edition": {
     "artist": "Chet Baker",
     "title": "Chet Baker Sings (Blue Note Edition)",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:37.718563",
-    "lowest_price": 19.35,
-    "num_for_sale": 9,
-    "price_mint": 31.46,
-    "price_nm": 28.15,
-    "price_vgplus": 21.52,
-    "price_vg": 14.9,
-    "suggested_sell_price": 28.15,
-    "release_id": 9209380,
-    "discogs_url": "https://www.discogs.com/release/9209380"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:11.771610"
   },
   "aron::cozy you and other nice songs lp": {
     "artist": "aron!",
     "title": "cozy you (and other nice songs) LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:41.396289",
-    "lowest_price": 15.0,
-    "num_for_sale": 10,
-    "price_mint": 27.16,
-    "price_nm": 24.3,
-    "price_vgplus": 18.58,
-    "price_vg": 12.87,
-    "suggested_sell_price": 24.3,
-    "release_id": 34263043,
-    "discogs_url": "https://www.discogs.com/release/34263043"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:12.971944"
   },
   "secretly distro::no warning soul wounds lp negroni red vinyl": {
     "artist": "SECRETLY DISTRO",
@@ -98134,98 +96533,44 @@
   "early joni::1963 1lp": {
     "artist": "Early Joni",
     "title": "1963 (1LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:53.597727",
-    "lowest_price": 12.0,
-    "num_for_sale": 84,
-    "price_mint": 28.33,
-    "price_nm": 25.35,
-    "price_vgplus": 19.38,
-    "price_vg": 13.42,
-    "suggested_sell_price": 25.35,
-    "release_id": 16131524,
-    "discogs_url": "https://www.discogs.com/release/16131524"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:17.759539"
   },
   "david bowie::pinups 1lp": {
     "artist": "David Bowie",
     "title": "Pinups (1LP)",
-    "found": true,
-    "cached_at": "2026-12-15T11:16:57.318243",
-    "lowest_price": 6.41,
-    "num_for_sale": 40,
-    "price_mint": 32.21,
-    "price_nm": 28.82,
-    "price_vgplus": 22.04,
-    "price_vg": 15.26,
-    "suggested_sell_price": 28.82,
-    "release_id": 2187662,
-    "discogs_url": "https://www.discogs.com/release/2187662"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:18.962251"
   },
   "joni mitchell::court and spark 1974 lp": {
     "artist": "Joni Mitchell",
     "title": "Court and Spark (1974) LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:01.186138",
-    "lowest_price": 1.25,
-    "num_for_sale": 91,
-    "price_mint": 57.0,
-    "price_nm": 51.0,
-    "price_vgplus": 39.0,
-    "price_vg": 27.0,
-    "suggested_sell_price": 51.0,
-    "release_id": 892417,
-    "discogs_url": "https://www.discogs.com/release/892417"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:20.149195"
   },
   "talk talk::spirit of eden lp half speed master": {
     "artist": "Talk Talk",
     "title": "Spirit Of Eden (LP, Half Speed Master)",
-    "found": true,
-    "cached_at": "2026-12-15T11:17:04.888645",
-    "lowest_price": 22.95,
-    "num_for_sale": 87,
-    "price_mint": 31.66,
-    "price_nm": 28.32,
-    "price_vgplus": 21.66,
-    "price_vg": 15.0,
-    "suggested_sell_price": 28.32,
-    "release_id": 36313477,
-    "discogs_url": "https://www.discogs.com/release/36313477"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:21.355029"
   },
   "silent planet::superbloom red and yellow butterfly": {
     "artist": "Silent Planet",
     "title": "Superbloom (Red and Yellow Butterfly)",
     "found": false,
-    "cached_at": "2026-12-15T11:17:19.605734"
+    "cached_at": "2026-12-22T20:12:27.330031"
   },
   "lars frederiksen the bastards::viking": {
     "artist": "Lars Frederiksen & The Bastards",
     "title": "Viking",
-    "found": true,
-    "cached_at": "2026-12-15T11:18:11.177999",
-    "lowest_price": 35.0,
-    "num_for_sale": 9,
-    "price_mint": 56.99,
-    "price_nm": 50.99,
-    "price_vgplus": 38.99,
-    "price_vg": 27.0,
-    "suggested_sell_price": 50.99,
-    "release_id": 1422787,
-    "discogs_url": "https://www.discogs.com/release/1422787"
+    "found": false,
+    "cached_at": "2026-12-22T20:12:44.099858"
   },
   "justin bieber::holy anyone lp": {
     "artist": "Justin Bieber",
     "title": "Holy / Anyone LP",
-    "found": true,
-    "cached_at": "2026-12-15T11:19:25.815955",
-    "lowest_price": 5.5,
-    "num_for_sale": 23,
-    "price_mint": 21.24,
-    "price_nm": 19.0,
-    "price_vgplus": 14.53,
-    "price_vg": 10.06,
-    "suggested_sell_price": 19.0,
-    "release_id": 18062788,
-    "discogs_url": "https://www.discogs.com/release/18062788"
+    "found": false,
+    "cached_at": "2026-12-22T20:13:09.259272"
   },
   "orchard::danzig deth red sabaoth lp box set blackredyellow hazesplatter vinyl": {
     "artist": "ORCHARD",
@@ -99318,235 +97663,163 @@
     "artist": "Unknown Artist",
     "title": "THE USED ‘A MID SUMMER NIGHT'S SYMPHONY' 2LP (Crimson Moon Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:05:38.327662"
+    "cached_at": "2026-12-22T20:07:11.719817"
   },
   "unknown artist::the used a mid summer nights symphony 2lp peppermint vinyl": {
     "artist": "Unknown Artist",
     "title": "THE USED ‘A MID SUMMER NIGHT'S SYMPHONY' 2LP (Peppermint Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:05:39.578779"
+    "cached_at": "2026-12-22T20:07:12.909516"
   },
   "orchard::darkthrone plaguewielder 25th anniversary lp splatter vinyl": {
     "artist": "ORCHARD",
     "title": "DARKTHRONE 'PLAGUEWIELDER' 25TH ANNIVERSARY LP (Splatter Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:05:40.798385"
+    "cached_at": "2026-12-22T20:07:14.101071"
   },
   "queens of the stone age::perfecth black vinyl": {
     "artist": "QUEENS OF THE STONE AGE",
     "title": "PERFECTH (Black Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:05:45.975188",
-    "lowest_price": 110.39,
-    "num_for_sale": 19,
-    "price_mint": 166.25,
-    "price_nm": 148.75,
-    "price_vgplus": 113.75,
-    "price_vg": 78.75,
-    "suggested_sell_price": 148.75,
-    "release_id": 38892759,
-    "discogs_url": "https://www.discogs.com/release/38892759"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:15.300176"
   },
   "the presidents of the united states of america::freaked out and small limited edition bm exclusive blue splatter vinyl": {
     "artist": "THE PRESIDENTS OF THE UNITED STATES OF AMERICA",
     "title": "FREAKED OUT AND SMALL (Limited Edition, B&M Exclusive, Blue Splatter Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:05:47.287502"
+    "cached_at": "2026-12-22T20:07:16.489180"
   },
   "foster the people::paradise state of mind limited edition indie exclusive transparent pink vinyl": {
     "artist": "FOSTER THE PEOPLE",
     "title": "PARADISE STATE OF MIND (Limited Edition, Indie Exclusive Transparent Pink Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:05:50.958500",
-    "lowest_price": 19.99,
-    "num_for_sale": 25,
-    "price_mint": 23.02,
-    "price_nm": 20.6,
-    "price_vgplus": 15.75,
-    "price_vg": 10.9,
-    "suggested_sell_price": 20.6,
-    "release_id": 31495421,
-    "discogs_url": "https://www.discogs.com/release/31495421"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:17.682560"
   },
   "eagles of death metal::peace love death metal limited edition indie exclusive white vinyl": {
     "artist": "EAGLES OF DEATH METAL",
     "title": "PEACE LOVE DEATH METAL (Limited Edition, Indie Exclusive White Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:05:52.200304"
+    "cached_at": "2026-12-22T20:07:18.890089"
   },
   "american football::american football lp4 limited edition indie exclusive double yellow vinyl 2lp": {
     "artist": "AMERICAN FOOTBALL",
     "title": "AMERICAN FOOTBALL (LP4) (Limited Edition, Indie Exclusive Double Yellow Vinyl) (2LP)",
     "found": false,
-    "cached_at": "2026-12-15T11:05:53.439269"
+    "cached_at": "2026-12-22T20:07:21.161051"
   },
   "lex legion::lex legion on obsidian black": {
     "artist": "Lex Legion",
     "title": "\"Lex Legion\" on Obsidian Black",
-    "found": true,
-    "cached_at": "2026-12-15T11:05:57.129748",
-    "lowest_price": 26.88,
-    "num_for_sale": 11,
-    "price_mint": 31.34,
-    "price_nm": 28.04,
-    "price_vgplus": 21.44,
-    "price_vg": 14.85,
-    "suggested_sell_price": 28.04,
-    "release_id": 37680783,
-    "discogs_url": "https://www.discogs.com/release/37680783"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:28.331428"
   },
   "the ramones::greatest hits limited edition clear vinyl": {
     "artist": "THE RAMONES",
     "title": "GREATEST HITS (Limited Edition, Clear Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:05:58.357650"
+    "cached_at": "2026-12-22T20:07:29.519759"
   },
   "rolling stones::goats head soup limited edition alternate cover double 180 gram clear vinyl 2lp": {
     "artist": "ROLLING STONES",
     "title": "GOATS HEAD SOUP (Limited Edition, Alternate Cover, Double 180 Gram Clear Vinyl) (2LP)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:02.089160"
+    "cached_at": "2026-12-22T20:07:33.089377"
   },
   "orchard::pigface gub 2lp blackwhite splatter vinyl": {
     "artist": "ORCHARD",
     "title": "PIGFACE 'GUB' 2LP (Black/White Splatter Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:03.318976"
+    "cached_at": "2026-12-22T20:07:34.279682"
   },
   "orchard::pestilence bangkok bloodshed lp picture disc vinyl": {
     "artist": "ORCHARD",
     "title": "PESTILENCE 'BANGKOK BLOODSHED' LP (Picture Disc Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:07.047753"
+    "cached_at": "2026-12-22T20:07:37.871099"
   },
   "unknown artist::crowbar sonic excess in its purest form anniversary 2lp galaxy aqua vinyl": {
     "artist": "Unknown Artist",
     "title": "CROWBAR 'SONIC EXCESS IN ITS PUREST FORM' ANNIVERSARY 2LP (Galaxy & Aqua Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:08.291700"
+    "cached_at": "2026-12-22T20:07:39.058703"
   },
   "orchard::extreme paris rising 3lp mint green vinyl": {
     "artist": "ORCHARD",
     "title": "EXTREME 'PARIS RISING' 3LP (Mint Green Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:09.528856"
+    "cached_at": "2026-12-22T20:07:43.830003"
   },
   "warner::the muffs sad tomorrow the muffs anthology 2lp": {
     "artist": "WARNER",
     "title": "THE MUFFS 'SAD TOMORROW: THE MUFFS ANTHOLOGY' 2LP",
     "found": false,
-    "cached_at": "2026-12-15T11:06:10.768168"
+    "cached_at": "2026-12-22T20:07:45.032103"
   },
   "foster the people::paradise state of mind transparent green vinyl": {
     "artist": "FOSTER THE PEOPLE",
     "title": "PARADISE STATE OF MIND (Transparent Green Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:06:19.368917",
-    "lowest_price": 19.17,
-    "num_for_sale": 40,
-    "price_mint": 38.76,
-    "price_nm": 34.68,
-    "price_vgplus": 26.52,
-    "price_vg": 18.36,
-    "suggested_sell_price": 34.68,
-    "release_id": 31500401,
-    "discogs_url": "https://www.discogs.com/release/31500401"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:52.189990"
   },
   "orchard::peelingflesh the g code lp violent pink vinyl": {
     "artist": "ORCHARD",
     "title": "PEELINGFLESH ‘THE G CODE' LP (Violent Pink Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:24.332676"
+    "cached_at": "2026-12-22T20:07:54.590153"
   },
   "wolf alice::the clearing black vinyl": {
     "artist": "WOLF ALICE",
     "title": "THE CLEARING (Black Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:06:28.000991",
-    "lowest_price": 16.02,
-    "num_for_sale": 79,
-    "price_mint": 60.9,
-    "price_nm": 54.49,
-    "price_vgplus": 41.67,
-    "price_vg": 28.85,
-    "suggested_sell_price": 54.49,
-    "release_id": 34869839,
-    "discogs_url": "https://www.discogs.com/release/34869839"
+    "found": false,
+    "cached_at": "2026-12-22T20:07:55.780096"
   },
   "orchard::amorphis eclipse lp sunrise marble vinyl": {
     "artist": "ORCHARD",
     "title": "AMORPHIS 'ECLIPSE' LP (Sunrise Marble Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:29.219536"
+    "cached_at": "2026-12-22T20:07:56.980156"
   },
   "orchard::as i lay dying as i lay dying lp color vinyl": {
     "artist": "ORCHARD",
     "title": "AS I LAY DYING 'AS I LAY DYING' LP (Color Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:31.680440"
+    "cached_at": "2026-12-22T20:08:00.561559"
   },
   "the doors::when youre strange songs poetry from the motion picture double crystal clear vinyl 2lp": {
     "artist": "THE DOORS",
     "title": "WHEN YOU'RE STRANGE (Songs & Poetry From The Motion Picture) (Double Crystal Clear Vinyl) (2LP)",
     "found": false,
-    "cached_at": "2026-12-15T11:06:32.919683"
+    "cached_at": "2026-12-22T20:08:01.752242"
   },
   "orchard::peelingflesh pf radio 2 lp blue ice vinyl": {
     "artist": "ORCHARD",
     "title": "PEELINGFLESH ‘PF RADIO 2' LP (Blue Ice Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:08:00.778851"
+    "cached_at": "2026-12-22T20:08:41.198666"
   },
   "orchard::peelingflesh 3 year peeling spree 2lp black ice vinyl": {
     "artist": "ORCHARD",
     "title": "PEELINGFLESH ‘3 YEAR PEELING SPREE' 2LP (Black Ice Vinyl)",
     "found": false,
-    "cached_at": "2026-12-15T11:08:02.011027"
+    "cached_at": "2026-12-22T20:08:42.390734"
   },
   "stone temple pilots::stone temple pilots black vinyl": {
     "artist": "STONE TEMPLE PILOTS",
     "title": "STONE TEMPLE PILOTS (Black Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:32.506881",
-    "lowest_price": 21.4,
-    "num_for_sale": 55,
-    "price_mint": 36.98,
-    "price_nm": 33.09,
-    "price_vgplus": 25.3,
-    "price_vg": 17.52,
-    "suggested_sell_price": 33.09,
-    "release_id": 7232645,
-    "discogs_url": "https://www.discogs.com/release/7232645"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:43.951371"
   },
   "stone temple pilots::purple 180 gram vinyl": {
     "artist": "STONE TEMPLE PILOTS",
     "title": "PURPLE (180 Gram Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:36.299137",
-    "lowest_price": 50.0,
-    "num_for_sale": 11,
-    "price_mint": 97.04,
-    "price_nm": 86.83,
-    "price_vgplus": 66.4,
-    "price_vg": 45.97,
-    "suggested_sell_price": 86.83,
-    "release_id": 4662898,
-    "discogs_url": "https://www.discogs.com/release/4662898"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:45.155042"
   },
   "against me::as the eternal cowboy eternal cowboy gold vinyl": {
     "artist": "AGAINST ME!",
     "title": "AS THE ETERNAL COWBOY (Eternal Cowboy Gold Vinyl)",
-    "found": true,
-    "cached_at": "2026-12-15T11:15:40.037578",
-    "lowest_price": 26.0,
-    "num_for_sale": 18,
-    "price_mint": 24.68,
-    "price_nm": 22.08,
-    "price_vgplus": 16.89,
-    "price_vg": 11.69,
-    "suggested_sell_price": 22.08,
-    "release_id": 39095496,
-    "discogs_url": "https://www.discogs.com/release/39095496"
+    "found": false,
+    "cached_at": "2026-12-22T20:11:46.361846"
   },
   "aec::various artists dance craze the best of british ska live 2lp": {
     "artist": "AEC",
@@ -100398,5 +98671,83 @@
     "title": "Billie Eilish Hit Me Hard And Soft Vinyl LP",
     "found": false,
     "cached_at": "2026-12-21T22:01:13.354178"
+  },
+  "taylor swift def leppard::cmt crossroads colored vinyl": {
+    "artist": "Taylor Swift & Def Leppard",
+    "title": "CMT Crossroads (Colored Vinyl)",
+    "found": false,
+    "cached_at": "2026-12-22T20:07:10.511260"
+  },
+  "metro boomin::metro boomin presents spiderman across the spiderverse soundtrack heroes version 2lp": {
+    "artist": "Metro Boomin",
+    "title": "Metro Boomin Presents SPIDER-MAN: ACROSS THE SPIDER-VERSE (Soundtrack) (Heroes Version) 2LP",
+    "found": false,
+    "cached_at": "2026-12-22T20:07:40.249680"
+  },
+  "redeye::dexter music from the original showtime series 2lp green kill outfit vinyl": {
+    "artist": "Redeye",
+    "title": "DEXTER: MUSIC FROM THE ORIGINAL SHOWTIME SERIES 2LP (Green 'Kill Outfit' Vinyl)",
+    "found": false,
+    "cached_at": "2026-12-22T20:07:41.442863"
+  },
+  "aec::you can see everything official soundtrack 2lp": {
+    "artist": "AEC",
+    "title": "YOU CAN SEE EVERYTHING (OFFICIAL SOUNDTRACK) 2LP",
+    "found": false,
+    "cached_at": "2026-12-22T20:07:42.640523"
+  },
+  "sony::gang of youths compaero 2lp": {
+    "artist": "SONY",
+    "title": "GANG OF YOUTHS 'COMPAÑERO' 2LP",
+    "found": false,
+    "cached_at": "2026-12-22T20:07:51.000180"
+  },
+  "various artists::juice original motion picture soundtrack 1lp": {
+    "artist": "Various Artists",
+    "title": "Juice (Original Motion Picture Soundtrack) 1LP",
+    "found": false,
+    "cached_at": "2026-12-22T20:07:58.168995"
+  },
+  "various artists::black panther the album music from and inspired by the film 2lp": {
+    "artist": "Various Artists",
+    "title": "Black Panther: The Album (Music From And Inspired By The Film) 2LP",
+    "found": false,
+    "cached_at": "2026-12-22T20:07:59.361111"
+  },
+  "various artists::summer the donna summer musical original broadway cast recording 2lp": {
+    "artist": "Various Artists",
+    "title": "Summer: The Donna Summer Musical (Original Broadway Cast Recording) 2LP",
+    "found": false,
+    "cached_at": "2026-12-22T20:08:02.939079"
+  },
+  "various artists::spiderman into the spiderverse 1lp": {
+    "artist": "Various Artists",
+    "title": "Spider-Man: Into The Spider-Verse 1LP",
+    "found": false,
+    "cached_at": "2026-12-22T20:08:04.132955"
+  },
+  "aec::teenage wrist a different shine ep clear red vinyl": {
+    "artist": "AEC",
+    "title": "TEENAGE WRIST 'A DIFFERENT SHINE' EP (Clear Red Vinyl)",
+    "found": false,
+    "cached_at": "2026-12-22T20:08:38.812183"
+  },
+  "secretly distro::gatta morta immaculator lp ice blue vinyl": {
+    "artist": "SECRETLY DISTRO",
+    "title": "GATTA MORTA 'IMMACULATOR' LP (Ice Blue Vinyl)",
+    "found": false,
+    "cached_at": "2026-12-22T20:08:40.008880"
+  },
+  "secretly distro::armlock amazing lp nectarine vinyl": {
+    "artist": "SECRETLY DISTRO",
+    "title": "ARMLOCK 'AMAZING' LP (Nectarine Vinyl)",
+    "found": false,
+    "cached_at": "2026-12-22T20:12:03.361610"
+  },
+  "secretly distro::armlock amazing lp hot pink kiss vinyl": {
+    "artist": "SECRETLY DISTRO",
+    "title": "ARMLOCK 'AMAZING' LP (Hot Pink Kiss Vinyl)",
+    "found": false,
+    "cached_at": "2026-12-22T20:12:04.561299"
   }
 }
