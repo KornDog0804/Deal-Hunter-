@@ -108,7 +108,7 @@ Scraping: MNRK Heavy (shopify_store)
 ==================================================
   ✓ https://mnrkheavy.com/products.json?limit=250 -> 250 products
 MNRK Heavy: 250 products via Shopify JSON
-MNRK Heavy: kept 119
+MNRK Heavy: kept 118
 
 ==================================================
 Scraping: Equal Vision (shopify_store)
@@ -413,13 +413,13 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2442 normalized vinyl listings
+[Stage2] 2441 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
 [Discogs] Loaded cache with 10100 entries
-[Discogs] Enriching 2442 vinyl records with Mint pricing...
+[Discogs] Enriching 2441 vinyl records with Mint pricing...
 [Discogs] Cache saved (10100 entries)
 [Discogs] Enrichment complete!
 
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 81895 bytes
+[UpcomingVinyl] Got 82075 bytes
 [UpcomingVinyl] Found 75 raw record URLs
 [UpcomingVinyl] MATCH: Bleed From Within | Fracture
 [UpcomingVinyl] Total Korndog matches: 1
@@ -463,7 +463,7 @@ SOURCE STATUS SUMMARY
   Newbury Comics: 198 deals
   Newbury Preorders: 198 deals
   Craft Recordings: 94 deals
-  MNRK Heavy: 119 deals
+  MNRK Heavy: 118 deals
   Equal Vision: 100 deals
   Rhino: 152 deals
   Interscope Records: 146 deals
@@ -500,7 +500,7 @@ Fearless Records: 76
 Hopeless Records: 66
 Hot Topic: 14
 Interscope Records: 146
-MNRK Heavy: 119
+MNRK Heavy: 118
 Newbury Comics: 198
 Pirates Press Records: 103
 Pure Noise Records: 89
