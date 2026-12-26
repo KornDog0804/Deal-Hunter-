@@ -101,7 +101,7 @@ Scraping: Craft Recordings (shopify_store)
 ==================================================
   ✓ https://craftrecordings.com/products.json?limit=250 -> 250 products
 Craft Recordings: 250 products via Shopify JSON
-Craft Recordings: kept 94
+Craft Recordings: kept 93
 
 ==================================================
 Scraping: MNRK Heavy (shopify_store)
@@ -413,13 +413,13 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2441 normalized vinyl listings
+[Stage2] 2440 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
 [Discogs] Loaded cache with 10100 entries
-[Discogs] Enriching 2441 vinyl records with Mint pricing...
+[Discogs] Enriching 2440 vinyl records with Mint pricing...
 [Discogs] Cache saved (10100 entries)
 [Discogs] Enrichment complete!
 
@@ -462,7 +462,7 @@ SOURCE STATUS SUMMARY
   Revolver: 43 deals
   Newbury Comics: 198 deals
   Newbury Preorders: 198 deals
-  Craft Recordings: 94 deals
+  Craft Recordings: 93 deals
   MNRK Heavy: 118 deals
   Equal Vision: 100 deals
   Rhino: 152 deals
@@ -494,7 +494,7 @@ SOURCE STATUS SUMMARY
 ----- SOURCE SUMMARY -----
 Amazon: 1
 Brooklyn Vegan: 37
-Craft Recordings: 94
+Craft Recordings: 93
 Equal Vision: 100
 Fearless Records: 76
 Hopeless Records: 66
