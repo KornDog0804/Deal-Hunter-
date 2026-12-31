@@ -70,14 +70,14 @@ Scraping: Brooklyn Vegan (shopify_store)
 ==================================================
   ✓ https://shop.brooklynvegan.com/products.json?limit=250 -> 250 products
 Brooklyn Vegan: 250 products via Shopify JSON
-Brooklyn Vegan: kept 45
+Brooklyn Vegan: kept 46
 
 ==================================================
 Scraping: Revolver (shopify_store)
 ==================================================
   ✓ https://shop.revolvermag.com/products.json?limit=250 -> 250 products
 Revolver: 250 products via Shopify JSON
-Revolver: kept 51
+Revolver: kept 52
 
 ==================================================
 Scraping: Newbury Comics (shopify_store)
@@ -108,14 +108,14 @@ Scraping: MNRK Heavy (shopify_store)
 ==================================================
   ✓ https://mnrkheavy.com/products.json?limit=250 -> 250 products
 MNRK Heavy: 250 products via Shopify JSON
-MNRK Heavy: kept 117
+MNRK Heavy: kept 118
 
 ==================================================
 Scraping: Equal Vision (shopify_store)
 ==================================================
   ✓ https://equalvision.com/products.json?limit=250 -> 250 products
 Equal Vision: 250 products via Shopify JSON
-Equal Vision: kept 101
+Equal Vision: kept 100
 
 ==================================================
 Scraping: Rhino (shopify_store)
@@ -413,13 +413,13 @@ Target: No vinyl products found, adding catalog portal fallback
 Target: kept 1
 Amazon: exposing 1 affiliate vinyl catalog portal
 [FinalFilter] merchandise rejected: Sumerian Records | Sumerian Records - Slip Mat
-[Stage2] 2460 normalized vinyl listings
+[Stage2] 2462 normalized vinyl listings
 
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
 [Discogs] Loaded cache with 10118 entries
-[Discogs] Enriching 2460 vinyl records with Mint pricing...
+[Discogs] Enriching 2462 vinyl records with Mint pricing...
 [Discogs] Cache saved (10118 entries)
 [Discogs] Enrichment complete!
 
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 95406 bytes
+[UpcomingVinyl] Got 95382 bytes
 [UpcomingVinyl] Found 93 raw record URLs
 [UpcomingVinyl] MATCH: Ghost | Skelet Violet
 [UpcomingVinyl] Total Korndog matches: 1
@@ -458,13 +458,13 @@ SOURCE STATUS SUMMARY
   Fearless Vinyl: 77 deals
   Rise Records: 91 deals
   Rise All: 91 deals
-  Brooklyn Vegan: 45 deals
-  Revolver: 51 deals
+  Brooklyn Vegan: 46 deals
+  Revolver: 52 deals
   Newbury Comics: 198 deals
   Newbury Preorders: 198 deals
   Craft Recordings: 93 deals
-  MNRK Heavy: 117 deals
-  Equal Vision: 101 deals
+  MNRK Heavy: 118 deals
+  Equal Vision: 100 deals
   Rhino: 152 deals
   Interscope Records: 145 deals
   SharpTone Records: 113 deals
@@ -493,18 +493,18 @@ SOURCE STATUS SUMMARY
   Amazon: 1 catalog portal
 ----- SOURCE SUMMARY -----
 Amazon: 1
-Brooklyn Vegan: 45
+Brooklyn Vegan: 46
 Craft Recordings: 93
-Equal Vision: 101
+Equal Vision: 100
 Fearless Records: 77
 Hopeless Records: 66
 Hot Topic: 14
 Interscope Records: 145
-MNRK Heavy: 117
+MNRK Heavy: 118
 Newbury Comics: 198
 Pirates Press Records: 104
 Pure Noise Records: 89
-Revolver: 51
+Revolver: 52
 Rhino: 152
 Rise Records: 91
 Rock Metal Fan Nation: 185
