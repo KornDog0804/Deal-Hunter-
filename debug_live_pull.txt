@@ -418,9 +418,9 @@ Amazon: exposing 1 affiliate vinyl catalog portal
 ==================================================
 ENRICHING WITH DISCOGS MINT PRICING
 ==================================================
-[Discogs] Loaded cache with 10118 entries
+[Discogs] Loaded cache with 10120 entries
 [Discogs] Enriching 2462 vinyl records with Mint pricing...
-[Discogs] Cache saved (10118 entries)
+[Discogs] Cache saved (10120 entries)
 [Discogs] Enrichment complete!
 
 ==================================================
@@ -440,7 +440,7 @@ SCRAPING r/VINYLRELEASES
 ==================================================
 SCRAPING UPCOMING VINYL RELEASES
 ==================================================
-[UpcomingVinyl] Got 81480 bytes
+[UpcomingVinyl] Got 80988 bytes
 [UpcomingVinyl] Found 75 raw record URLs
 [UpcomingVinyl] MATCH: Ghost | Skelet Violet
 [UpcomingVinyl] Total Korndog matches: 1
